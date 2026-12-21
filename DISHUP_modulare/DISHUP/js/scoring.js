@@ -1,0 +1,39 @@
+"use strict";
+
+/* ===================================================
+   SCORING — MAXIMUM 45 POINTS
+   =================================================== */
+
+function scoreAnswer(answer, food) {
+  const countryPoints =
+    (challenge !== "world" ? normalizeRegion(answer.origin) === food.region : canonicalCountry(answer.origin) === canonicalCountry(food.origin))
+      ? 7 : 0;
+
+  const difference = Math.abs(answer.century - century(food.year));
+
+  const centuryPoints =
+    difference === 0 ? 10 :
+    difference === 1 ? 7 : 0;
+
+  const values = {};
+  let total = countryPoints + centuryPoints;
+
+  for (const [key] of specs) {
+    const delta = Math.abs(answer[key] - food[key]);
+    const tolerance = key === "cal" ? 50 : 5;
+
+    const points =
+      delta <= tolerance ? 7 :
+      delta <= tolerance * 2 ? 3 : 0;
+
+    values[key] = points;
+    total += points;
+  }
+
+  return {
+    pts: total,
+    countryPoints,
+    centuryPoints,
+    values
+  };
+}

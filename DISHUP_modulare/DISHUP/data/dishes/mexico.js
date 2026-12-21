@@ -1,0 +1,35 @@
+"use strict";
+
+// Dati regionali esistenti: valori nutrizionali e date provvisori.
+const mexicoRegionalFoods = [
+  {"name": "Mole poblano", "emoji": "🍽️", "origin": "Messico", "region": "Puebla", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Chiles en nogada", "emoji": "🍽️", "origin": "Messico", "region": "Puebla", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Cemita poblana", "emoji": "🍽️", "origin": "Messico", "region": "Puebla", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Tlayudas", "emoji": "🍽️", "origin": "Messico", "region": "Oaxaca", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Mole negro", "emoji": "🍽️", "origin": "Messico", "region": "Oaxaca", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Chapulines", "emoji": "🍽️", "origin": "Messico", "region": "Oaxaca", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Cochinita pibil", "emoji": "🍽️", "origin": "Messico", "region": "Yucatán", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Sopa de lima", "emoji": "🍽️", "origin": "Messico", "region": "Yucatán", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Papadzules", "emoji": "🍽️", "origin": "Messico", "region": "Yucatán", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Tacos al pastor", "emoji": "🍽️", "origin": "Messico", "region": "Ciudad de México", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Torta de tamal", "emoji": "🍽️", "origin": "Messico", "region": "Ciudad de México", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Tlacoyos", "emoji": "🍽️", "origin": "Messico", "region": "Ciudad de México", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Birria jalisciense", "emoji": "🍽️", "origin": "Messico", "region": "Jalisco", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Torta ahogada", "emoji": "🍽️", "origin": "Messico", "region": "Jalisco", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Carne en su jugo", "emoji": "🍽️", "origin": "Messico", "region": "Jalisco", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Cabrito regio", "emoji": "🍽️", "origin": "Messico", "region": "Nuevo León", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Machaca con huevo", "emoji": "🍽️", "origin": "Messico", "region": "Nuevo León", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Discada", "emoji": "🍽️", "origin": "Messico", "region": "Chihuahua", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Burritos de Ciudad Juárez", "emoji": "🍽️", "origin": "Messico", "region": "Chihuahua", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Pescado zarandeado", "emoji": "🍽️", "origin": "Messico", "region": "Nayarit", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Aguachile", "emoji": "🍽️", "origin": "Messico", "region": "Sinaloa", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Chilorio", "emoji": "🍽️", "origin": "Messico", "region": "Sinaloa", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Pescado a la veracruzana", "emoji": "🍽️", "origin": "Messico", "region": "Veracruz", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Zacahuil", "emoji": "🍽️", "origin": "Messico", "region": "San Luis Potosí", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Carnitas michoacanas", "emoji": "🍽️", "origin": "Messico", "region": "Michoacán", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Corundas", "emoji": "🍽️", "origin": "Messico", "region": "Michoacán", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Enchiladas mineras", "emoji": "🍽️", "origin": "Messico", "region": "Guanajuato", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Pastes", "emoji": "🍽️", "origin": "Messico", "region": "Hidalgo", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Pan de cazón", "emoji": "🍽️", "origin": "Messico", "region": "Campeche", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true},
+  {"name": "Pejelagarto asado", "emoji": "🍽️", "origin": "Messico", "region": "Tabasco", "year": 1900, "cal": 200, "protein": 8, "fat": 9, "carbs": 22, "provisional": true, "placeholderNutrition": true, "placeholderYear": true}
+];
