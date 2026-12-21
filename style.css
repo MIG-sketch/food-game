@@ -259,3 +259,22 @@ button:active{transform:scale(.98)}
 @media(max-width:600px){
   #worldMap{height:290px}
 }
+/* TIMER COLOR ALERTS */
+
+#timer {
+  transition: background-color 0.3s,
+              color 0.3s,
+              border-color 0.3s;
+}
+
+#timer.timer-warning {
+  background: #fff3df;
+  color: #c66b00;
+  border-color: #ea850c;
+}
+
+#timer.timer-danger {
+  background: #ffe4e4;
+  color: #dc2626;
+  border-color: #dc2626;
+}
