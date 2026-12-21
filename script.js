@@ -3220,15 +3220,22 @@ function stopTimer() {
   }
 }
 
+function updateTimerDisplay() {
+  const timer = $("timer");
+  setText("timer", `⏱ ${remaining} s`);
+  timer.classList.toggle("timer-warning", remaining <= 15 && remaining > 5);
+  timer.classList.toggle("timer-danger", remaining <= 5);
+}
+
 function startTimer() {
   stopTimer();
 
   remaining = 60;
-  setText("timer", "⏱ 60 s");
+  updateTimerDisplay();
 
   timerId = setInterval(() => {
     remaining--;
-    setText("timer", `⏱ ${remaining} s`);
+    updateTimerDisplay();
 
     if (remaining <= 0) {
       stopTimer();
