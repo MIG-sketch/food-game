@@ -11,7 +11,10 @@ function setText(id, text) {
 }
 
 function show(id, visible) {
-  if ($(id)) $(id).classList.toggle("hidden", !visible);
+  if ($(id)) {
+    $(id).classList.toggle("hidden", !visible);
+    if (id === "setup") document.body?.classList.toggle("dishup-menu", visible);
+  }
 }
 
 function escapeHTML(value) {

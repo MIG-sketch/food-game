@@ -1,66 +1,68 @@
 "use strict";
 
-/* ===================================================
-   PHOTOS
-   =================================================== */
-
-const photoCache = {};
+/* DISHUP! — local photograph archive.
+   The game makes no Wikipedia/Commons photo requests. */
 let photoRequest = 0;
+let currentPhotoCredit = null;
+
+function loadPhotoManifest() {
+  return DishupPhotoArchive.load();
+}
+
+function renderPhotoCredit() {
+  const box = $("photoCredit");
+  if (!box || !currentPhotoCredit) return;
+  const entry = currentPhotoCredit;
+  const link = (label, href) => {
+    const a = document.createElement("a");
+    a.textContent = label;
+    a.href = href;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    return a;
+  };
+  box.textContent = t("photo") + " · " + (entry.attribution || entry.author || "CC0") + " · ";
+  box.append(link(entry.license, entry.licenseUrl), " · ",
+    link("Wikimedia Commons", entry.source), " · ",
+    link({it:"Crediti",en:"Credits",fr:"Crédits",es:"Créditos",de:"Bildnachweise"}[language] || "Credits",
+      DishupPhotoArchive.creditsURL));
+}
 
 async function showDishPhoto(food) {
   const request = ++photoRequest;
   const img = $("dishPhoto");
-
+  currentPhotoCredit = null;
   img.style.display = "none";
   img.removeAttribute("src");
-
   $("food").style.display = "block";
   show("photoCredit", false);
 
   try {
-    let url = photoCache[food.name];
-
-    if (!url) {
-      const endpoint =
-        "https://en.wikipedia.org/w/api.php" +
-        "?action=query&format=json&origin=*" +
-        "&prop=pageimages&piprop=thumbnail" +
-        "&pithumbsize=900&redirects=1&titles=" +
-        encodeURIComponent(food.name);
-
-      const response = await fetch(endpoint);
-
-      if (!response.ok) throw Error("Wikipedia unavailable");
-
-      const data = await response.json();
-      const page = Object.values(data.query?.pages || {})[0];
-
-      url = page?.thumbnail?.source;
-
-      if (!url) throw Error("No image");
-
-      photoCache[food.name] = url;
-    }
-
+    await loadPhotoManifest();
+    if (request !== photoRequest) return;
+    const entry = DishupPhotoArchive.entry(food.name);
+    const url = DishupPhotoArchive.url(entry);
+    if (!url) return;
     await new Promise((resolve, reject) => {
       const probe = new Image();
       probe.onload = resolve;
       probe.onerror = reject;
       probe.src = url;
     });
-
     if (request !== photoRequest) return;
 
     img.src = url;
     img.alt = food.name;
     img.style.display = "block";
-
     $("food").style.display = "none";
-    setText("photoCredit", t("photo"));
+    currentPhotoCredit = entry;
+    renderPhotoCredit();
     show("photoCredit", true);
-
   } catch (error) {
     if (request !== photoRequest) return;
+    // Keep the existing emoji placeholder if an image is unavailable.
+    img.style.display = "none";
     $("food").style.display = "block";
+    show("photoCredit", false);
   }
 }

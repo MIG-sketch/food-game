@@ -13,7 +13,7 @@
       const lang = select && rules[select.value] ? select.value : "it";
       ids.forEach((id, i) => {
         const element = document.getElementById(id);
-        if (element) element.textContent = rules[lang][i];
+        if (element) element.textContent = i >= 3 && i <= 8 ? rules[lang][i].replace(/^\S+\s+/u, "") : rules[lang][i];
       });
     }
     const select = document.getElementById("languageSelect");

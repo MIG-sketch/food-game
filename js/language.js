@@ -10,11 +10,12 @@ function updateLanguage() {
   document.dispatchEvent(new CustomEvent("dishup:languagechange", { detail: { language } }));
 
   setText("languageLabel", t("language"));
-  setText("setupTitle", t("choose"));
-  setText("soloButton", t("solo"));
-  setText("partyButton", t("party"));
-  setText("onlineButton", t("online"));
-  setText("countryButton", "🗺️ " + regionalText(0));
+  setText("setupTitle", {it:"Menu di gioco",en:"Game menu",fr:"Menu du jeu",es:"Menú de juego",de:"Spielmenü"}[language] || t("choose"));
+  setText("homeButtonLabel", language === "de" ? "Menü" : "Menu");
+  setText("soloButtonLabel", t("solo").replace(/^\S+\s+/u, ""));
+  setText("partyButtonLabel", t("party").replace(/^\S+\s+/u, ""));
+  setText("onlineButtonLabel", t("online").replace(/^\S+\s+/u, ""));
+  setText("countryButtonLabel", regionalText(0));
   updateCountrySelectorLanguage();
   setText("playersLabel", t("players"));
   setText("startButton", t("start"));
@@ -98,7 +99,7 @@ function updateLanguage() {
   }
 
   if (!$("photoCredit").classList.contains("hidden")) {
-    setText("photoCredit", t("photo"));
+    renderPhotoCredit();
   }
 }
 

@@ -11,13 +11,35 @@
   <link rel="stylesheet" href="./css/style.css?v=modular-1">
 
   <link rel="stylesheet" href="./css/components.css?v=modular-1">
+  <link rel="stylesheet" href="./css/menu.css?v=tray-1">
   <!-- Google Analytics 4 — DISHUP! -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-WZL8EDG95D"></script>
   <script src="./js/analytics-config.js?v=modular-1"></script>
 
 </head>
 
-<body>
+<body class="dishup-menu">
+  <!-- Shared decorative menu glyphs; all controls remain native HTML. -->
+  <svg class="menu-icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <symbol id="mi-chef" viewBox="0 0 32 32"><path d="M8 22v-6a6 6 0 1 1 3-11 6 6 0 0 1 10 0 6 6 0 1 1 3 11v6M9 22h14v5H9zM13 18v4m6-4v4"/></symbol>
+      <symbol id="mi-target" viewBox="0 0 32 32"><circle cx="15" cy="17" r="11"/><circle cx="15" cy="17" r="6"/><path d="m15 17 12-12M23 3v6h6"/></symbol>
+      <symbol id="mi-party" viewBox="0 0 32 32"><circle cx="16" cy="8" r="4"/><path d="M7 25v-3a9 9 0 0 1 18 0v3z"/><path d="M7 11a4 4 0 1 1-3 7m21-7a4 4 0 1 0 3 7M7 25H2v-3a6 6 0 0 1 4-5m19 8h5v-3a6 6 0 0 0-4-5"/></symbol>
+      <symbol id="mi-wifi" viewBox="0 0 32 32"><path d="M3 11a22 22 0 0 1 26 0M8 17a13 13 0 0 1 16 0M12 22a6.5 6.5 0 0 1 8 0"/><circle cx="16" cy="27" r="1.5" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="mi-map" viewBox="0 0 32 32"><path d="m3 7 9-4 8 5 9-4v22l-9 4-8-5-9 4zM12 3v22M20 8v22"/></symbol>
+      <symbol id="mi-book" viewBox="0 0 32 32"><path d="M16 7C12 3 7 3 2 5v21c5-2 10-2 14 2 4-4 9-4 14-2V5c-5-2-10-2-14 2v21z"/></symbol>
+      <symbol id="mi-home" viewBox="0 0 32 32"><path d="m3 15 13-11 13 11M7 13v15h7v-9h5v9h6V13"/><path d="M23 10V5h4v8"/></symbol>
+      <symbol id="mi-arrow" viewBox="0 0 32 32"><path d="M5 16h22M19 8l8 8-8 8"/></symbol>
+      <symbol id="mi-globe" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12"/><ellipse cx="16" cy="16" rx="5" ry="12"/><path d="M5 12h22M5 20h22"/></symbol>
+      <symbol id="mi-calendar" viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="23" rx="3"/><path d="M10 3v7M22 3v7M4 13h24M10 19h2m4 0h2m4 0h2m-14 5h2m4 0h2m4 0h2"/></symbol>
+      <symbol id="mi-flame" viewBox="0 0 32 32"><path d="M17 3c2 8-5 10 0 15 2-1 4-4 4-8 5 5 7 9 6 13-1 6-7 8-11 8-6 0-11-4-11-10 0-5 3-8 6-11-1 6 3 6 3 6 3-3 3-8 3-13z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="mi-protein" viewBox="0 0 32 32"><path d="M9 19C3 20 2 26 8 28c6 2 16-2 20-10 3-6 1-12-5-13-5-1-8 4-6 7 3 2 5 0 5-2M9 19c4 0 6-2 7-5" fill="currentColor" stroke="none"/><path d="M10 25c7 0 13-4 15-10" stroke="#fff" stroke-width="1.5"/></symbol>
+      <symbol id="mi-drop" viewBox="0 0 32 32"><path d="M16 2C11 10 6 15 6 21a10 10 0 0 0 20 0c0-6-5-11-10-19z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="mi-cube" viewBox="0 0 32 32"><path d="m16 3 12 7v14l-12 7-12-7V10zM4 10l12 7 12-7M16 17v14"/></symbol>
+      <symbol id="mi-star" viewBox="0 0 32 32"><path d="m16 2 4.2 9.5 10.3.8-7.8 6.8 2.5 10-9.2-5.3-9.2 5.3 2.5-10-7.8-6.8 10.3-.8z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="mi-laurel" viewBox="0 0 32 56"><path d="M27 52C6 46 3 28 16 5" stroke-width="1.7"/><path d="M16 10C10 2 5 8 11 15c5-2 5-5 5-5zm-6 10C0 13 1 22 7 27 9 25 10 20 10 20zm-3 11C0 27-1 36 7 39c3-4 0-8 0-8zm5 12C3 39 5 49 15 50l-3-7zm5-26c10-8 11 1 2 6l-2-6zm-5 12c10-7 12 2 1 7l-1-7zm5 13c6-8 12-2 5 5l-5-5z" fill="currentColor" stroke="none"/></symbol>
+    </defs>
+  </svg>
 
   <div id="languagePanel">
     <label>
@@ -36,7 +58,7 @@
     <button id="homeButton"
       type="button"
       onclick="returnToMenu()">
-      🏠 Menu
+      <svg class="menu-icon" aria-hidden="true" focusable="false"><use href="#mi-home"></use></svg> <span id="homeButtonLabel">Menu</span>
     </button>
   </div>
 
@@ -49,48 +71,81 @@
 
   <!-- MAIN MENU -->
 
-  <section class="panel" id="setup">
-    <h2 id="setupTitle">Scegli come giocare</h2>
-
-    <div class="grid">
-      <button id="soloButton" onclick="setMode('solo')">
-        🎯 Single player
-      </button>
-
-      <button id="partyButton" onclick="setMode('party')">
-        🎉 Party (stesso schermo)
-      </button>
-
-      <button id="onlineButton" onclick="setMode('online')">
-        🌐 Online multiplayer
-      </button>
-      <button id="countryButton" onclick="openCountrySelector()">🇮🇹 Modalità nazione</button>
-    </div>
-
-    <!-- EXPLANATION: IN THE MAIN MENU, BELOW THE THREE BUTTONS -->
-    <div id="menuRules" aria-label="Game rules">
-      <h3 id="rulesHeading">Come si gioca?</h3>
-      <p id="rulesIntro">Indovina il paese d'origine, il secolo e i valori nutrizionali di 5 piatti casuali. Hai 60 secondi per turno. Più sei preciso, più punti guadagni!</p>
-      <h3 id="rulesScoreHeading">Come si ottengono i punti?</h3>
-      <div class="rulesGrid">
-        <div class="ruleItem"><span id="ruleCountry">🌍 Paese corretto</span><strong>7 pt</strong></div>
-        <div class="ruleItem"><span id="ruleCentury">📅 Secolo esatto / adiacente</span><strong>10 / 7 pt</strong></div>
-        <div class="ruleItem"><span id="ruleCalories">🔥 Calorie</span><strong>7 / 3 pt</strong></div>
-        <div class="ruleItem"><span id="ruleProtein">🥩 Proteine</span><strong>7 / 3 pt</strong></div>
-        <div class="ruleItem"><span id="ruleFat">🧈 Grassi</span><strong>7 / 3 pt</strong></div>
-        <div class="ruleItem"><span id="ruleCarbs">🍞 Carboidrati</span><strong>7 / 3 pt</strong></div>
+  <section class="panel" id="setup" aria-labelledby="setupTitle">
+    <div class="tray-content">
+      <div class="tray-brand">
+        <svg class="brand-chef menu-icon" aria-hidden="true" focusable="false"><use href="#mi-chef"></use></svg>
+        <h1>DISHUP<span>!</span></h1>
+        <div class="tray-tagline"><span>PLAY · DISCOVER · ORDER</span></div>
       </div>
-      <p class="rulesNote" id="rulesTolerance">Valori nutrizionali: 7 punti se sei entro ±50 kcal o ±5 g; 3 punti entro ±100 kcal o ±10 g. Altrimenti 0.</p>
-      <p class="rulesNote" id="rulesMaximum"><strong>Massimo: 45 punti per piatto, 225 per partita.</strong></p>
-    </div>
+      <h2 id="setupTitle">MENU DI GIOCO</h2>
 
-    <div id="partySetup" class="hidden">
-      <p id="playersLabel">Giocatori (separati da virgole)</p>
-      <input id="names" value="Alex, Sam" style="width:90%">
-      <button id="startButton" onclick="start()">Inizia</button>
-    </div>
+      <div class="grid menu-modes">
+        <button type="button" class="menu-mode" id="soloButton" onclick="setMode('solo')">
+          <svg class="menu-icon" aria-hidden="true" focusable="false"><use href="#mi-target"></use></svg>
+          <span class="mode-label" id="soloButtonLabel">Single player</span>
+          <svg class="menu-arrow" aria-hidden="true" focusable="false"><use href="#mi-arrow"></use></svg>
+        </button>
+        <button type="button" class="menu-mode" id="partyButton" onclick="setMode('party')">
+          <svg class="menu-icon" aria-hidden="true" focusable="false"><use href="#mi-party"></use></svg>
+          <span class="mode-label" id="partyButtonLabel">Party (stesso schermo)</span>
+          <svg class="menu-arrow" aria-hidden="true" focusable="false"><use href="#mi-arrow"></use></svg>
+        </button>
+        <button type="button" class="menu-mode" id="onlineButton" onclick="setMode('online')">
+          <svg class="menu-icon" aria-hidden="true" focusable="false"><use href="#mi-wifi"></use></svg>
+          <span class="mode-label" id="onlineButtonLabel">Online multiplayer</span>
+          <svg class="menu-arrow" aria-hidden="true" focusable="false"><use href="#mi-arrow"></use></svg>
+        </button>
+        <button type="button" class="menu-mode" id="countryButton" onclick="openCountrySelector()">
+          <svg class="menu-icon" aria-hidden="true" focusable="false"><use href="#mi-map"></use></svg>
+          <span class="mode-label" id="countryButtonLabel">Modalità nazione</span>
+          <svg class="menu-arrow" aria-hidden="true" focusable="false"><use href="#mi-arrow"></use></svg>
+        </button>
+        <button type="button" class="menu-mode" id="recipeBookButton" onclick="location.href='./recipes/index.html'">
+          <svg class="menu-icon" aria-hidden="true" focusable="false"><use href="#mi-book"></use></svg>
+          <span class="mode-label" id="recipeBookButtonLabel">Ricettario</span>
+          <svg class="menu-arrow" aria-hidden="true" focusable="false"><use href="#mi-arrow"></use></svg>
+        </button>
+      </div>
 
-    <p id="notice" class="muted"></p>
+      <div id="partySetup" class="hidden">
+        <label for="names" id="playersLabel">Giocatori (separati da virgole)</label>
+        <div class="party-fields">
+          <input id="names" value="Alex, Sam">
+          <button type="button" id="startButton" onclick="start()">Inizia</button>
+        </div>
+      </div>
+      <p id="notice" class="muted" role="status" aria-live="polite"></p>
+
+      <div id="menuRules" aria-label="Game rules">
+        <div class="rules-explain">
+          <h3 id="rulesHeading">Come si gioca?</h3>
+          <p id="rulesIntro">Indovina il paese d'origine, il secolo e i valori nutrizionali di 5 piatti casuali. Hai 60 secondi per turno. Più sei preciso, più punti guadagni!</p>
+          <p class="rulesNote" id="rulesTolerance">Valori nutrizionali: 7 punti se sei entro ±50 kcal o ±5 g; 3 punti entro ±100 kcal o ±10 g. Altrimenti 0.</p>
+        </div>
+        <div class="rules-scoring">
+          <h3 id="rulesScoreHeading">Come si ottengono i punti?</h3>
+          <div class="rulesGrid">
+            <div class="ruleItem"><span class="rule-label"><svg class="menu-icon" aria-hidden="true" focusable="false"><use href="#mi-globe"></use></svg> <span id="ruleCountry">Paese corretto</span></span><strong>7 pt</strong></div>
+            <div class="ruleItem"><span class="rule-label"><svg class="menu-icon" aria-hidden="true" focusable="false"><use href="#mi-calendar"></use></svg> <span id="ruleCentury">Secolo esatto / adiacente</span></span><strong>10 / 7 pt</strong></div>
+            <div class="ruleItem"><span class="rule-label"><svg class="menu-icon" aria-hidden="true" focusable="false"><use href="#mi-flame"></use></svg> <span id="ruleCalories">Calorie</span></span><strong>7 / 3 pt</strong></div>
+            <div class="ruleItem"><span class="rule-label"><svg class="menu-icon" aria-hidden="true" focusable="false"><use href="#mi-protein"></use></svg> <span id="ruleProtein">Proteine</span></span><strong>7 / 3 pt</strong></div>
+            <div class="ruleItem"><span class="rule-label"><svg class="menu-icon" aria-hidden="true" focusable="false"><use href="#mi-drop"></use></svg> <span id="ruleFat">Grassi</span></span><strong>7 / 3 pt</strong></div>
+            <div class="ruleItem"><span class="rule-label"><svg class="menu-icon" aria-hidden="true" focusable="false"><use href="#mi-cube"></use></svg> <span id="ruleCarbs">Carboidrati</span></span><strong>7 / 3 pt</strong></div>
+          </div>
+          <p class="rulesNote" id="rulesMaximum"><strong>Massimo: 45 punti per piatto, 225 per partita.</strong></p>
+        </div>
+      </div>
+
+      <div class="tray-emblem" aria-hidden="true">
+        <svg class="emblem-laurel menu-icon" aria-hidden="true" focusable="false"><use href="#mi-laurel"></use></svg>
+        <div class="emblem-center">
+          <svg class="emblem-chef menu-icon" aria-hidden="true" focusable="false"><use href="#mi-chef"></use></svg>
+          <div class="emblem-stars"><svg class="menu-icon" aria-hidden="true" focusable="false"><use href="#mi-star"></use></svg><svg class="menu-icon" aria-hidden="true" focusable="false"><use href="#mi-star"></use></svg><svg class="menu-icon" aria-hidden="true" focusable="false"><use href="#mi-star"></use></svg></div>
+        </div>
+        <svg class="emblem-laurel emblem-right menu-icon" aria-hidden="true" focusable="false"><use href="#mi-laurel"></use></svg>
+      </div>
+    </div>
   </section>
 
   <!-- GAME -->
@@ -221,7 +276,7 @@
       <button type="button" onclick="selectCountryChallenge('india')">🇮🇳 India</button>
     </div>
   </dialog>
-  <script src="./js/helpers.js?v=modular-1"></script>
+  <script src="./js/helpers.js?v=tray-1"></script>
   <script src="./translations/interface.js?v=modular-1"></script>
   <script src="./data/dishes/world.js?v=modular-1"></script>
   <script src="./data/dishes/italy.js?v=modular-1"></script>
@@ -235,13 +290,14 @@
   <script src="./js/game-state.js?v=modular-1"></script>
   <script src="./js/timer.js?v=modular-1"></script>
   <script src="./js/game-modes.js?v=modular-1"></script>
-  <script src="./js/photos.js?v=modular-1"></script>
+  <script src="./js/photo-archive.js?v=unified-1"></script>
+  <script src="./js/photos.js?v=unified-1"></script>
   <script src="./js/maps.js?v=modular-1"></script>
   <script src="./js/scoring.js?v=modular-1"></script>
   <script src="./js/round.js?v=modular-1"></script>
   <script src="./js/results.js?v=modular-1"></script>
   <script src="./js/discovery.js?v=modular-1"></script>
-  <script src="./js/language.js?v=modular-1"></script>
+  <script src="./js/language.js?v=tray-1"></script>
   <script src="./js/main.js?v=modular-1"></script>
 
   <!-- DISH DESCRIPTIONS -->
@@ -258,7 +314,8 @@
 
 
   <!-- MAIN MENU RULES: FIVE LANGUAGES, WITHOUT CHANGING GAME LOGIC -->
-  <script src="./js/menu-rules.js?v=modular-1"></script>
+  <script src="./js/menu-rules.js?v=tray-1"></script>
 
+  <script src="./recipes/menu.js?v=tray-1"></script>
 </body>
 </html>

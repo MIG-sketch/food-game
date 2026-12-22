@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eaf8ff">
+  <title>Recipe Book | DISHUP!</title>
+  <link rel="stylesheet" href="./recipes.css?v=unified-1">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../index.html">DISHUP<span>!</span></a>
+    <div class="top-actions">
+      <label class="sr-only" for="languageSelect">Language</label>
+      <select id="languageSelect" aria-label="Language">
+        <option value="it">🇮🇹 Italiano</option><option value="en">🇬🇧 English</option><option value="fr">🇫🇷 Français</option><option value="es">🇪🇸 Español</option><option value="de">🇩🇪 Deutsch</option>
+      </select>
+      <a class="button secondary" href="../index.html" id="homeLink">← Menu</a>
+    </div>
+  </header>
+  <main>
+    <section id="catalogView">
+      <div class="hero">
+        <div><h1 id="bookTitle">Ricettario</h1><p id="bookSubtitle"></p><p class="stats" id="catalogStats"></p></div>
+        <button class="button secondary" id="randomButton"></button>
+      </div>
+      <div class="filters">
+        <label class="search-wrap"><span id="searchLabel"></span><input id="search" type="search" autocomplete="off"></label>
+        <label><span id="countryLabel"></span><select id="country"></select></label>
+        <label><span id="regionLabel"></span><select id="region"></select></label>
+        <div class="checks"><label><input id="readyOnly" type="checkbox"> <span id="readyLabel"></span></label><label><input id="favoritesOnly" type="checkbox"> <span id="favoritesLabel"></span></label></div>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+      <div class="dish-grid" id="dishGrid"></div>
+      <p class="empty" id="empty" hidden></p>
+      <button class="button secondary more" id="loadMore" hidden></button>
+    </section>
+    <section id="detailView" hidden>
+      <button id="backButton" class="button secondary back"></button>
+      <article id="dishDetail"></article>
+      <section id="eatPanel" class="detail-panel" hidden>
+        <h2 id="eatTitle">EAT IT!</h2>
+        <p id="eatIntro"></p>
+        <form id="eatForm">
+          <label for="cityInput" id="cityLabel"></label>
+          <div class="city-search" id="citySearch">
+            <input id="cityInput" type="text" autocomplete="off" autocapitalize="words" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="citySuggestions" aria-describedby="citySearchStatus">
+            <div id="citySuggestions" class="hidden" role="listbox" aria-label="City suggestions"></div>
+          </div>
+          <p id="citySearchStatus" aria-live="polite"></p>
+          <div class="action-row"><button type="submit" class="button primary" id="mapsButton"></button><button type="button" class="button secondary" id="nearButton"></button></div>
+          <p class="muted" id="eatNote"></p>
+        </form>
+      </section>
+      <section id="cookPanel" class="detail-panel" hidden></section>
+    </section>
+    <noscript>JavaScript is required to use the recipe book.</noscript>
+  </main>
+  <footer>DISHUP! · PLAY · DISCOVER · ORDER · <a id="photoCreditsLink" href="../images/CREDITS.html" target="_blank" rel="noopener noreferrer">Crediti fotografici</a></footer>
+  <script src="../js/helpers.js"></script>
+  <script src="../translations/interface.js"></script>
+  <script src="../data/dishes/world.js"></script>
+  <script src="../data/dishes/italy.js"></script>
+  <script src="../data/dishes/france.js"></script>
+  <script src="../data/dishes/spain.js"></script>
+  <script src="../data/dishes/japan.js"></script>
+  <script src="../data/dishes/mexico.js"></script>
+  <script src="../data/dishes/india.js"></script>
+  <script src="../data/dishes/catalog.js"></script>
+  <script src="../translations/descriptions/it.js"></script>
+  <script src="../translations/descriptions/en.js"></script>
+  <script src="../translations/descriptions/fr.js"></script>
+  <script src="../translations/descriptions/es.js"></script>
+  <script src="../translations/descriptions/de.js"></script>
+  <script src="./copy.js?v=unified-1"></script>
+  <script src="./recipe-data.js?v=unified-1"></script>
+  <script src="./recipe-data-expanded.js?v=unified-1"></script>
+  <script src="../js/photo-archive.js?v=unified-1"></script>
+  <script src="./recipes.js?v=unified-1"></script>
+  <script src="../js/city-autocomplete.js"></script>
+</body>
+</html>
