@@ -8,12 +8,89 @@
       de: ["Wie spielt man?", "Errate das Herkunftsland, das Jahrhundert und die Nährwerte von 5 zufälligen Gerichten. Du hast 60 Sekunden pro Runde. Je genauer du bist, desto mehr Punkte bekommst du!", "Wie gibt es Punkte?", "🌍 Richtiges Land", "📅 Genaues / benachbartes Jahrhundert", "🔥 Kalorien", "🥩 Eiweiß", "🧈 Fett", "🍞 Kohlenhydrate", "Nährwerte: 7 Punkte bei ±50 kcal oder ±5 g; 3 Punkte bei ±100 kcal oder ±10 g. Sonst 0.", "Maximum: 45 Punkte pro Gericht, 225 pro Spiel."]
     };
     const ids = ["rulesHeading", "rulesIntro", "rulesScoreHeading", "ruleCountry", "ruleCentury", "ruleCalories", "ruleProtein", "ruleFat", "ruleCarbs", "rulesTolerance", "rulesMaximum"];
+    const vintage = {
+  "it": [
+    "Gioca da solo e metti alla prova le tue conoscenze",
+    "Gioca con gli amici sullo stesso schermo",
+    "Sfida gli amici online · prossimamente",
+    "Esplora una nazione e i suoi piatti",
+    "Scopri ricette, storia e cultura gastronomica",
+    "Origine",
+    "Indovina il paese del piatto",
+    "Secolo",
+    "Indovina il secolo della sua invenzione",
+    "Nutrizione",
+    "Calorie, grassi, proteine e carboidrati per 100 g",
+    "Punteggio"
+  ],
+  "en": [
+    "Play solo and test your food knowledge",
+    "Play together on the same screen",
+    "Challenge friends online · coming soon",
+    "Focus on a single country and its dishes",
+    "Discover recipes, history and food culture",
+    "Origin",
+    "Guess the country of the dish",
+    "Century",
+    "Guess the century it was invented",
+    "Nutrition",
+    "Guess calories, fat, protein and carbs per 100 g",
+    "Scoring"
+  ],
+  "fr": [
+    "Jouez seul et testez vos connaissances",
+    "Jouez ensemble sur le même écran",
+    "Défiez vos amis en ligne · bientôt",
+    "Explorez un pays et ses plats",
+    "Découvrez recettes, histoire et culture culinaire",
+    "Origine",
+    "Devinez le pays du plat",
+    "Siècle",
+    "Devinez le siècle de son invention",
+    "Nutrition",
+    "Calories, lipides, protéines et glucides pour 100 g",
+    "Score"
+  ],
+  "es": [
+    "Juega solo y pon a prueba tus conocimientos",
+    "Jugad juntos en la misma pantalla",
+    "Desafía a tus amigos en línea · próximamente",
+    "Explora un país y sus platos",
+    "Descubre recetas, historia y cultura gastronómica",
+    "Origen",
+    "Adivina el país del plato",
+    "Siglo",
+    "Adivina el siglo de su invención",
+    "Nutrición",
+    "Calorías, grasas, proteínas y carbohidratos por 100 g",
+    "Puntuación"
+  ],
+  "de": [
+    "Spiele allein und teste dein Wissen",
+    "Spielt gemeinsam am selben Bildschirm",
+    "Fordere Freunde online heraus · demnächst",
+    "Entdecke ein Land und seine Gerichte",
+    "Entdecke Rezepte, Geschichte und Esskultur",
+    "Herkunft",
+    "Errate das Herkunftsland",
+    "Jahrhundert",
+    "Errate das Jahrhundert der Erfindung",
+    "Nährwerte",
+    "Kalorien, Fett, Eiweiß und Kohlenhydrate pro 100 g",
+    "Punkte"
+  ]
+};
+    const vintageIds = ["soloButtonDescription","partyButtonDescription","onlineButtonDescription","countryButtonDescription","recipeBookButtonDescription","helpOriginTitle","helpOriginCopy","helpCenturyTitle","helpCenturyCopy","helpNutritionTitle","helpNutritionCopy","rulesScoreHeading"];
     function updateRules() {
       const select = document.getElementById("languageSelect");
       const lang = select && rules[select.value] ? select.value : "it";
       ids.forEach((id, i) => {
         const element = document.getElementById(id);
         if (element) element.textContent = i >= 3 && i <= 8 ? rules[lang][i].replace(/^\S+\s+/u, "") : rules[lang][i];
+      });
+      vintageIds.forEach((id, i) => {
+        const element = document.getElementById(id);
+        if (element) element.textContent = vintage[lang][i];
       });
     }
     const select = document.getElementById("languageSelect");

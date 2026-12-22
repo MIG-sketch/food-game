@@ -13,7 +13,7 @@ function updateLanguage() {
   setText("setupTitle", {it:"Menu di gioco",en:"Game menu",fr:"Menu du jeu",es:"Menú de juego",de:"Spielmenü"}[language] || t("choose"));
   setText("homeButtonLabel", language === "de" ? "Menü" : "Menu");
   setText("soloButtonLabel", t("solo").replace(/^\S+\s+/u, ""));
-  setText("partyButtonLabel", t("party").replace(/^\S+\s+/u, ""));
+  setText("partyButtonLabel", {it:"Party",en:"Party Mode",fr:"Mode groupe",es:"Modo fiesta",de:"Party-Modus"}[language] || "Party");
   setText("onlineButtonLabel", t("online").replace(/^\S+\s+/u, ""));
   setText("countryButtonLabel", regionalText(0));
   updateCountrySelectorLanguage();

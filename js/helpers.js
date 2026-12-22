@@ -13,7 +13,20 @@ function setText(id, text) {
 function show(id, visible) {
   if ($(id)) {
     $(id).classList.toggle("hidden", !visible);
-    if (id === "setup") document.body?.classList.toggle("dishup-menu", visible);
+    if (id === "setup") {
+      document.body?.classList.toggle("dishup-menu", visible);
+      const panel = $("languagePanel");
+      const slot = $(visible ? "menuLanguageSlot" : "gameLanguageSlot");
+      if (panel && slot && panel.parentElement !== slot) slot.prepend(panel);
+      // A tall menu may have been scrolled before the player starts.
+      if (!visible) {
+        if (typeof window.requestAnimationFrame === "function") {
+          window.requestAnimationFrame(() => window.scrollTo(0, 0));
+        } else {
+          window.scrollTo(0, 0);
+        }
+      }
+    }
   }
 }
 
