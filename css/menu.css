@@ -1,0 +1,408 @@
+/* DISHUP! — Silver tray homepage. Scope layout to the menu.
+   The two original tray artworks are optimized local WebP assets.
+   Game, timer, maps, results and recipe-book layout retain their CSS. */
+:root {
+  --tray-ink: #0c2b43;
+  --tray-accent: #50add6;
+  --tray-sky: #cfeefd;
+  --tray-paper: #fdfdfc;
+  --tray-serif: Georgia, "Times New Roman", serif;
+}
+
+.menu-icon-library { position:absolute; width:0; height:0; overflow:hidden; pointer-events:none; }
+.menu-icon, .menu-arrow {
+  display:block;
+  width:1em;
+  height:1em;
+  flex:none;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:2;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+body.dishup-menu {
+  max-width:none;
+  margin:0;
+  padding:0 0 16px;
+  min-height:100vh;
+  background:var(--tray-sky);
+  color:var(--tray-ink);
+}
+body.dishup-menu > header { display:none; }
+
+/* Keep the language and home controls in the familiar top-left toolbar. */
+#languagePanel #homeButton {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+}
+#languagePanel #homeButton .menu-icon { font-size:17px; }
+body.dishup-menu #languagePanel {
+  top:16px;
+  left:20px;
+  gap:8px;
+  min-height:0;
+  padding:0;
+  border:0;
+  background:transparent;
+  color:var(--tray-ink);
+  box-shadow:none;
+}
+body.dishup-menu #languagePanel label {
+  min-height:38px;
+  padding:4px 8px;
+  border:1px solid #9acde5;
+  border-radius:16px;
+  background:#ffffffed;
+  box-shadow:0 3px 9px #0e56741a;
+  box-sizing:border-box;
+}
+body.dishup-menu #languagePanel select {
+  max-width:142px;
+  font-weight:700;
+  border-color:#afcbd8;
+  border-radius:10px;
+  color:var(--tray-ink);
+  background:#f7fbfd;
+}
+body.dishup-menu #homeButton {
+  color:var(--tray-ink);
+  background:#e1f4ff;
+  border:3px solid #fff;
+  border-radius:16px;
+  padding:7px 12px;
+  min-height:38px;
+  box-sizing:border-box;
+  box-shadow:0 0 0 1px #9acde5,0 3px 9px #0e56741a;
+}
+body.dishup-menu #homeButton:hover { background:#c9ebfc; }
+
+/* Large, photographic oval platter. Content is live, not printed on the image. */
+#setup.panel {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-sizing:border-box;
+  width:min(100%, 1660px);
+  min-height:clamp(790px, 62.55vw, 1038px);
+  padding:clamp(100px,7.8vw,130px) 0 clamp(100px,7.8vw,130px);
+  margin:0 auto;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+  background:var(--tray-sky) url("../assets/menu/tray-desktop.webp") center / 100% 100% no-repeat;
+  color:var(--tray-ink);
+}
+#setup.hidden { display:none !important; }
+#setup .tray-content {
+  width:66%;
+  max-width:1090px;
+  min-width:0;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  text-align:center;
+}
+#setup .tray-brand {
+  width:100%;
+  margin:0 auto 20px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+#setup .brand-chef {
+  width:clamp(37px,3.8vw,59px);
+  height:clamp(37px,3.8vw,59px);
+  margin:0 0 6px;
+  stroke-width:2.1;
+}
+#setup .tray-brand h1 {
+  margin:0;
+  font:italic 950 clamp(50px,6.3vw,100px)/.95 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  letter-spacing:-.07em;
+  color:var(--tray-ink);
+  white-space:nowrap;
+}
+#setup .tray-brand h1 span { color:var(--tray-accent); }
+#setup .tray-tagline {
+  display:flex;
+  gap:clamp(10px,1.5vw,24px);
+  align-items:center;
+  justify-content:center;
+  width:68%;
+  margin:12px auto 0;
+  color:var(--tray-ink);
+  font:800 clamp(12px,1.4vw,23px)/1.2 var(--tray-serif);
+  letter-spacing:.12em;
+  white-space:nowrap;
+}
+#setup .tray-tagline::before,
+#setup .tray-tagline::after {
+  content:"";
+  flex:1 1 36px;
+  height:2px;
+  min-width:18px;
+  background:currentColor;
+}
+#setup #setupTitle {
+  margin:0 0 clamp(16px,1.7vw,27px);
+  font:900 clamp(22px,2.4vw,39px)/1.1 var(--tray-serif);
+  text-align:center;
+  text-transform:uppercase;
+  letter-spacing:.15em;
+  overflow-wrap:anywhere;
+  color:var(--tray-ink);
+}
+
+/* Equal-size navigation controls, with independent translated labels. */
+#setup .menu-modes {
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:clamp(7px,.8vw,13px);
+  align-items:stretch;
+  margin:0;
+}
+#setup .menu-mode {
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:7px;
+  min-width:0;
+  min-height:clamp(98px,8.3vw,132px);
+  padding:11px 22px 12px 12px;
+  box-sizing:border-box;
+  background:#fdfdfc;
+  color:var(--tray-ink);
+  border:2px solid var(--tray-ink);
+  border-radius:14px;
+  font:800 clamp(13px,1.15vw,19px)/1.15 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  text-align:center;
+  overflow-wrap:anywhere;
+  text-decoration:none;
+  white-space:normal;
+  transition:background .15s ease, box-shadow .15s ease, transform .15s ease;
+  touch-action:manipulation;
+}
+#setup .menu-mode:hover { background:#e7f6fe; box-shadow:0 4px 10px #0c2b431a; }
+#setup .menu-mode:active { transform:scale(.975); }
+#setup .menu-mode:focus-visible { outline:3px solid #169bd6; outline-offset:3px; }
+#setup .menu-mode > .menu-icon {
+  width:clamp(30px,3.1vw,48px);
+  height:clamp(30px,3.1vw,48px);
+  stroke-width:2.3;
+}
+#setup .mode-label { display:block; max-width:100%; overflow-wrap:anywhere; hyphens:auto; }
+#setup .menu-arrow {
+  position:absolute;
+  right:8px;
+  bottom:12px;
+  width:18px;
+  height:18px;
+  stroke-width:2.5;
+}
+#setup #partySetup {
+  max-width:570px;
+  margin:14px auto 0;
+  width:100%;
+  padding:12px 16px 14px;
+  background:#eef9ff;
+  border:1px solid #b1d5e7;
+  border-radius:12px;
+  box-sizing:border-box;
+}
+#setup #partySetup label { margin:0 0 6px; font-size:.9rem; font-weight:700; }
+#setup .party-fields { display:flex; gap:8px; align-items:stretch; }
+#setup #names { flex:1; min-width:0; width:auto; background:white; }
+#setup #startButton { flex:none; color:var(--tray-ink); background:#d5effc; }
+#setup #notice {
+  width:min(100%,600px);
+  margin:10px auto 0;
+  padding:8px 12px;
+  border-radius:9px;
+  background:#eef9ff;
+  color:var(--tray-ink);
+  box-sizing:border-box;
+  font-size:.9rem;
+  font-weight:650;
+}
+#setup #notice:empty { display:none; }
+
+/* Same points and tolerances as before, styled like the reference menu. */
+#setup #menuRules {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);
+  width:83%;
+  box-sizing:border-box;
+  gap:clamp(15px,2vw,32px);
+  margin:clamp(15px,1.3vw,21px) auto 0;
+  padding:clamp(13px,1.4vw,22px) 0 0;
+  border-top:2px solid var(--tray-ink);
+  text-align:left;
+  color:var(--tray-ink);
+  line-height:1.4;
+}
+#setup #menuRules .rules-explain { padding:0; min-width:0; }
+#setup #menuRules .rules-scoring {
+  padding:0 0 0 clamp(15px,2vw,32px);
+  border-left:2px solid var(--tray-ink);
+  min-width:0;
+}
+#setup #menuRules h3 {
+  margin:0 0 10px;
+  font:800 clamp(17px,1.48vw,25px)/1.13 var(--tray-serif);
+  text-transform:uppercase;
+  letter-spacing:.025em;
+  color:var(--tray-ink);
+  overflow-wrap:anywhere;
+}
+#setup #menuRules p { margin:0 0 8px; font-size:clamp(13px,1.12vw,18px); line-height:1.43; }
+#setup #menuRules .rulesGrid {
+  display:grid;
+  grid-template-columns:1fr;
+  gap:0;
+  margin:0 0 8px;
+}
+#setup #menuRules .ruleItem {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:9px;
+  padding:2px 0;
+  min-width:0;
+  border:0;
+  line-height:1.25;
+  font-size:clamp(12.5px,1.02vw,17px);
+}
+#setup #menuRules .rule-label {
+  display:flex;
+  gap:9px;
+  align-items:center;
+  min-width:0;
+  overflow-wrap:anywhere;
+}
+#setup #menuRules .rule-label svg { width:20px; height:20px; }
+#setup #menuRules .ruleItem strong {
+  flex:none;
+  white-space:nowrap;
+  font-weight:800;
+  color:var(--tray-ink);
+}
+#setup #menuRules .rulesNote {
+  font-size:clamp(11.5px,.9vw,14px);
+  color:#405a6b;
+  line-height:1.4;
+}
+#setup #rulesMaximum { font-weight:750; }
+#setup .tray-emblem {
+  width:64%;
+  border-top:2px solid var(--tray-ink);
+  margin:clamp(15px,1.5vw,24px) auto 0;
+  padding-top:clamp(10px,1vw,16px);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+  color:var(--tray-ink);
+}
+#setup .emblem-center { display:flex; flex-direction:column; align-items:center; gap:4px; }
+#setup .emblem-chef { width:36px; height:36px; }
+#setup .emblem-stars { display:flex; gap:9px; }
+#setup .emblem-stars svg { width:22px; height:22px; }
+#setup .emblem-laurel { width:30px; height:57px; stroke-width:1.7; }
+#setup .emblem-right { transform:scaleX(-1); }
+
+/* Tall rounded tray for tablet/phone. Nine-slice border-image keeps
+   the metal rim and corners from stretching as translated text grows. */
+@media(max-width:1099px) {
+  body.dishup-menu { padding:78px 0 18px; }
+  #setup.panel {
+    width:min(820px,calc(100% - 18px));
+    min-height:0;
+    margin:0 auto;
+    border-style:solid;
+    border-color:transparent;
+    border-width:clamp(58px,8.7vw,88px) clamp(30px,7vw,68px);
+    border-image-source:url("../assets/menu/tray-portrait.webp");
+    border-image-slice:230 fill;
+    border-image-width:1;
+    border-image-repeat:stretch;
+    background:var(--tray-paper);
+    border-radius:38px;
+    padding:0;
+  }
+  #setup .tray-content { width:100%; max-width:none; }
+  #setup .tray-brand { margin:0 auto 18px; }
+  #setup .brand-chef { width:39px; height:39px; }
+  #setup .tray-brand h1 { font-size:clamp(45px,9vw,75px); }
+  #setup .tray-tagline { width:100%; font-size:clamp(12px,2vw,18px); }
+  #setup #setupTitle { font-size:clamp(21px,3.5vw,31px); margin-bottom:18px; letter-spacing:.12em; }
+  #setup .menu-modes { grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+  #setup .menu-mode { min-height:104px; font-size:15px; }
+  #setup .menu-mode > .menu-icon { width:36px; height:36px; }
+  #setup #menuRules { width:100%; gap:16px; }
+  #setup #menuRules .rules-scoring { padding-left:16px; }
+  #setup #menuRules h3 { font-size:19px; }
+  #setup #menuRules p { font-size:14px; }
+  #setup #menuRules .ruleItem { font-size:13px; }
+  #setup #menuRules .rulesNote { font-size:12px; }
+  #setup .tray-emblem { width:75%; margin-top:17px; }
+}
+@media(max-width:700px) {
+  body.dishup-menu { padding:64px 0 14px; }
+  body.dishup-menu #languagePanel { top:8px; left:8px; right:auto; font-size:12px; min-height:0; padding:0; }
+  body.dishup-menu #languagePanel label { min-height:33px; border-radius:12px; padding:3px 6px; }
+  body.dishup-menu #languagePanel select { max-width:128px; }
+  body.dishup-menu #homeButton { font-size:12px; padding:4px 8px; border-width:2px; min-height:33px; border-radius:12px; }
+  #setup.panel {
+    width:calc(100% - 12px);
+    border-width:55px clamp(23px,6.8vw,42px);
+    border-radius:30px;
+  }
+  #setup .tray-brand { margin-bottom:15px; }
+  #setup .brand-chef { width:34px; height:34px; }
+  #setup .tray-brand h1 { font-size:clamp(40px,11vw,64px); }
+  #setup .tray-tagline { gap:8px; font-size:clamp(9px,2.6vw,13px); letter-spacing:.08em; margin-top:9px; }
+  #setup .tray-tagline::before,#setup .tray-tagline::after { min-width:8px; flex-basis:10px; height:1.5px; }
+  #setup #setupTitle { font-size:clamp(18px,5vw,25px); margin-bottom:14px; letter-spacing:.11em; }
+  #setup .menu-modes { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+  #setup .menu-mode {
+    min-height:90px;
+    gap:6px;
+    padding:9px 16px 11px 9px;
+    border-radius:11px;
+    font-size:clamp(12px,3.55vw,15px);
+  }
+  #setup .menu-mode > .menu-icon { width:30px; height:30px; }
+  #setup .menu-arrow { width:15px; height:15px; right:5px; bottom:8px; }
+  #setup #recipeBookButton { grid-column:1/-1; min-height:70px; flex-direction:row; gap:11px; }
+  #setup #recipeBookButton .menu-arrow { top:50%; bottom:auto; transform:translateY(-50%); right:11px; }
+  #setup #menuRules { grid-template-columns:1fr; gap:13px; padding-top:13px; margin-top:14px; }
+  #setup #menuRules .rules-scoring { border-left:0; border-top:1px solid #b6c8d1; padding:12px 0 0; }
+  #setup #menuRules h3 { font-size:17px; margin-bottom:7px; }
+  #setup #menuRules p { font-size:13px; }
+  #setup #menuRules .ruleItem { font-size:13px; padding:3px 0; }
+  #setup #menuRules .rule-label svg { width:18px; height:18px; }
+  #setup #menuRules .rulesNote { font-size:11.5px; }
+  #setup #partySetup { padding:10px; }
+  #setup .party-fields { flex-wrap:wrap; }
+  #setup #names { width:100%; min-width:100%; box-sizing:border-box; }
+  #setup #startButton { width:100%; }
+  #setup .tray-emblem { width:76%; padding-top:10px; margin-top:14px; gap:8px; }
+  #setup .emblem-chef { width:30px; height:30px; }
+  #setup .emblem-laurel { width:24px; height:48px; }
+  #setup .emblem-stars svg { width:18px; height:18px; }
+}
+@media(max-width:340px) {
+  #setup.panel { border-width:48px 23px; }
+  #setup .menu-mode { min-height:93px; padding:8px 15px 9px 7px; }
+  body.dishup-menu #languagePanel { left:5px; padding:0; gap:5px; font-size:11px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  #setup .menu-mode { transition:none; }
+}
