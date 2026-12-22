@@ -127,7 +127,7 @@ async function loadActiveMap() {
     if (countryLayer) countryMap.removeLayer(countryLayer);
     selectedLayer = null;
     countryLayer = L.geoJSON(data, {
-      style: {color:"#4288a9", weight:1.5, fillColor:"#8ed6ee", fillOpacity:0.5},
+      style: {color:"#9b6f66", weight:1.5, fillColor:"#ead0b6", fillOpacity:0.5},
       onEachFeature(feature, layer) {
         const props = feature.properties || {};
         const name = kind !== "world"
@@ -255,9 +255,9 @@ function selectCountry(name, layer = null) {
 
   if (layer) {
     layer.setStyle({
-      fillColor: "#ffad4f",
+      fillColor: "#9f2631",
       fillOpacity: 0.85,
-      color: "#07577c",
+      color: "#800d18",
       weight: 2
     });
 

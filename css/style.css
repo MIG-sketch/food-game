@@ -95,3 +95,69 @@ header b{font-size:12px}
 @media (max-width: 600px) {
   #timer { right: 5px; font-size: 1.1rem; padding: 7px 10px; }
 }
+
+/* Desktop only: keep the scoring table safely inside the curved lower rim.
+   Touch-screen/mobile menu retains its original layout. */
+@media (min-width:701px) and (hover:hover) and (pointer:fine) {
+  body.dishup-menu #setup.panel { padding-bottom:calc(var(--tray-width) * .185); }
+  body.dishup-menu #setup #menuRules .rules-scoring { width:72%; max-width:430px; }
+  body.dishup-menu #setup #menuRules .rulesGrid { column-gap:12px; max-width:100%; }
+  body.dishup-menu #setup #menuRules .rule-label { align-items:flex-start; min-width:0; overflow-wrap:anywhere; }
+  body.dishup-menu #setup #menuRules .ruleItem { align-items:flex-start; }
+  body.dishup-menu #setup #menuRules .rulesNote { max-width:100%; overflow-wrap:break-word; }
+}
+
+/* Gameplay palette — only outside the main menu. Navigation, typography,
+   sizes, timer warning thresholds, and mobile layouts remain unchanged. */
+:root {
+  --game-bg:#e4d8cf;
+  --game-surface:#fff9ef;
+  --game-paper:#f3e7d4;
+  --game-soft:#f0d9ce;
+  --game-border:#bd9182;
+  --game-line:#dcc9b8;
+  --game-ink:#800d18;
+  --game-text:#501d22;
+  --game-muted:#76544d;
+  --game-hover:#e7c7b9;
+}
+body:not(.dishup-menu) { background:var(--game-bg); color:var(--game-text); }
+body:not(.dishup-menu) > header h1,
+body:not(.dishup-menu) > header b { color:var(--game-ink); }
+body:not(.dishup-menu) > header h1 span { color:var(--game-ink) !important; }
+body:not(.dishup-menu) .panel { background:var(--game-surface); border-color:var(--game-ink); box-shadow:0 12px 36px #501d220d; }
+body:not(.dishup-menu) :is(button,input,select) { border-color:var(--game-border); color:var(--game-text); }
+body:not(.dishup-menu) :is(input:not([type=range]),select) { background:var(--game-surface); }
+body:not(.dishup-menu) button { background:var(--game-paper); color:var(--game-ink); }
+body:not(.dishup-menu) button:hover:not(:disabled) { background:var(--game-hover); }
+body:not(.dishup-menu) :is(button,input,select):focus-visible { outline-color:var(--game-ink); }
+body:not(.dishup-menu) input[type=range] { accent-color:var(--game-ink); }
+body:not(.dishup-menu) :is(.muted,#photoCredit,#citySearchStatus,.city-suggestion small) { color:var(--game-muted); }
+body:not(.dishup-menu) :is(#status,#selectedCountry) { color:var(--game-ink); }
+body:not(.dishup-menu) #languagePanel { background:var(--game-surface); border-color:var(--game-border); }
+body:not(.dishup-menu) #languagePanel select { background:var(--game-paper); }
+body:not(.dishup-menu) #homeButton { background:var(--game-paper); border-color:var(--game-border); color:var(--game-ink); }
+body:not(.dishup-menu) #homeButton:hover { background:var(--game-hover); }
+body:not(.dishup-menu) #scoreBanner { background:var(--game-ink); color:var(--game-surface); }
+body:not(.dishup-menu) #scoreBanner .active { color:#f8dfac; }
+body:not(.dishup-menu) #timer:not(.timer-warning):not(.timer-danger) { background:var(--game-paper); color:var(--game-ink); border-color:var(--game-border); }
+body:not(.dishup-menu) #dishPhoto { background:var(--game-paper); border-color:var(--game-border); }
+body:not(.dishup-menu) #dishDescription { background:var(--game-paper); border-color:var(--game-line); color:var(--game-text); }
+body:not(.dishup-menu) #worldMap { background:var(--game-paper); border-color:var(--game-border); }
+body:not(.dishup-menu) .leaflet-interactive:focus { outline-color:var(--game-ink); }
+body:not(.dishup-menu) :is(.handoff,.rank-row,.discover) { background:var(--game-paper); border-color:var(--game-border); }
+body:not(.dishup-menu) :is(.summary,.history-round) { border-color:var(--game-line); }
+body:not(.dishup-menu) .history-round { background:var(--game-paper); }
+body:not(.dishup-menu) .history-player { background:var(--game-surface); }
+body:not(.dishup-menu) :is(.history-player th,.history-player td,#results p) { border-bottom-color:var(--game-line); }
+body:not(.dishup-menu) .history-player th { background:var(--game-paper); color:var(--game-ink); }
+body:not(.dishup-menu) .dish-link { background:var(--game-surface); border-color:var(--game-line); color:var(--game-ink); }
+body:not(.dishup-menu) .dish-link:hover { background:var(--game-hover); }
+body:not(.dishup-menu) #citySuggestions { background:var(--game-surface); border-color:var(--game-line); box-shadow:0 8px 24px #501d2224; }
+body:not(.dishup-menu) .city-suggestion { background:var(--game-surface); border-bottom-color:var(--game-line); color:var(--game-text); }
+body:not(.dishup-menu) .city-suggestion:is(:hover,.active) { background:var(--game-hover); }
+/* This dialog is opened from the menu, but is not part of the tray layout. */
+#countrySelector { background:var(--game-surface) !important; border-color:var(--game-border) !important; color:var(--game-ink) !important; box-shadow:0 20px 70px #501d2244 !important; }
+#countrySelector button { background:var(--game-paper); color:var(--game-ink); border-color:var(--game-border); }
+#countrySelector button:hover:not(:disabled) { background:var(--game-hover); }
+#countrySelector button:focus-visible { outline-color:var(--game-ink); }
