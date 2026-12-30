@@ -48,10 +48,25 @@ function start() {
   }
 
   scores = Object.fromEntries(players.map(name => [name, 0]));
-  const pool = challenge !== "world"
-    ? foods.filter(food => food.origin === challengeCountry && food.region)
-    : originalFoods;
-  order = shuffle(pool).slice(0, 5);
+  const country = challenge === "world" ? null : challengeCountry;
+  const poolMode = $("completeRounds").checked;
+  const pool = poolMode
+    ? eligibleDishes(country)
+    : questionPool(country ? "region" : "country", country);
+  if (pool.length < 5) {
+    const notice = {
+      it:"Servono almeno cinque piatti verificati per questa modalità.",
+      en:"This mode requires at least five verified dishes.",
+      fr:"Ce mode nécessite au moins cinq plats vérifiés.",
+      es:"Este modo requiere al menos cinco platos verificados.",
+      de:"Für diesen Modus sind mindestens fünf geprüfte Gerichte erforderlich."
+    };
+    setText("notice", notice[language] || notice.en);
+    return;
+  }
+  setText("notice", "");
+  setupOriginOptions();
+  order = chooseRoundSet(pool,challenge === "world" ? null : challengeCountry);
 
   history = [];
   guesses = [];

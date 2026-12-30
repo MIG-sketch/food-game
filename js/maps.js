@@ -4,6 +4,7 @@
    INTERACTIVE WORLD MAP
    =================================================== */
 
+const mapCountries = new Map(sharedDishes.map(d=>[d.iso,d.origin]));
 let countryMap = null;
 let countryLayer = null;
 let selectedLayer = null;
@@ -13,7 +14,7 @@ let mapLoading = false;
 let mapFailed = false;
 let activeMapKind = null;
 let mapRequestId = 0;
-const ITALY_REGIONS = [...new Set(italianRegionalFoods.map(food => food.region))].sort();
+const ITALY_REGIONS = [...new Set(sharedDishes.filter(d=>d.origin==="Italia" && d.region).map(food => food.region))].sort();
 async function fetchRegionData() {
   const urls = [
     "https://raw.githubusercontent.com/openpolis/geojson-italy/master/geojson/limits_IT_regions.geojson",
@@ -36,7 +37,7 @@ async function fetchOtherRegionData(kind) {
   if (!iso) throw new Error("Unknown country: " + kind);
   // Public ADM1 datasets. These exact URLs have been checked for existence.
   const directSources = {
-    france: "https://raw.githubusercontent.com/codeforgermany/click_that_hood/main/public/data/france-regions.geojson",
+    france: "https://raw.githubusercontent.com/gregoiredavid/france-geojson/master/regions-version-simplifiee.geojson",
     spain: "https://raw.githubusercontent.com/codeforgermany/click_that_hood/main/public/data/spain-communities.geojson",
     japan: "https://raw.githubusercontent.com/codeforgermany/click_that_hood/main/public/data/japan.geojson",
     mexico: "https://raw.githubusercontent.com/codeforgermany/click_that_hood/main/public/data/mexico.geojson",
@@ -86,7 +87,7 @@ async function fetchOtherRegionData(kind) {
 const normalizeRegion = name => {
   const aliases = {"Trentino-Alto Adige/Südtirol":"Trentino-Alto Adige", "Trentino-Alto Adige/Suedtirol":"Trentino-Alto Adige", "Valle d'Aosta/Vallée d'Aoste":"Valle d'Aosta", "Valle d’Aosta":"Valle d'Aosta", "Friuli Venezia Giulia":"Friuli-Venezia Giulia", "Emilia Romagna":"Emilia-Romagna"};
   const cleaned = aliases[name] || name;
-  const all = foods.filter(f=>f.origin===challengeCountry && f.region).map(f=>f.region);
+  const all = sharedDishes.filter(f=>f.origin===challengeCountry && f.region).map(f=>f.region);
   const fold = v => String(v).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/gi, "").toLowerCase();
   const translated = {
     "ile de france":"Île-de-France", "provence alpes cote d azur":"Provence-Alpes-Côte d’Azur",
@@ -96,14 +97,21 @@ const normalizeRegion = name => {
     "madrid":"Comunidad de Madrid", "navarre":"Navarra", "aragon":"Aragón",
     "hokkaido":"Hokkaido", "osaka":"Osaka", "tokyo":"Tokyo", "kyoto":"Kyoto"
   };
-  const candidate = translated[fold(cleaned)] || cleaned;
+  const names = {
+    ...translated, valencia:"Comunitat Valenciana", baleares:"Illes Balears",
+    murcia:"Región de Murcia", castellaleon:"Castilla y León", castillaleon:"Castilla y León",
+    distritofederal:"Ciudad de México", michoacandeocampo:"Michoacán",
+    veracruzdeignaciodelallave:"Veracruz"
+  };
+  const match=Object.keys(names).find(key=>fold(key)===fold(cleaned));
+  const candidate = match ? names[match] : cleaned;
   return all.find(r => fold(r)===fold(candidate)) || candidate;
 };
 async function loadActiveMap() {
   if (!countryMap) return;
   const requestId = ++mapRequestId;
   const kind = challenge;
-  if (activeMapKind === kind && countryLayer) {
+  if (activeMapKind === kind && countryLayer && countryLayer.getLayers().some(layer=>layer.getTooltip().getContent()===(kind==="world"?order[round]?.origin:order[round]?.region))) {
     mapFailed = false;
     mapReady = true;
     show("originFallback", false);
@@ -130,13 +138,17 @@ async function loadActiveMap() {
       style: {color:"#9b6f66", weight:1.5, fillColor:"#ead0b6", fillOpacity:0.5},
       onEachFeature(feature, layer) {
         const props = feature.properties || {};
+        const iso = props["ISO3166-1-Alpha-2"];
         const name = kind !== "world"
-          ? normalizeRegion(props.reg_name || props.den_reg || props.shapeName || props.name_english || props.name || props.NAME_1 || "")
-          : (props.ADMIN || props.name || props.NAME || props.NAME_EN || "");
+          ? normalizeRegion(props.nom || props.reg_name || props.den_reg || props.shapeName || props.name_english || props.name || props.NAME_1 || "")
+          : (mapCountries.get(iso) || props.ADMIN || props.name || props.NAME || props.NAME_EN || "");
         layer.bindTooltip(name, {sticky:true});
         layer.on("click", () => selectCountry(name, layer));
       }
     }).addTo(countryMap);
+    const answers = new Set(countryLayer.getLayers().map(layer=>layer.getTooltip().getContent()));
+    const missing = kind === "world" ? !answers.has(order[round]?.origin) : !answers.has(order[round]?.region);
+    if (missing) throw new Error("Missing geometry for current answer");
     activeMapKind = kind;
     mapReady = true;
     mapFailed = false;
@@ -210,19 +222,8 @@ const aliases = {
 
 function canonicalCountry(value) {
   const name = String(value || "").trim();
-  const cleaned = aliases[name] || name;
-  const all = foods.filter(f=>f.origin===challengeCountry && f.region).map(f=>f.region);
-  const fold = v => String(v).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/gi, "").toLowerCase();
-  const translated = {
-    "ile de france":"Île-de-France", "provence alpes cote d azur":"Provence-Alpes-Côte d’Azur",
-    "andalusia":"Andalucía", "catalonia":"Cataluña", "valencian community":"Comunidad Valenciana",
-    "basque country":"País Vasco", "galicia":"Galicia", "balearic islands":"Islas Baleares",
-    "canary islands":"Canarias", "castile and leon":"Castilla y León", "castile la mancha":"Castilla-La Mancha",
-    "madrid":"Comunidad de Madrid", "navarre":"Navarra", "aragon":"Aragón",
-    "hokkaido":"Hokkaido", "osaka":"Osaka", "tokyo":"Tokyo", "kyoto":"Kyoto"
-  };
-  const candidate = translated[fold(cleaned)] || cleaned;
-  return all.find(r => fold(r)===fold(candidate)) || candidate;
+  const cleaned = aliases[name] || Object.keys(countryTranslations).find(k=>countryTranslations[k][1]===name) || name;
+  return cleaned;
 }
 
 function updateMapLabels() {
@@ -373,7 +374,7 @@ function showMapFallback() {
 function setupOriginOptions() {
   const previous = $("origin").value;
 
-  const countries = challenge !== "world" ? [...new Set(foods.filter(food=>food.origin===challengeCountry && food.region).map(food=>food.region))] : [...new Set(originalFoods.map(food => food.origin))]
+  const countries = challenge !== "world" ? [...new Set(sharedDishes.filter(food=>food.origin===challengeCountry && food.region).map(food=>food.region))] : [...new Set(sharedDishes.map(food => food.origin))]
     .sort((a, b) => countryName(a).localeCompare(countryName(b), language));
 
   $("origin").innerHTML =

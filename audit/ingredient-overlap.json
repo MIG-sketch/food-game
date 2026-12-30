@@ -1,0 +1,116 @@
+[
+  {
+    "a": "dish_000004",
+    "b": "dish_000122",
+    "similarity": 0.8823529411764706,
+    "canonical": false
+  },
+  {
+    "a": "dish_000106",
+    "b": "dish_000142",
+    "similarity": 1,
+    "canonical": false
+  },
+  {
+    "a": "dish_000146",
+    "b": "dish_000147",
+    "similarity": 0.8888888888888888,
+    "canonical": true
+  },
+  {
+    "a": "dish_000084",
+    "b": "dish_000163",
+    "similarity": 0.875,
+    "canonical": false
+  },
+  {
+    "a": "dish_000083",
+    "b": "dish_000167",
+    "similarity": 0.8888888888888888,
+    "canonical": true
+  },
+  {
+    "a": "dish_000085",
+    "b": "dish_000188",
+    "similarity": 0.8,
+    "canonical": false
+  },
+  {
+    "a": "dish_000187",
+    "b": "dish_000193",
+    "similarity": 0.875,
+    "canonical": false
+  },
+  {
+    "a": "dish_000014",
+    "b": "dish_000194",
+    "similarity": 0.8181818181818182,
+    "canonical": false
+  },
+  {
+    "a": "dish_000068",
+    "b": "dish_000223",
+    "similarity": 0.8947368421052632,
+    "canonical": false
+  },
+  {
+    "a": "dish_000040",
+    "b": "dish_000272",
+    "similarity": 0.875,
+    "canonical": false
+  },
+  {
+    "a": "dish_000038",
+    "b": "dish_000276",
+    "similarity": 0.8888888888888888,
+    "canonical": false
+  },
+  {
+    "a": "dish_000150",
+    "b": "dish_000299",
+    "similarity": 0.75,
+    "canonical": false
+  },
+  {
+    "a": "dish_000268",
+    "b": "dish_000513",
+    "similarity": 0.75,
+    "canonical": false
+  },
+  {
+    "a": "dish_000272",
+    "b": "dish_000514",
+    "similarity": 0.75,
+    "canonical": false
+  },
+  {
+    "a": "dish_000084",
+    "b": "dish_000630",
+    "similarity": 0.875,
+    "canonical": false
+  },
+  {
+    "a": "dish_000163",
+    "b": "dish_000630",
+    "similarity": 0.7777777777777778,
+    "canonical": false
+  },
+  {
+    "a": "dish_000084",
+    "b": "dish_000728",
+    "similarity": 0.875,
+    "canonical": false
+  },
+  {
+    "a": "dish_000163",
+    "b": "dish_000728",
+    "similarity": 0.7777777777777778,
+    "canonical": false
+  },
+  {
+    "a": "dish_000630",
+    "b": "dish_000728",
+    "similarity": 0.7777777777777778,
+    "canonical": false
+  }
+]

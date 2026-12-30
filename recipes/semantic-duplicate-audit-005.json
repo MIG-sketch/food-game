@@ -1,0 +1,517 @@
+{
+  "scope": "640 prior culinary entries; all pairs screened. No changes applied.",
+  "pairCount": 204480,
+  "reviewedCases": [
+    {
+      "recipeA": {
+        "name": "Gazpacho",
+        "id": "Spagna::gazpacho",
+        "country": "Spagna"
+      },
+      "recipeB": {
+        "name": "Gazpacho andaluz",
+        "id": "Spagna::gazpacho andaluz",
+        "country": "Spagna"
+      },
+      "classification": "duplicate_semantic_confirmed",
+      "evidenceNoteIT": "Il secondo nome specifica la forma andalusa del medesimo gazpacho già registrato; ingredienti e metodo coincidono. Le diverse proporzioni non bastano a definire due piatti.",
+      "commonIngredientKeys": [
+        "bellpepper",
+        "bread",
+        "cucumber",
+        "garlic",
+        "oil",
+        "salt",
+        "tomato",
+        "vinegar"
+      ],
+      "sources": [
+        {
+          "title": "Spain.info — gazpacho",
+          "url": "https://www.spain.info/en/recipe/gazpacho/",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "action": "none_pending_approval"
+    },
+    {
+      "recipeA": {
+        "name": "Flammekueche",
+        "id": "Francia::flammekueche",
+        "country": "Francia"
+      },
+      "recipeB": {
+        "name": "Tarte flambée",
+        "id": "Francia::tarte flambee",
+        "country": "Francia"
+      },
+      "classification": "duplicate_semantic_confirmed",
+      "evidenceNoteIT": "Nome alsaziano e francese della stessa specialità; entrambe le schede descrivono una focaccia sottile con crème fraîche, cipolla e pancetta.",
+      "commonIngredientKeys": [
+        "bacon",
+        "cremeFraiche",
+        "flour",
+        "oil",
+        "onion",
+        "pepper",
+        "salt",
+        "water"
+      ],
+      "sources": [
+        {
+          "title": "Visit Alsace — Gastronomie alsacienne",
+          "url": "https://www.visit.alsace/en/wine-and-cuisine/alsatian-gourmet-specialities/",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "action": "none_pending_approval"
+    },
+    {
+      "recipeA": {
+        "name": "Hilsa curry",
+        "id": "Bangladesh::hilsa curry",
+        "country": "Bangladesh"
+      },
+      "recipeB": {
+        "name": "Shorshe ilish",
+        "id": "India::shorshe ilish",
+        "country": "India"
+      },
+      "classification": "probable_overlap_review",
+      "evidenceNoteIT": "Il curry della scheda generica usa lo stesso pesce, senape, peperoncino e olio di senape della preparazione shorshe ilish; il curry di hilsa è una categoria più ampia. Verificare con fonti bengalesi.",
+      "commonIngredientKeys": [
+        "chili",
+        "hilsa",
+        "mustardOil",
+        "mustardSeeds",
+        "salt",
+        "turmeric",
+        "water"
+      ],
+      "sources": [
+        {
+          "title": "TasteAtlas — Shorshe ilish",
+          "url": "https://www.tasteatlas.com/shorshe-ilish",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "action": "none_pending_approval"
+    },
+    {
+      "recipeA": {
+        "name": "Momo",
+        "id": "Nepal::momo",
+        "country": "Nepal"
+      },
+      "recipeB": {
+        "name": "Momos di Sikkim",
+        "id": "India::momos di sikkim",
+        "country": "India"
+      },
+      "classification": "probable_overlap_review",
+      "evidenceNoteIT": "Entrambe le schede sono ravioli al vapore con ripieno di maiale e cavolo quasi identico. Il Sikkim ha una tradizione regionale di momo, ma manca una distinzione sufficiente fra le ricette qui riportate.",
+      "commonIngredientKeys": [
+        "cabbage",
+        "garlic",
+        "ginger",
+        "onion",
+        "porkMinced",
+        "salt",
+        "soySauce",
+        "wonton"
+      ],
+      "sources": [
+        {
+          "title": "Sikkim Tourism — Cuisine",
+          "url": "https://www.sikkimtourism.gov.in/about/cuisine",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "action": "none_pending_approval"
+    },
+    {
+      "recipeA": {
+        "name": "Okonomiyaki",
+        "id": "Giappone::okonomiyaki",
+        "country": "Giappone"
+      },
+      "recipeB": {
+        "name": "Okonomiyaki di Osaka",
+        "id": "Giappone::okonomiyaki di osaka",
+        "country": "Giappone"
+      },
+      "classification": "probable_overlap_review",
+      "evidenceNoteIT": "Il record generico rappresenta già lo stile mescolato di Osaka; il dashi aggiunto non dimostra due identità gastronomiche.",
+      "commonIngredientKeys": [
+        "bonito",
+        "cabbage",
+        "egg",
+        "flour",
+        "mayo",
+        "neutral",
+        "okosauce",
+        "porkbelly",
+        "spring"
+      ],
+      "sources": [
+        {
+          "title": "JNTO — Okonomiyaki guide",
+          "url": "https://faq.japan-travel.jnto.go.jp/en/guide/okonomiyaki-guide/",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "action": "none_pending_approval"
+    },
+    {
+      "recipeA": {
+        "name": "Okonomiyaki di Osaka",
+        "id": "Giappone::okonomiyaki di osaka",
+        "country": "Giappone"
+      },
+      "recipeB": {
+        "name": "Hiroshima okonomiyaki",
+        "id": "Giappone::hiroshima okonomiyaki",
+        "country": "Giappone"
+      },
+      "classification": "recognized_regional_variant",
+      "evidenceNoteIT": "Stile Osaka con impasto mescolato; Hiroshima tradizionalmente stratificato e con noodles. Conservare separatamente.",
+      "commonIngredientKeys": [
+        "bonito",
+        "cabbage",
+        "egg",
+        "flour",
+        "neutral",
+        "okosauce",
+        "porkbelly"
+      ],
+      "sources": [
+        {
+          "title": "JNTO — Okonomiyaki guide",
+          "url": "https://faq.japan-travel.jnto.go.jp/en/guide/okonomiyaki-guide/",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "action": "none_pending_approval"
+    },
+    {
+      "recipeA": {
+        "name": "Ramen",
+        "id": "Giappone::ramen",
+        "country": "Giappone"
+      },
+      "recipeB": {
+        "name": "Hakata ramen",
+        "id": "Giappone::hakata ramen",
+        "country": "Giappone"
+      },
+      "classification": "recognized_regional_variant",
+      "evidenceNoteIT": "La scheda Hakata ha brodo di ossa di maiale e identità regionale; la scheda generica ha brodo di pollo.",
+      "commonIngredientKeys": [
+        "egg",
+        "garlic",
+        "ginger",
+        "porkbelly",
+        "ramen",
+        "soySauce",
+        "spring",
+        "water"
+      ],
+      "sources": [
+        {
+          "title": "Government of Japan — Regional ramen",
+          "url": "https://www.gov-online.go.jp/hlj/en/june_2024/june_2024-10.html",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "action": "none_pending_approval"
+    },
+    {
+      "recipeA": {
+        "name": "Sushi nigiri",
+        "id": "Giappone::sushi nigiri",
+        "country": "Giappone"
+      },
+      "recipeB": {
+        "name": "Edomae sushi",
+        "id": "Giappone::edomae sushi",
+        "country": "Giappone"
+      },
+      "classification": "probable_overlap_review",
+      "evidenceNoteIT": "Edomae è una tradizione storica riconosciuta, ma la scheda attuale non codifica chiaramente trattamenti tradizionali del pesce; possibile sovrapposizione con nigiri. Non è automaticamente un sinonimo.",
+      "commonIngredientKeys": [
+        "riceVinegar",
+        "salmon",
+        "salt",
+        "soySauce",
+        "sugar",
+        "sushiRice"
+      ],
+      "sources": [
+        {
+          "title": "Go Tokyo — Sushi in Tokyo",
+          "url": "https://www.gotokyo.org/en/story/guide/from-skipjack-to-salmon-a-guide-to-eating-sushi-in-tokyo/index.html",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "action": "none_pending_approval"
+    },
+    {
+      "recipeA": {
+        "name": "Farinata di ceci",
+        "id": "Italia::farinata di ceci",
+        "country": "Italia"
+      },
+      "recipeB": {
+        "name": "Socca",
+        "id": "Francia::socca",
+        "country": "Francia"
+      },
+      "classification": "recognized_shared_regional_tradition",
+      "evidenceNoteIT": "Stessa famiglia ligure-nizzarda: ricette quasi identiche ma denominazioni territoriali tradizionali documentate. Non trattare come due origini esclusive. Richiede decisione editoriale per quiz.",
+      "commonIngredientKeys": [
+        "chickpeaFlour",
+        "oil",
+        "pepper",
+        "salt",
+        "water"
+      ],
+      "sources": [
+        {
+          "title": "Provence Alpes Côte d’Azur — Socca",
+          "url": "https://provence-alpes-cotedazur.com/en/things-to-do/wine-and-gastronomy/cooking-recipes/recipe-nice-style-socca/",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "action": "none_pending_approval"
+    },
+    {
+      "recipeA": {
+        "name": "Biryani",
+        "id": "India::biryani",
+        "country": "India"
+      },
+      "recipeB": {
+        "name": "Hyderabadi biryani",
+        "id": "India::hyderabadi biryani",
+        "country": "India"
+      },
+      "classification": "recognized_regional_variant",
+      "evidenceNoteIT": "La cucina di Hyderabad ha uno stile di biryani riconosciuto. La distinzione va esplicitata con metodo e stratificazione, evitando una domanda duplicata sulla versione generica.",
+      "commonIngredientKeys": [
+        "basmati",
+        "chicken",
+        "cilantro",
+        "garam",
+        "garlic",
+        "ghee",
+        "ginger",
+        "mint",
+        "onion",
+        "saffron",
+        "salt",
+        "yogurt"
+      ],
+      "sources": [
+        {
+          "title": "Telangana Tourism — Where to eat",
+          "url": "https://www.tourism.telangana.gov.in/page/where-eat",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "action": "none_pending_approval"
+    },
+    {
+      "recipeA": {
+        "name": "Mantı",
+        "id": "Turchia::mantı",
+        "country": "Turchia"
+      },
+      "recipeB": {
+        "name": "Manti uzbeki",
+        "id": "Uzbekistan::manti uzbeki",
+        "country": "Uzbekistan"
+      },
+      "classification": "distinct_regional_traditions_review",
+      "evidenceNoteIT": "Dimensione, cottura, ripieno e servizio differiscono nelle ricette: piccoli ravioli bolliti con yogurt contro ravioli più grandi a vapore. Origini non esclusive; servono fonti specifiche aggiuntive.",
+      "commonIngredientKeys": [
+        "flour",
+        "onion",
+        "salt",
+        "water",
+        "yogurt"
+      ],
+      "sources": [],
+      "action": "none_pending_approval"
+    },
+    {
+      "recipeA": {
+        "name": "Pierogi",
+        "id": "Polonia::pierogi",
+        "country": "Polonia"
+      },
+      "recipeB": {
+        "name": "Varenyky z kartopleiu",
+        "id": "Ucraina::varenyky z kartopleiu",
+        "country": "Ucraina"
+      },
+      "classification": "shared_family_review",
+      "evidenceNoteIT": "Farcitura di patate e metodo simili; tradizioni polacca e ucraina riconosciute ma il catalogo va differenziato nei dettagli e nel servizio.",
+      "commonIngredientKeys": [
+        "butter",
+        "flour",
+        "onion",
+        "potato",
+        "salt",
+        "water"
+      ],
+      "sources": [],
+      "action": "none_pending_approval"
+    },
+    {
+      "recipeA": {
+        "name": "Kartoffelpuffer",
+        "id": "Germania::kartoffelpuffer",
+        "country": "Germania"
+      },
+      "recipeB": {
+        "name": "Deruny",
+        "id": "Ucraina::deruny",
+        "country": "Ucraina"
+      },
+      "classification": "shared_family_review",
+      "evidenceNoteIT": "Frittelle di patate grattugiate con diverso accompagnamento; non attribuire invenzioni esclusive.",
+      "commonIngredientKeys": [
+        "egg",
+        "flour",
+        "onion",
+        "potato",
+        "salt"
+      ],
+      "sources": [],
+      "action": "none_pending_approval"
+    },
+    {
+      "recipeA": {
+        "name": "Migas extremeñas",
+        "id": "Spagna::migas extremenas",
+        "country": "Spagna"
+      },
+      "recipeB": {
+        "name": "Migas aragonesas",
+        "id": "Spagna::migas aragonesas",
+        "country": "Spagna"
+      },
+      "classification": "regional_variant_review",
+      "evidenceNoteIT": "Varianti regionali denominate: ricette attuali quasi identiche; verificare ingredienti e accompagnamenti distintivi.",
+      "commonIngredientKeys": [
+        "bacon",
+        "bread",
+        "chorizo",
+        "garlic",
+        "oil",
+        "salt",
+        "water"
+      ],
+      "sources": [],
+      "action": "none_pending_approval"
+    },
+    {
+      "recipeA": {
+        "name": "Jollof rice",
+        "id": "Nigeria::jollof rice",
+        "country": "Nigeria"
+      },
+      "recipeB": {
+        "name": "Riz gras ivoirien",
+        "id": "Costa d'Avorio::riz gras ivoirien",
+        "country": "Costa d'Avorio"
+      },
+      "classification": "shared_family_review",
+      "evidenceNoteIT": "Famiglia del riso al pomodoro dell’Africa occidentale; non sono automaticamente sinonimi, verificare metodo, condimenti e contesto.",
+      "commonIngredientKeys": [
+        "bellpepper",
+        "chili",
+        "longRice",
+        "onion",
+        "tomato",
+        "tomatoPaste"
+      ],
+      "sources": [],
+      "action": "none_pending_approval"
+    }
+  ],
+  "automatedScreening": {
+    "method": "Jaccard overlap of non-generic ingredient keys plus normalized title similarity, not a semantic adjudication",
+    "limitations": "Different ingredient codes, names and cooking methods may hide duplicates or yield false hits. Historical and culinary review remains necessary.",
+    "candidates": [
+      {
+        "recipeA": "Croissant",
+        "recipeB": "Baursak",
+        "ingredientJaccard": 1.0,
+        "nameSimilarity": 0.375,
+        "sharedNonGenericIngredientKeys": [
+          "flour",
+          "milk",
+          "yeast"
+        ],
+        "classification": "unreviewed_machine_candidate_not_a_duplicate_finding"
+      },
+      {
+        "recipeA": "Piperade",
+        "recipeB": "Menemen",
+        "ingredientJaccard": 1.0,
+        "nameSimilarity": 0.267,
+        "sharedNonGenericIngredientKeys": [
+          "bellpepper",
+          "chili",
+          "tomato"
+        ],
+        "classification": "unreviewed_machine_candidate_not_a_duplicate_finding"
+      },
+      {
+        "recipeA": "Appam",
+        "recipeB": "Egg hoppers",
+        "ingredientJaccard": 1.0,
+        "nameSimilarity": 0.25,
+        "sharedNonGenericIngredientKeys": [
+          "coconutMilk",
+          "riceFlour",
+          "yeast"
+        ],
+        "classification": "unreviewed_machine_candidate_not_a_duplicate_finding"
+      },
+      {
+        "recipeA": "Varenyky z kartopleiu",
+        "recipeB": "Deruny",
+        "ingredientJaccard": 1.0,
+        "nameSimilarity": 0.222,
+        "sharedNonGenericIngredientKeys": [
+          "flour",
+          "potato",
+          "sourCream"
+        ],
+        "classification": "unreviewed_machine_candidate_not_a_duplicate_finding"
+      },
+      {
+        "recipeA": "Lasagne alla bolognese",
+        "recipeB": "Vincisgrassi",
+        "ingredientJaccard": 0.917,
+        "nameSimilarity": 0.176,
+        "sharedNonGenericIngredientKeys": [
+          "beefMinced",
+          "carrot",
+          "celery",
+          "flour",
+          "lasagna",
+          "milk",
+          "nutmeg",
+          "parm",
+          "passata",
+          "porkMinced",
+          "wineRed"
+        ],
+        "classification": "unreviewed_machine_candidate_not_a_duplicate_finding"
+      }
+    ]
+  }
+}

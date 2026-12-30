@@ -14,18 +14,20 @@ function renderRoundResults() {
 
     html += `
       <div class="summary">
-        <h3>${escapeHTML(entry.player)} — +${r.pts} pt</h3>
+        <h3>${escapeHTML(entry.player)} — +${r.pts} / ${r.maximum} pt</h3>
         <p>${escapeHTML(challenge !== "world" ? regionalText(2) : t("country"))}:
           ${escapeHTML(a.origin ? (challenge !== "world" ? a.origin : countryName(a.origin)) : "—")}
           (${escapeHTML(challenge !== "world" ? food.region : countryName(food.origin))}) — ${r.countryPoints} pt
         </p>
+    `;
+    if (food.questions.century) html += `
         <p>${escapeHTML(t("centuryShort"))}:
           ${roman(a.century)}
-          (${roman(century(food.year))}) — ${r.centuryPoints} pt
+          (${food.centuries.map(n=>roman(n)).join(" / ")}) — ${r.centuryPoints} pt
         </p>
     `;
 
-    for (const [key, labelKey] of specs) {
+    for (const [key, labelKey] of roundSpecs(food)) {
       html += `
         <p>${escapeHTML(t(labelKey))}:
           ${a[key]} (${food[key]}) — ${r.values[key]} pt
@@ -36,12 +38,13 @@ function renderRoundResults() {
     html += "</div>";
   }
 
-  html += `
+  if (food.questions.century) html += `
     <p class="muted">
       <b>${escapeHTML(t("historicalNote"))}:</b>
       ${escapeHTML(t("historicalGeneric"))}
     </p>
-    <small>${escapeHTML(t("approximate"))}</small>
+    `;
+  if(roundSpecs(food).length) html += `<small>${escapeHTML(t("approximate")+" · "+(food.reference||""))}</small>
   `;
 
   $("results").innerHTML = html;
@@ -70,7 +73,7 @@ function renderFinalHistory() {
     html += `
       <div class="rank-row">
         <strong>${index + 1}° ${escapeHTML(name)}</strong>
-        <strong>${score} pt</strong>
+        <strong>${score} / ${history.reduce((s,h)=>s+roundMaximum(h.food),0)} pt</strong>
       </div>
     `;
   });
@@ -95,15 +98,15 @@ function renderFinalHistory() {
 
       const rows = [
         [challenge !== "world" ? regionalText(2) : t("country"), a.origin ? (challenge !== "world" ? a.origin : countryName(a.origin)) : "—", challenge !== "world" ? food.region : countryName(food.origin), r.countryPoints],
-        [t("centuryShort"), roman(a.century), roman(century(food.year)), r.centuryPoints],
-        ...specs.map(([key, labelKey]) => [
+        ...(food.questions.century ? [[t("centuryShort"), roman(a.century), food.centuries.map(n=>roman(n)).join(" / "), r.centuryPoints]] : []),
+        ...roundSpecs(food).map(([key, labelKey]) => [
           t(labelKey), a[key], food[key], r.values[key]
         ])
       ];
 
       html += `
         <div class="history-player">
-          <h4>${escapeHTML(entry.player)} · +${r.pts} pt</h4>
+          <h4>${escapeHTML(entry.player)} · +${r.pts} / ${r.maximum} pt</h4>
           <div class="history-scroll">
             <table>
               <thead>

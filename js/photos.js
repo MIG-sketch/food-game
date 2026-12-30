@@ -40,7 +40,7 @@ async function showDishPhoto(food) {
   try {
     await loadPhotoManifest();
     if (request !== photoRequest) return;
-    const entry = DishupPhotoArchive.entry(food.name);
+    const entry = DishupPhotoArchive.entry(food.id);
     const url = DishupPhotoArchive.url(entry);
     if (!url) return;
     await new Promise((resolve, reject) => {

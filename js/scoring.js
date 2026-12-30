@@ -5,11 +5,12 @@
    =================================================== */
 
 function scoreAnswer(answer, food) {
+  if (!sharedDishes.includes(food) || !(challenge === "world" ? food.questions.country : food.questions.region && food.origin === challengeCountry)) throw new Error("Unverified dish");
   const countryPoints =
     (challenge !== "world" ? normalizeRegion(answer.origin) === food.region : canonicalCountry(answer.origin) === canonicalCountry(food.origin))
       ? 7 : 0;
 
-  const difference = Math.abs(answer.century - century(food.year));
+  const difference = !food.questions.century || !Number.isInteger(answer.century) ? Infinity : Math.min(...food.centuries.map(n=>Math.abs(answer.century-n)));
 
   const centuryPoints =
     difference === 0 ? 10 :
@@ -18,7 +19,7 @@ function scoreAnswer(answer, food) {
   const values = {};
   let total = countryPoints + centuryPoints;
 
-  for (const [key] of specs) {
+  for (const [key] of roundSpecs(food)) {
     const delta = Math.abs(answer[key] - food[key]);
     const tolerance = key === "cal" ? 50 : 5;
 
@@ -31,6 +32,7 @@ function scoreAnswer(answer, food) {
   }
 
   return {
+    maximum: roundMaximum(food),
     pts: total,
     countryPoints,
     centuryPoints,

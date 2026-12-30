@@ -1,0 +1,196 @@
+﻿region,iso,country,initial,b005,after005,b006,b007,b008,final
+Africa,DZ,Algeria,2,0,2,0,1,0,3
+Africa,AO,Angola,0,1,1,1,0,1,3
+Africa,BJ,Benin,0,0,0,1,1,1,3
+Africa,BW,Botswana,0,1,1,0,1,1,3
+Africa,BF,Burkina Faso,0,1,1,1,0,0,2
+Africa,BI,Burundi,0,1,1,0,1,1,3
+Africa,CM,Camerun,6,0,6,0,0,0,6
+Africa,CV,Capo Verde,0,0,0,1,2,0,3
+Africa,TD,Ciad,0,1,1,1,0,1,3
+Africa,KM,Comore,0,1,1,1,0,1,3
+Africa,CI,Costa d'Avorio,6,0,6,0,0,0,6
+Africa,EG,Egitto,6,0,6,0,0,0,6
+Africa,ER,Eritrea,0,1,1,0,1,1,3
+Africa,SZ,Eswatini,0,0,0,1,1,0,2
+Africa,ET,Etiopia,6,0,6,0,0,0,6
+Africa,GA,Gabon,0,1,1,1,0,1,3
+Africa,GM,Gambia,0,1,1,1,0,1,3
+Africa,GH,Ghana,6,0,6,0,0,0,6
+Africa,DJ,Gibuti,0,1,1,0,1,1,3
+Africa,GN,Guinea,0,0,0,1,1,1,3
+Africa,GW,Guinea-Bissau,0,1,1,0,1,1,3
+Africa,GQ,Guinea Equatoriale,0,1,1,1,1,0,3
+Africa,KE,Kenya,6,0,6,0,0,0,6
+Africa,LS,Lesotho,0,1,1,1,0,0,2
+Africa,LR,Liberia,0,0,0,1,1,1,3
+Africa,LY,Libia,0,1,1,1,0,1,3
+Africa,MG,Madagascar,0,1,1,0,1,1,3
+Africa,MW,Malawi,0,1,1,1,0,1,3
+Africa,ML,Mali,0,0,0,1,1,1,3
+Africa,MA,Marocco,6,0,6,0,0,0,6
+Africa,MR,Mauritania,0,1,1,1,0,0,2
+Africa,MU,Mauritius,0,1,1,0,1,1,3
+Africa,MZ,Mozambico,0,1,1,1,1,0,3
+Africa,NA,Namibia,0,0,0,1,1,1,3
+Africa,NE,Niger,0,1,1,0,1,1,3
+Africa,NG,Nigeria,6,0,6,0,0,0,6
+Africa,CF,Repubblica Centrafricana,0,1,1,1,0,1,3
+Africa,CG,Repubblica del Congo,0,1,1,1,0,1,3
+Africa,CD,Repubblica Democratica del Congo,0,0,0,1,1,0,2
+Africa,RW,Ruanda,2,0,2,0,1,0,3
+Africa,ST,São Tomé e Príncipe,0,1,1,0,1,1,3
+Africa,SN,Senegal,6,0,6,0,0,0,6
+Africa,SC,Seychelles,0,1,1,1,0,1,3
+Africa,SL,Sierra Leone,0,1,1,1,0,1,3
+Africa,SO,Somalia,0,0,0,1,2,0,3
+Africa,ZA,Sudafrica,6,0,6,0,0,0,6
+Africa,SD,Sudan,0,1,1,0,1,1,3
+Africa,SS,Sudan del Sud,0,1,1,1,0,0,2
+Africa,TZ,Tanzania,6,0,6,0,0,0,6
+Africa,TG,Togo,0,1,1,0,1,1,3
+Africa,TN,Tunisia,6,0,6,0,0,0,6
+Africa,UG,Uganda,2,0,2,0,1,0,3
+Africa,ZM,Zambia,0,0,0,1,1,1,3
+Africa,ZW,Zimbabwe,0,1,1,1,0,1,3
+Asia,AF,Afghanistan,2,0,2,0,1,0,3
+Asia,SA,Arabia Saudita,0,1,1,1,0,1,3
+Asia,AM,Armenia,2,0,2,0,1,0,3
+Asia,AZ,Azerbaigian,0,0,0,1,1,1,3
+Asia,BH,Bahrein,0,1,1,0,1,1,3
+Asia,BD,Bangladesh,6,0,6,0,0,0,6
+Asia,BT,Bhutan,0,1,1,1,0,0,2
+Asia,BN,Brunei,0,1,1,0,2,0,3
+Asia,KH,Cambogia,6,0,6,0,0,0,6
+Asia,CN,Cina,6,0,6,0,0,0,6
+Asia,CY,Cipro,0,0,0,1,1,1,3
+Asia,KP,Corea del Nord,0,1,1,1,0,1,3
+Asia,KR,Corea del Sud,7,0,7,0,0,0,7
+Asia,AE,Emirati Arabi Uniti,0,1,1,1,0,1,3
+Asia,PH,Filippine,6,0,6,0,0,0,6
+Asia,GE,Georgia,6,0,6,0,0,0,6
+Asia,JP,Giappone,42,0,42,0,0,0,42
+Asia,JO,Giordania,0,0,0,1,1,1,3
+Asia,IN,India,48,0,48,0,0,0,48
+Asia,ID,Indonesia,6,0,6,0,0,0,6
+Asia,IR,Iran,6,0,6,0,0,0,6
+Asia,IQ,Iraq,0,1,1,0,1,0,2
+Asia,IL,Israele,0,1,1,1,0,1,3
+Asia,KZ,Kazakistan,2,0,2,0,1,0,3
+Asia,KG,Kirghizistan,0,1,1,0,1,1,3
+Asia,KW,Kuwait,0,0,0,1,2,0,3
+Asia,LA,Laos,6,0,6,0,0,0,6
+Asia,LB,Libano,6,0,6,0,0,0,6
+Asia,MY,Malesia,6,0,6,0,0,0,6
+Asia,MV,Maldive,0,1,1,1,0,1,3
+Asia,MN,Mongolia,0,1,1,1,0,1,3
+Asia,MM,Myanmar,0,1,1,0,1,0,2
+Asia,NP,Nepal,6,0,6,0,0,0,6
+Asia,OM,Oman,0,0,0,1,1,1,3
+Asia,PK,Pakistan,6,0,6,0,0,0,6
+Asia,PS,Palestina,0,1,1,1,0,1,3
+Asia,QA,Qatar,0,1,1,1,0,1,3
+Asia,SG,Singapore,0,0,0,1,1,1,3
+Asia,SY,Siria,0,1,1,0,2,0,3
+Asia,LK,Sri Lanka,6,0,6,0,0,0,6
+Asia,TJ,Tagikistan,0,1,1,1,0,0,2
+Asia,TH,Thailandia,6,0,6,0,0,0,6
+Asia,TL,Timor Est,0,1,1,0,1,1,3
+Asia,TR,Turchia,6,0,6,0,0,0,6
+Asia,TM,Turkmenistan,0,0,0,1,1,1,3
+Asia,UZ,Uzbekistan,6,0,6,0,0,0,6
+Asia,VN,Vietnam,6,0,6,0,0,0,6
+Asia,YE,Yemen,0,1,1,1,0,1,3
+Europa,AL,Albania,0,1,1,1,0,1,3
+Europa,AD,Andorra,0,1,1,0,1,1,3
+Europa,AT,Austria,6,0,6,0,0,0,6
+Europa,BE,Belgio,0,1,1,0,1,1,3
+Europa,BY,Bielorussia,0,1,1,1,0,0,2
+Europa,BA,Bosnia ed Erzegovina,0,1,1,1,1,0,3
+Europa,BG,Bulgaria,0,0,0,1,1,1,3
+Europa,CZ,Cechia,6,0,6,0,0,0,6
+Europa,VA,Santa Sede (Città del Vaticano),0,0,0,2,0,0,2
+Europa,HR,Croazia,0,1,1,0,1,1,3
+Europa,DK,Danimarca,0,1,1,1,0,1,3
+Europa,EE,Estonia,0,0,0,1,1,1,3
+Europa,FI,Finlandia,2,0,2,0,1,0,3
+Europa,FR,Francia,37,0,37,0,0,0,37
+Europa,DE,Germania,6,0,6,0,0,0,6
+Europa,GR,Grecia,9,0,9,0,0,0,9
+Europa,IE,Irlanda,6,0,6,0,0,0,6
+Europa,IS,Islanda,0,1,1,1,0,1,3
+Europa,IT,Italia,65,0,65,0,0,0,65
+Europa,LV,Lettonia,0,1,1,0,1,0,2
+Europa,LI,Liechtenstein,0,1,1,1,0,1,3
+Europa,LT,Lituania,0,0,0,1,1,1,3
+Europa,LU,Lussemburgo,0,1,1,0,2,0,3
+Europa,MK,Macedonia del Nord,0,1,1,1,0,1,3
+Europa,MT,Malta,0,0,0,1,1,1,3
+Europa,MD,Moldavia,0,1,1,1,0,0,2
+Europa,MC,Monaco,0,1,1,0,1,1,3
+Europa,ME,Montenegro,0,1,1,1,0,1,3
+Europa,NO,Norvegia,0,0,0,1,1,1,3
+Europa,NL,Paesi Bassi,0,1,1,1,0,1,3
+Europa,PL,Polonia,6,0,6,0,0,0,6
+Europa,PT,Portogallo,6,0,6,0,0,0,6
+Europa,GB,Regno Unito,11,0,11,0,0,0,11
+Europa,RO,Romania,6,0,6,0,0,0,6
+Europa,RU,Russia,0,1,1,0,1,1,3
+Europa,SM,San Marino,0,0,0,1,2,0,3
+Europa,RS,Serbia,0,1,1,1,0,0,2
+Europa,SK,Slovacchia,0,1,1,0,1,1,3
+Europa,SI,Slovenia,0,0,0,1,1,1,3
+Europa,ES,Spagna,42,0,42,0,0,0,42
+Europa,SE,Svezia,2,0,2,0,1,0,3
+Europa,CH,Svizzera,0,1,1,1,0,1,3
+Europa,UA,Ucraina,6,0,6,0,0,0,6
+Europa,HU,Ungheria,6,0,6,0,0,0,6
+Americhe,AG,Antigua e Barbuda,0,1,1,1,0,1,3
+Americhe,AR,Argentina,6,0,6,0,0,0,6
+Americhe,BS,Bahamas,0,0,0,1,1,1,3
+Americhe,BB,Barbados,0,1,1,0,1,1,3
+Americhe,BZ,Belize,0,1,1,1,0,0,2
+Americhe,BO,Bolivia,6,0,6,0,0,0,6
+Americhe,BR,Brasile,7,0,7,0,0,0,7
+Americhe,CA,Canada,6,0,6,0,0,0,6
+Americhe,CL,Cile,6,0,6,0,0,0,6
+Americhe,CO,Colombia,6,0,6,0,0,0,6
+Americhe,CR,Costa Rica,0,1,1,1,0,1,3
+Americhe,CU,Cuba,6,0,6,0,0,0,6
+Americhe,DM,Dominica,0,0,0,1,2,0,3
+Americhe,EC,Ecuador,2,0,2,0,1,0,3
+Americhe,SV,El Salvador,6,0,6,0,0,0,6
+Americhe,JM,Giamaica,6,0,6,0,0,0,6
+Americhe,GD,Grenada,0,1,1,0,1,1,3
+Americhe,GT,Guatemala,2,0,2,0,1,0,3
+Americhe,GY,Guyana,0,1,1,1,0,1,3
+Americhe,HT,Haiti,0,1,1,0,1,1,3
+Americhe,HN,Honduras,0,0,0,1,1,0,2
+Americhe,MX,Messico,44,0,44,0,0,0,44
+Americhe,NI,Nicaragua,0,1,1,1,0,1,3
+Americhe,PA,Panama,0,1,1,1,0,1,3
+Americhe,PY,Paraguay,0,1,1,0,1,1,3
+Americhe,PE,Perù,6,0,6,0,0,0,6
+Americhe,DO,Repubblica Dominicana,2,0,2,0,1,0,3
+Americhe,KN,Saint Kitts e Nevis,0,0,0,1,1,1,3
+Americhe,LC,Saint Lucia,0,1,1,1,1,0,3
+Americhe,VC,Saint Vincent e Grenadine,0,1,1,1,0,0,2
+Americhe,US,Stati Uniti,6,0,6,0,0,0,6
+Americhe,SR,Suriname,0,1,1,0,1,1,3
+Americhe,TT,Trinidad e Tobago,0,0,0,1,1,1,3
+Americhe,UY,Uruguay,0,1,1,1,0,1,3
+Americhe,VE,Venezuela,6,0,6,0,0,0,6
+Oceania,AU,Australia,6,0,6,0,0,0,6
+Oceania,FJ,Figi,0,1,1,1,0,1,3
+Oceania,KI,Kiribati,0,1,1,1,0,0,2
+Oceania,MH,Isole Marshall,0,0,0,1,1,1,3
+Oceania,SB,Isole Salomone,0,1,1,0,1,1,3
+Oceania,FM,Micronesia,0,1,1,1,0,1,3
+Oceania,NR,Nauru,0,0,0,1,1,1,3
+Oceania,NZ,Nuova Zelanda,6,0,6,0,0,0,6
+Oceania,PW,Palau,0,1,1,0,2,0,3
+Oceania,PG,Papua Nuova Guinea,0,1,1,1,0,1,3
+Oceania,WS,Samoa,0,1,1,1,0,1,3
+Oceania,TO,Tonga,0,0,0,1,1,0,2
+Oceania,TV,Tuvalu,0,1,1,0,1,1,3
+Oceania,VU,Vanuatu,0,1,1,1,0,1,3
