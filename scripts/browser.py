@@ -19,7 +19,7 @@ def route(r):
     r.abort()
 with sync_playwright() as pw:
     engine=os.environ.get('BROWSER_ENGINE','local')
-    browser=pw.webkit.launch(executable_path=pw.webkit.executable_path) if engine=='webkit' else pw.chromium.launch(executable_path=shutil.which('chromium') if engine=='local' else None)
+    browser=pw.webkit.launch(executable_path=pw.webkit.executable_path) if engine=='webkit' else pw.chromium.launch(executable_path=shutil.which('google-chrome' if engine=='chrome' else 'chromium'))
     errors=[]
     for device in [None,'iPhone 13','Pixel 5']:
         opts=dict(pw.devices[device]) if device else {}
