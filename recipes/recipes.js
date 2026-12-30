@@ -1,50 +1,41 @@
 "use strict";
 (function () {
-  const regions = {Italia:"IT",Giappone:"JP",Cina:"CN","Corea del Sud":"KR",Thailandia:"TH",Vietnam:"VN",Indonesia:"ID",Filippine:"PH","Regno Unito":"GB",India:"IN",Pakistan:"PK",Nepal:"NP","Sri Lanka":"LK",Bangladesh:"BD",Libano:"LB",Egitto:"EG",Tunisia:"TN",Marocco:"MA",Turchia:"TR",Iran:"IR",Etiopia:"ET",Nigeria:"NG",Ghana:"GH",Senegal:"SN",Sudafrica:"ZA",Messico:"MX","El Salvador":"SV","Perù":"PE",Brasile:"BR",Argentina:"AR",Colombia:"CO",Venezuela:"VE",Spagna:"ES",Francia:"FR",Grecia:"GR","Stati Uniti":"US",Canada:"CA",Austria:"AT",Germania:"DE",Polonia:"PL",Ungheria:"HU",Giamaica:"JM",Australia:"AU"};
+  const regions = Object.fromEntries(sharedDishes.map(d=>[d.origin,d.iso]));
+  const localCountryName = countryName;
   const descriptions = {
     it:[worldDescriptionsIt,nationalDescriptionsIt], en:[worldDescriptionsEn,nationalDescriptionsEn],
     fr:[worldDescriptionsFr,nationalDescriptionsFr], es:[worldDescriptionsEs,nationalDescriptionsEs],
     de:[worldDescriptionsDe,nationalDescriptionsDe]
   };
   const clean = s => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
-  const slug = s => clean(s).replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
   const flag = name => regions[name] ? [...regions[name]].map(c => String.fromCodePoint(c.charCodeAt(0)+127397)).join("") : "🌍";
-  const dedup = new Map();
-  for (const food of foods) {
-    const key = clean(food.origin)+"::"+clean(food.name);
-    if (!dedup.has(key)) {
-      dedup.set(key, {...food, id:slug(food.origin)+"--"+slug(food.name)});
-    } else {
-      const current = dedup.get(key);
-      // The first (world) record is retained for data and emoji; fill its missing region
-      // from the regional mode. Never replace actual world values with a placeholder.
-      if (!current.region && food.region) current.region = food.region;
-    }
-  }
-  const catalog = Array.from(dedup.values());
+  const catalog = sharedDishes;
+  const oldIds = new Map(catalog.flatMap(f=>[f.legacy,f.externalId].filter(Boolean).map(key=>[key,f.id])));
+  const recipesById = indexLegacy(rbRecipes);
+  for (const lang in descriptions) descriptions[lang] = descriptions[lang].map(indexLegacy);
   const byId = new Map(catalog.map(f=>[f.id,f]));
   const countrySet = [...new Set(catalog.map(f=>f.origin))];
-  const recipe = food => Object.prototype.hasOwnProperty.call(rbRecipes, food.name) ? rbRecipes[food.name] : null;
+  const recipe = food => recipesById[food.id] || null;
   const fullCount = catalog.filter(recipe).length;
   const favKey = "dishup-recipes-favorites-v1";
   let favorites = new Set();
   try {
     const stored = JSON.parse(localStorage.getItem(favKey) || "[]");
-    if (Array.isArray(stored)) favorites = new Set(stored.filter(id => byId.has(id)));
+    if (Array.isArray(stored)) favorites = new Set(stored.map(id=>oldIds.get(id)||id).filter(id => byId.has(id)));
   } catch(e) {}
   const state = {limit:24, selected:null, servings:2, activeTab:"cook", scroll:0, checked:new Set()};
   const esc = escapeHTML;
   const el = $;
   function desc(food) {
     const [world,national] = descriptions[language] || descriptions.it;
-    return world[food.name] || national[food.name] || rbT("noDescription");
+    return food.description ? rbTranslate(food.description) : world[food.id] || national[food.id] || rbT("noDescription");
   }
   function metadata(food) {
-    return [flag(food.origin)+" "+countryName(food.origin),food.region].filter(Boolean).join(" · ");
+    return [flag(food.origin)+" "+localCountryName(food.origin),food.region].filter(Boolean).join(" · ");
   }
   function text(id,key){el(id).textContent=rbT(key);}
   function imageFor(food) {
-    const entry = DishupPhotoArchive.entry(food.name);
+    const entry = DishupPhotoArchive.entry(food.id);
     const src = DishupPhotoArchive.url(entry);
     return src ? {src,credit:entry.attribution||entry.author||"CC0",
       source:entry.source,license:entry.license,licenseUrl:entry.licenseUrl} : null;
@@ -98,7 +89,7 @@
     select.value=choices.some(([v])=>v===prev)?prev:"";
   }
   function updateCountryOptions() {
-    options(el("country"),countrySet.map(c=>[c,flag(c)+" "+countryName(c)]).sort((a,b)=>a[1].slice(5).localeCompare(b[1].slice(5),language)),rbT("allCountries"));
+    options(el("country"),countrySet.map(c=>[c,flag(c)+" "+localCountryName(c)]).sort((a,b)=>a[1].slice(5).localeCompare(b[1].slice(5),language)),rbT("allCountries"));
     updateRegionOptions();
   }
   function updateRegionOptions(preserve=true) {
@@ -113,7 +104,7 @@
     return catalog.filter(f=>{
       if(country && country!==f.origin || region && region!==f.region) return false;
       if(el("readyOnly").checked && !recipe(f) || el("favoritesOnly").checked && !favorites.has(f.id)) return false;
-      const text=clean([f.name,f.origin,countryName(f.origin),f.region,desc(f)].join(" "));
+      const text=clean([f.name,f.origin,localCountryName(f.origin),f.region,desc(f)].join(" "));
       return !query || query.split(/\s+/).every(word=>text.includes(word));
     }).sort((a,b)=>Number(!!recipe(b))-Number(!!recipe(a))||a.name.localeCompare(b.name,language,{sensitivity:"base"}));
   }
@@ -130,15 +121,16 @@
   function fmt(number) { return new Intl.NumberFormat(language,{maximumFractionDigits:2}).format(number); }
   function nutrition(food) {
     if (food.placeholderNutrition || !["cal","protein","fat","carbs"].every(k=>Number.isFinite(food[k]))) return `<p class="warning">${esc(rbT("noNutrition"))}</p>`;
-    return `<div class="nutrients">${[["cal","calories","kcal"],["protein","protein","g"],["fat","fat","g"],["carbs","carbs","g"]].map(([key,label,unit])=>`<div class="nutrient"><strong>${fmt(food[key])} ${unit}</strong><span>${esc(t(label).replace(/\s*\([^)]*\)/,""))}</span></div>`).join("")}</div><p class="muted">${esc(rbT("approximate"))}</p>${food.provisional?`<p class="warning">${esc(rbT("provisional"))}</p>`:""}`;
+    return `<div class="nutrients">${[["cal","calories","kcal"],["protein","protein","g"],["fat","fat","g"],["carbs","carbs","g"]].map(([key,label,unit])=>`<div class="nutrient"><strong>${fmt(food[key])} ${unit}</strong><span>${esc(t(label).replace(/\s*\([^)]*\)/,""))}</span></div>`).join("")}</div><p class="muted">${esc(rbT("approximate")+" · "+(food.reference||""))}</p>${food.provisional?`<p class="warning">${esc(rbT("provisional"))}</p>`:""}`;
   }
   function renderDetail() {
     const food=state.selected;
     if(!food) return;
     const r=recipe(food);
-    const history=food.placeholderYear || !Number.isFinite(food.year) ? rbT("noDate") : `${rbT("date")}: ${roman(century(food.year))}`;
+    const historyNote=!food.worldReady && food.placeholderYear ? rbTranslate("Cucina di riferimento; luogo di invenzione e datazione da verificare.|Associated cuisine; place and date of invention awaiting verification.|Cuisine de référence ; lieu et date d’invention à vérifier.|Cocina de referencia; lugar y fecha de invención pendientes de verificación.|Zugeordnete Küche; Entstehungsort und Datierung noch zu prüfen.") : rbT("dateNote");
+    const history=food.placeholderYear ? rbT("noDate") : `${rbT("date")}: ${food.centuries.map(n=>roman(n)).join(" / ")}`;
     el("dishDetail").innerHTML=`<div class="detail-hero"><div>${photo(food,true)}${credit(food)}</div><div class="detail-title"><div class="detail-heading"><h1 id="dishName">${esc(food.name)}</h1>${favoriteButton(food)}</div><p class="meta">${esc(metadata(food))}</p><p class="description">${esc(desc(food))}</p>${r?`<div class="detail-stats"><span>⏱ ${r.minutes} ${rbT("minutes")}</span><span>${esc(rbT(r.difficulty))}</span>${r.rest?`<span>${esc(rbT("rest"))}: ${esc(r.rest)}</span>`:""}</div>`:""}<div class="action-row"><button type="button" class="button primary" id="cookButton">${rbT("cook")}</button><button type="button" class="button secondary" id="eatButton">${rbT("eat")}</button></div></div></div>
-    <div class="detail-panel"><h2>${esc(rbT("history"))}</h2><p><strong>${esc(history)}</strong></p><p class="muted">${esc(rbT("dateNote"))}</p><h3>${esc(rbT("nutrition"))}</h3>${nutrition(food)}</div>`;
+    <div class="detail-panel"><h2>${esc(rbT("history"))}</h2><p><strong>${esc(history)}</strong></p><p class="muted">${esc(historyNote)}</p><h3>${esc(rbT("nutrition"))}</h3>${nutrition(food)}</div>`;
     bindFavorites(el("dishDetail")); imgFallback(el("dishDetail"));
     el("cookButton").addEventListener("click",()=>switchTab("cook",true));
     el("eatButton").addEventListener("click",()=>switchTab("eat",true));
@@ -202,7 +194,7 @@
   function route(){
     let id="";
     try{id=decodeURIComponent(location.hash.slice(1));}catch(e){}
-    const food=byId.get(id);
+    const food=byId.get(oldIds.get(id)||id);
     if(food){
       if(state.selected?.id!==food.id){
         state.selected=food; state.servings=recipe(food)?.base||2; state.checked.clear();state.activeTab="cook";

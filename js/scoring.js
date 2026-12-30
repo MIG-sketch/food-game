@@ -5,11 +5,12 @@
    =================================================== */
 
 function scoreAnswer(answer, food) {
+  if (!sharedDishes.includes(food) || !(challenge === "world" ? food.worldReady : food.regionReady && food.origin === challengeCountry)) throw new Error("Unverified dish");
   const countryPoints =
     (challenge !== "world" ? normalizeRegion(answer.origin) === food.region : canonicalCountry(answer.origin) === canonicalCountry(food.origin))
       ? 7 : 0;
 
-  const difference = Math.abs(answer.century - century(food.year));
+  const difference = Math.min(...food.centuries.map(n=>Math.abs(answer.century-n)));
 
   const centuryPoints =
     difference === 0 ? 10 :

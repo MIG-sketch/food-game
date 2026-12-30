@@ -21,7 +21,7 @@ const DishupPhotoArchive = (() => {
       })
       .then(data => {
         if (data.version === 1 && data.photos && typeof data.photos === "object") {
-          for (const [name, entry] of Object.entries(data.photos)) {
+          for (const [name, entry] of Object.entries(indexLegacy(data.photos))) {
             if (valid(entry)) entries[name] = Object.freeze({...entry});
           }
         }

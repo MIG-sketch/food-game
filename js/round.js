@@ -23,6 +23,7 @@ function render() {
   showDishPhoto(food);
 
   let html = `
+    <small>USDA FNDDS · 100 g</small>
     <label>
       ${escapeHTML(t("century"))}:
       <select id="century">

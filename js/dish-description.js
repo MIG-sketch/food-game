@@ -9,7 +9,7 @@
       - Geographic clues
     */
 
-    const englishDescriptions = worldDescriptionsEn;
+    const englishDescriptions = indexLegacy(worldDescriptionsEn);
     const translatedDescriptions = {
       it: worldDescriptionsIt, fr: worldDescriptionsFr,
       es: worldDescriptionsEs, de: worldDescriptionsDe
@@ -19,6 +19,9 @@
       fr: nationalDescriptionsFr, es: nationalDescriptionsEs, de: nationalDescriptionsDe
     };
 
+    for (const table of [translatedDescriptions,nationalDescriptions]) {
+      for (const lang in table) table[lang] = indexLegacy(table[lang]);
+    }
     const descriptionElement =
       document.getElementById("dishDescription");
 
@@ -34,13 +37,15 @@
     if (!descriptionElement || !dishElement) return;
 
     function updateDescription() {
-      const name = dishElement.textContent.trim();
+      const current = order[round];
+      const name = current?.id;
       const language = document.getElementById("languageSelect")?.value || "it";
       const description =
         ((typeof challenge !== "undefined" && challenge !== "world") ? nationalDescriptions[language]?.[name] : null) ||
         (translatedDescriptions[language] || englishDescriptions)[name] ||
         nationalDescriptions[language]?.[name] ||
         englishDescriptions[name] ||
+        current?.description?.split("|")[LANGS.indexOf(language)] ||
         ((typeof challenge !== "undefined" && challenge !== "world")
           ? ({it:"Una specialità gastronomica locale. Descrizione dettagliata in preparazione.",
               en:"A local culinary specialty. Detailed description coming soon.",

@@ -38,9 +38,10 @@ function updateLanguage() {
 
     // Rebuild only the answer controls.
     let html = `
+      <small>USDA FNDDS · 100 g</small>
       <label>
         ${escapeHTML(t("century"))}:
-        <select id="century">${centuryOptions(oldCentury || defaultCentury)}</select>
+        <select id="century">${centuryOptions(oldCentury || centuryBounds().defaultCentury)}</select>
       </label>
     `;
 
@@ -64,7 +65,7 @@ function updateLanguage() {
 
     $("sliders").innerHTML = html;
 
-    $("century").value = oldCentury || String(defaultCentury);
+    $("century").value = oldCentury || String(centuryBounds().defaultCentury);
 
     for (const [key] of specs) {
       $(key).addEventListener("input", event => {

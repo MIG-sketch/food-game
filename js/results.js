@@ -21,7 +21,7 @@ function renderRoundResults() {
         </p>
         <p>${escapeHTML(t("centuryShort"))}:
           ${roman(a.century)}
-          (${roman(century(food.year))}) — ${r.centuryPoints} pt
+          (${food.centuries.map(n=>roman(n)).join(" / ")}) — ${r.centuryPoints} pt
         </p>
     `;
 
@@ -41,7 +41,7 @@ function renderRoundResults() {
       <b>${escapeHTML(t("historicalNote"))}:</b>
       ${escapeHTML(t("historicalGeneric"))}
     </p>
-    <small>${escapeHTML(t("approximate"))}</small>
+    <small>${escapeHTML(t("approximate")+" · "+(food.reference||""))}</small>
   `;
 
   $("results").innerHTML = html;
@@ -95,7 +95,7 @@ function renderFinalHistory() {
 
       const rows = [
         [challenge !== "world" ? regionalText(2) : t("country"), a.origin ? (challenge !== "world" ? a.origin : countryName(a.origin)) : "—", challenge !== "world" ? food.region : countryName(food.origin), r.countryPoints],
-        [t("centuryShort"), roman(a.century), roman(century(food.year)), r.centuryPoints],
+        [t("centuryShort"), roman(a.century), food.centuries.map(n=>roman(n)).join(" / "), r.centuryPoints],
         ...specs.map(([key, labelKey]) => [
           t(labelKey), a[key], food[key], r.values[key]
         ])

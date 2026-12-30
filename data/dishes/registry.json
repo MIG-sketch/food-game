@@ -1,0 +1,3652 @@
+{
+  "Pizza Margherita": {
+    "id": "dish_000001",
+    "name": "Pizza Margherita",
+    "legacy": "italia--pizza-margherita"
+  },
+  "Pasta alla carbonara": {
+    "id": "dish_000002",
+    "name": "Pasta alla carbonara",
+    "legacy": "italia--pasta-alla-carbonara"
+  },
+  "Tiramisù": {
+    "id": "dish_000003",
+    "name": "Tiramisù",
+    "legacy": "italia--tiramisu"
+  },
+  "Lasagne alla bolognese": {
+    "id": "dish_000004",
+    "name": "Lasagne alla bolognese",
+    "legacy": "italia--lasagne-alla-bolognese"
+  },
+  "Risotto alla milanese": {
+    "id": "dish_000005",
+    "name": "Risotto alla milanese",
+    "legacy": "italia--risotto-alla-milanese"
+  },
+  "Pesto alla genovese": {
+    "id": "dish_000006",
+    "name": "Pesto alla genovese",
+    "legacy": "italia--pesto-alla-genovese"
+  },
+  "Arancini": {
+    "id": "dish_000007",
+    "name": "Arancini",
+    "legacy": "italia--arancini"
+  },
+  "Gnocchi di patate": {
+    "id": "dish_000008",
+    "name": "Gnocchi di patate",
+    "legacy": "italia--gnocchi-di-patate"
+  },
+  "Panna cotta": {
+    "id": "dish_000009",
+    "name": "Panna cotta",
+    "legacy": "italia--panna-cotta"
+  },
+  "Parmigiana di melanzane": {
+    "id": "dish_000010",
+    "name": "Parmigiana di melanzane",
+    "legacy": "italia--parmigiana-di-melanzane"
+  },
+  "Sushi nigiri": {
+    "id": "dish_000011",
+    "name": "Sushi nigiri",
+    "legacy": "giappone--sushi-nigiri"
+  },
+  "Ramen": {
+    "id": "dish_000012",
+    "name": "Ramen",
+    "legacy": "giappone--ramen"
+  },
+  "Tempura": {
+    "id": "dish_000013",
+    "name": "Tempura",
+    "legacy": "giappone--tempura"
+  },
+  "Okonomiyaki": {
+    "id": "dish_000014",
+    "name": "Okonomiyaki",
+    "legacy": "giappone--okonomiyaki"
+  },
+  "Takoyaki": {
+    "id": "dish_000015",
+    "name": "Takoyaki",
+    "legacy": "giappone--takoyaki"
+  },
+  "Peking duck": {
+    "id": "dish_000016",
+    "name": "Peking duck",
+    "legacy": "cina--peking-duck"
+  },
+  "Mapo tofu": {
+    "id": "dish_000017",
+    "name": "Mapo tofu",
+    "legacy": "cina--mapo-tofu"
+  },
+  "Xiaolongbao": {
+    "id": "dish_000018",
+    "name": "Xiaolongbao",
+    "legacy": "cina--xiaolongbao"
+  },
+  "Bibimbap": {
+    "id": "dish_000019",
+    "name": "Bibimbap",
+    "legacy": "corea-del-sud--bibimbap"
+  },
+  "Kimchi": {
+    "id": "dish_000020",
+    "name": "Kimchi",
+    "legacy": "corea-del-sud--kimchi"
+  },
+  "Pad Thai": {
+    "id": "dish_000021",
+    "name": "Pad Thai",
+    "legacy": "thailandia--pad-thai"
+  },
+  "Tom yum": {
+    "id": "dish_000022",
+    "name": "Tom yum",
+    "legacy": "thailandia--tom-yum"
+  },
+  "Green curry": {
+    "id": "dish_000023",
+    "name": "Green curry",
+    "legacy": "thailandia--green-curry"
+  },
+  "Pho": {
+    "id": "dish_000024",
+    "name": "Pho",
+    "legacy": "vietnam--pho"
+  },
+  "Banh mi": {
+    "id": "dish_000025",
+    "name": "Banh mi",
+    "legacy": "vietnam--banh-mi"
+  },
+  "Goi cuon": {
+    "id": "dish_000026",
+    "name": "Goi cuon",
+    "legacy": "vietnam--goi-cuon"
+  },
+  "Nasi goreng": {
+    "id": "dish_000027",
+    "name": "Nasi goreng",
+    "legacy": "indonesia--nasi-goreng"
+  },
+  "Rendang": {
+    "id": "dish_000028",
+    "name": "Rendang",
+    "legacy": "indonesia--rendang"
+  },
+  "Satay": {
+    "id": "dish_000029",
+    "name": "Satay",
+    "legacy": "indonesia--satay"
+  },
+  "Chicken adobo": {
+    "id": "dish_000030",
+    "name": "Chicken adobo",
+    "legacy": "filippine--chicken-adobo"
+  },
+  "Chicken tikka masala": {
+    "id": "dish_000031",
+    "name": "Chicken tikka masala",
+    "legacy": "regno-unito--chicken-tikka-masala"
+  },
+  "Butter chicken": {
+    "id": "dish_000032",
+    "name": "Butter chicken",
+    "legacy": "india--butter-chicken"
+  },
+  "Biryani": {
+    "id": "dish_000033",
+    "name": "Biryani",
+    "legacy": "india--biryani"
+  },
+  "Samosa": {
+    "id": "dish_000034",
+    "name": "Samosa",
+    "legacy": "india--samosa"
+  },
+  "Palak paneer": {
+    "id": "dish_000035",
+    "name": "Palak paneer",
+    "legacy": "india--palak-paneer"
+  },
+  "Masala dosa": {
+    "id": "dish_000036",
+    "name": "Masala dosa",
+    "legacy": "india--masala-dosa"
+  },
+  "Nihari": {
+    "id": "dish_000037",
+    "name": "Nihari",
+    "legacy": "pakistan--nihari"
+  },
+  "Momo": {
+    "id": "dish_000038",
+    "name": "Momo",
+    "legacy": "nepal--momo"
+  },
+  "Kottu roti": {
+    "id": "dish_000039",
+    "name": "Kottu roti",
+    "legacy": "sri-lanka--kottu-roti"
+  },
+  "Hilsa curry": {
+    "id": "dish_000040",
+    "name": "Hilsa curry",
+    "legacy": "bangladesh--hilsa-curry"
+  },
+  "Hummus": {
+    "id": "dish_000041",
+    "name": "Hummus",
+    "legacy": "libano--hummus"
+  },
+  "Tabbouleh": {
+    "id": "dish_000042",
+    "name": "Tabbouleh",
+    "legacy": "libano--tabbouleh"
+  },
+  "Falafel": {
+    "id": "dish_000043",
+    "name": "Falafel",
+    "legacy": "egitto--falafel"
+  },
+  "Koshari": {
+    "id": "dish_000044",
+    "name": "Koshari",
+    "legacy": "egitto--koshari"
+  },
+  "Shakshuka": {
+    "id": "dish_000045",
+    "name": "Shakshuka",
+    "legacy": "tunisia--shakshuka"
+  },
+  "Couscous": {
+    "id": "dish_000046",
+    "name": "Couscous",
+    "legacy": "marocco--couscous"
+  },
+  "Tagine di pollo": {
+    "id": "dish_000047",
+    "name": "Tagine di pollo",
+    "legacy": "marocco--tagine-di-pollo"
+  },
+  "Iskender kebab": {
+    "id": "dish_000048",
+    "name": "Iskender kebab",
+    "legacy": "turchia--iskender-kebab"
+  },
+  "Baklava": {
+    "id": "dish_000049",
+    "name": "Baklava",
+    "legacy": "turchia--baklava"
+  },
+  "Ghormeh sabzi": {
+    "id": "dish_000050",
+    "name": "Ghormeh sabzi",
+    "legacy": "iran--ghormeh-sabzi"
+  },
+  "Injera": {
+    "id": "dish_000051",
+    "name": "Injera",
+    "legacy": "etiopia--injera"
+  },
+  "Doro wat": {
+    "id": "dish_000052",
+    "name": "Doro wat",
+    "legacy": "etiopia--doro-wat"
+  },
+  "Jollof rice": {
+    "id": "dish_000053",
+    "name": "Jollof rice",
+    "legacy": "nigeria--jollof-rice"
+  },
+  "Egusi soup": {
+    "id": "dish_000054",
+    "name": "Egusi soup",
+    "legacy": "nigeria--egusi-soup"
+  },
+  "Suya": {
+    "id": "dish_000055",
+    "name": "Suya",
+    "legacy": "nigeria--suya"
+  },
+  "Waakye": {
+    "id": "dish_000056",
+    "name": "Waakye",
+    "legacy": "ghana--waakye"
+  },
+  "Thieboudienne": {
+    "id": "dish_000057",
+    "name": "Thieboudienne",
+    "legacy": "senegal--thieboudienne"
+  },
+  "Bobotie": {
+    "id": "dish_000058",
+    "name": "Bobotie",
+    "legacy": "sudafrica--bobotie"
+  },
+  "Bunny chow": {
+    "id": "dish_000059",
+    "name": "Bunny chow",
+    "legacy": "sudafrica--bunny-chow"
+  },
+  "Chakalaka": {
+    "id": "dish_000060",
+    "name": "Chakalaka",
+    "legacy": "sudafrica--chakalaka"
+  },
+  "Tacos al pastor": {
+    "id": "dish_000061",
+    "name": "Tacos al pastor",
+    "legacy": "messico--tacos-al-pastor"
+  },
+  "Nachos": {
+    "id": "dish_000062",
+    "name": "Nachos",
+    "legacy": "messico--nachos"
+  },
+  "Caesar salad": {
+    "id": "dish_000063",
+    "name": "Caesar salad",
+    "legacy": "messico--caesar-salad"
+  },
+  "Guacamole": {
+    "id": "dish_000064",
+    "name": "Guacamole",
+    "legacy": "messico--guacamole"
+  },
+  "Enchiladas": {
+    "id": "dish_000065",
+    "name": "Enchiladas",
+    "legacy": "messico--enchiladas"
+  },
+  "Chiles en nogada": {
+    "id": "dish_000066",
+    "name": "Chiles en nogada",
+    "legacy": "messico--chiles-en-nogada"
+  },
+  "Pozole": {
+    "id": "dish_000067",
+    "name": "Pozole",
+    "legacy": "messico--pozole"
+  },
+  "Mole poblano": {
+    "id": "dish_000068",
+    "name": "Mole poblano",
+    "legacy": "messico--mole-poblano"
+  },
+  "Tamales": {
+    "id": "dish_000069",
+    "name": "Tamales",
+    "legacy": "messico--tamales"
+  },
+  "Pupusas": {
+    "id": "dish_000070",
+    "name": "Pupusas",
+    "legacy": "el-salvador--pupusas"
+  },
+  "Ceviche": {
+    "id": "dish_000071",
+    "name": "Ceviche",
+    "legacy": "peru--ceviche"
+  },
+  "Lomo saltado": {
+    "id": "dish_000072",
+    "name": "Lomo saltado",
+    "legacy": "peru--lomo-saltado"
+  },
+  "Aji de gallina": {
+    "id": "dish_000073",
+    "name": "Aji de gallina",
+    "legacy": "peru--aji-de-gallina"
+  },
+  "Feijoada": {
+    "id": "dish_000074",
+    "name": "Feijoada",
+    "legacy": "brasile--feijoada"
+  },
+  "Pão de queijo": {
+    "id": "dish_000075",
+    "name": "Pão de queijo",
+    "legacy": "brasile--pao-de-queijo"
+  },
+  "Moqueca": {
+    "id": "dish_000076",
+    "name": "Moqueca",
+    "legacy": "brasile--moqueca"
+  },
+  "Asado argentino": {
+    "id": "dish_000077",
+    "name": "Asado argentino",
+    "legacy": "argentina--asado-argentino"
+  },
+  "Empanadas argentinas": {
+    "id": "dish_000078",
+    "name": "Empanadas argentinas",
+    "legacy": "argentina--empanadas-argentinas"
+  },
+  "Arepas": {
+    "id": "dish_000079",
+    "name": "Arepas",
+    "legacy": "colombia--arepas"
+  },
+  "Pabellón criollo": {
+    "id": "dish_000080",
+    "name": "Pabellón criollo",
+    "legacy": "venezuela--pabellon-criollo"
+  },
+  "Paella valenciana": {
+    "id": "dish_000081",
+    "name": "Paella valenciana",
+    "legacy": "spagna--paella-valenciana"
+  },
+  "Tortilla española": {
+    "id": "dish_000082",
+    "name": "Tortilla española",
+    "legacy": "spagna--tortilla-espanola"
+  },
+  "Gazpacho": {
+    "id": "dish_000083",
+    "name": "Gazpacho",
+    "legacy": "spagna--gazpacho"
+  },
+  "Croissant": {
+    "id": "dish_000084",
+    "name": "Croissant",
+    "legacy": "francia--croissant"
+  },
+  "Ratatouille": {
+    "id": "dish_000085",
+    "name": "Ratatouille",
+    "legacy": "francia--ratatouille"
+  },
+  "Crêpes": {
+    "id": "dish_000086",
+    "name": "Crêpes",
+    "legacy": "francia--crepes"
+  },
+  "Moussaka": {
+    "id": "dish_000087",
+    "name": "Moussaka",
+    "legacy": "grecia--moussaka"
+  },
+  "Souvlaki": {
+    "id": "dish_000088",
+    "name": "Souvlaki",
+    "legacy": "grecia--souvlaki"
+  },
+  "Fish and chips": {
+    "id": "dish_000089",
+    "name": "Fish and chips",
+    "legacy": "regno-unito--fish-and-chips"
+  },
+  "Shepherd's pie": {
+    "id": "dish_000090",
+    "name": "Shepherd's pie",
+    "legacy": "regno-unito--shepherd-s-pie"
+  },
+  "Hamburger": {
+    "id": "dish_000091",
+    "name": "Hamburger",
+    "legacy": "stati-uniti--hamburger"
+  },
+  "Hot dog": {
+    "id": "dish_000092",
+    "name": "Hot dog",
+    "legacy": "stati-uniti--hot-dog"
+  },
+  "Banana split": {
+    "id": "dish_000093",
+    "name": "Banana split",
+    "legacy": "stati-uniti--banana-split"
+  },
+  "Poutine": {
+    "id": "dish_000094",
+    "name": "Poutine",
+    "legacy": "canada--poutine"
+  },
+  "Wiener schnitzel": {
+    "id": "dish_000095",
+    "name": "Wiener schnitzel",
+    "legacy": "austria--wiener-schnitzel"
+  },
+  "Bratwurst": {
+    "id": "dish_000096",
+    "name": "Bratwurst",
+    "legacy": "germania--bratwurst"
+  },
+  "Pierogi": {
+    "id": "dish_000097",
+    "name": "Pierogi",
+    "legacy": "polonia--pierogi"
+  },
+  "Goulash": {
+    "id": "dish_000098",
+    "name": "Goulash",
+    "legacy": "ungheria--goulash"
+  },
+  "Jerk chicken": {
+    "id": "dish_000099",
+    "name": "Jerk chicken",
+    "legacy": "giamaica--jerk-chicken"
+  },
+  "Meat pie": {
+    "id": "dish_000100",
+    "name": "Meat pie",
+    "legacy": "australia--meat-pie"
+  },
+  "Fonduta valdostana": {
+    "id": "dish_000101",
+    "name": "Fonduta valdostana",
+    "legacy": "italia--fonduta-valdostana"
+  },
+  "Zuppa alla valpellinentze": {
+    "id": "dish_000102",
+    "name": "Zuppa alla valpellinentze",
+    "legacy": "italia--zuppa-alla-valpellinentze"
+  },
+  "Vitello tonnato": {
+    "id": "dish_000103",
+    "name": "Vitello tonnato",
+    "legacy": "italia--vitello-tonnato"
+  },
+  "Bagna càuda": {
+    "id": "dish_000104",
+    "name": "Bagna càuda",
+    "legacy": "italia--bagna-cauda"
+  },
+  "Focaccia genovese": {
+    "id": "dish_000105",
+    "name": "Focaccia genovese",
+    "legacy": "italia--focaccia-genovese"
+  },
+  "Farinata di ceci": {
+    "id": "dish_000106",
+    "name": "Farinata di ceci",
+    "legacy": "italia--farinata-di-ceci"
+  },
+  "Ossobuco alla milanese": {
+    "id": "dish_000107",
+    "name": "Ossobuco alla milanese",
+    "legacy": "italia--ossobuco-alla-milanese"
+  },
+  "Pizzoccheri valtellinesi": {
+    "id": "dish_000108",
+    "name": "Pizzoccheri valtellinesi",
+    "legacy": "italia--pizzoccheri-valtellinesi"
+  },
+  "Canederli": {
+    "id": "dish_000109",
+    "name": "Canederli",
+    "legacy": "italia--canederli"
+  },
+  "Strangolapreti": {
+    "id": "dish_000110",
+    "name": "Strangolapreti",
+    "legacy": "italia--strangolapreti"
+  },
+  "Baccalà alla vicentina": {
+    "id": "dish_000111",
+    "name": "Baccalà alla vicentina",
+    "legacy": "italia--baccala-alla-vicentina"
+  },
+  "Risi e bisi": {
+    "id": "dish_000112",
+    "name": "Risi e bisi",
+    "legacy": "italia--risi-e-bisi"
+  },
+  "Frico": {
+    "id": "dish_000113",
+    "name": "Frico",
+    "legacy": "italia--frico"
+  },
+  "Jota triestina": {
+    "id": "dish_000114",
+    "name": "Jota triestina",
+    "legacy": "italia--jota-triestina"
+  },
+  "Tortellini in brodo": {
+    "id": "dish_000115",
+    "name": "Tortellini in brodo",
+    "legacy": "italia--tortellini-in-brodo"
+  },
+  "Piadina romagnola": {
+    "id": "dish_000116",
+    "name": "Piadina romagnola",
+    "legacy": "italia--piadina-romagnola"
+  },
+  "Ribollita": {
+    "id": "dish_000117",
+    "name": "Ribollita",
+    "legacy": "italia--ribollita"
+  },
+  "Pappa al pomodoro": {
+    "id": "dish_000118",
+    "name": "Pappa al pomodoro",
+    "legacy": "italia--pappa-al-pomodoro"
+  },
+  "Strangozzi al tartufo": {
+    "id": "dish_000119",
+    "name": "Strangozzi al tartufo",
+    "legacy": "italia--strangozzi-al-tartufo"
+  },
+  "Torta al testo": {
+    "id": "dish_000120",
+    "name": "Torta al testo",
+    "legacy": "italia--torta-al-testo"
+  },
+  "Olive all'ascolana": {
+    "id": "dish_000121",
+    "name": "Olive all'ascolana",
+    "legacy": "italia--olive-all-ascolana"
+  },
+  "Vincisgrassi": {
+    "id": "dish_000122",
+    "name": "Vincisgrassi",
+    "legacy": "italia--vincisgrassi"
+  },
+  "Supplì": {
+    "id": "dish_000123",
+    "name": "Supplì",
+    "legacy": "italia--suppli"
+  },
+  "Cacio e pepe": {
+    "id": "dish_000124",
+    "name": "Cacio e pepe",
+    "legacy": "italia--cacio-e-pepe"
+  },
+  "Arrosticini": {
+    "id": "dish_000125",
+    "name": "Arrosticini",
+    "legacy": "italia--arrosticini"
+  },
+  "Maccheroni alla chitarra": {
+    "id": "dish_000126",
+    "name": "Maccheroni alla chitarra",
+    "legacy": "italia--maccheroni-alla-chitarra"
+  },
+  "Cavatelli molisani": {
+    "id": "dish_000127",
+    "name": "Cavatelli molisani",
+    "legacy": "italia--cavatelli-molisani"
+  },
+  "Pampanella molisana": {
+    "id": "dish_000128",
+    "name": "Pampanella molisana",
+    "legacy": "italia--pampanella-molisana"
+  },
+  "Pizza fritta napoletana": {
+    "id": "dish_000129",
+    "name": "Pizza fritta napoletana",
+    "legacy": "italia--pizza-fritta-napoletana"
+  },
+  "Pastiera napoletana": {
+    "id": "dish_000130",
+    "name": "Pastiera napoletana",
+    "legacy": "italia--pastiera-napoletana"
+  },
+  "Orecchiette alle cime di rapa": {
+    "id": "dish_000131",
+    "name": "Orecchiette alle cime di rapa",
+    "legacy": "italia--orecchiette-alle-cime-di-rapa"
+  },
+  "Focaccia barese": {
+    "id": "dish_000132",
+    "name": "Focaccia barese",
+    "legacy": "italia--focaccia-barese"
+  },
+  "Peperoni cruschi": {
+    "id": "dish_000133",
+    "name": "Peperoni cruschi",
+    "legacy": "italia--peperoni-cruschi"
+  },
+  "Lagane e ceci": {
+    "id": "dish_000134",
+    "name": "Lagane e ceci",
+    "legacy": "italia--lagane-e-ceci"
+  },
+  "Fileja alla 'nduja": {
+    "id": "dish_000135",
+    "name": "Fileja alla 'nduja",
+    "legacy": "italia--fileja-alla-nduja"
+  },
+  "Pitta 'mpigliata": {
+    "id": "dish_000136",
+    "name": "Pitta 'mpigliata",
+    "legacy": "italia--pitta-mpigliata"
+  },
+  "Pasta alla Norma": {
+    "id": "dish_000137",
+    "name": "Pasta alla Norma",
+    "legacy": "italia--pasta-alla-norma"
+  },
+  "Caponata siciliana": {
+    "id": "dish_000138",
+    "name": "Caponata siciliana",
+    "legacy": "italia--caponata-siciliana"
+  },
+  "Culurgiones": {
+    "id": "dish_000139",
+    "name": "Culurgiones",
+    "legacy": "italia--culurgiones"
+  },
+  "Seadas": {
+    "id": "dish_000140",
+    "name": "Seadas",
+    "legacy": "italia--seadas"
+  },
+  "Bouillabaisse": {
+    "id": "dish_000141",
+    "name": "Bouillabaisse",
+    "legacy": "francia--bouillabaisse"
+  },
+  "Socca": {
+    "id": "dish_000142",
+    "name": "Socca",
+    "legacy": "francia--socca"
+  },
+  "Salade niçoise": {
+    "id": "dish_000143",
+    "name": "Salade niçoise",
+    "legacy": "francia--salade-nicoise"
+  },
+  "Quiche lorraine": {
+    "id": "dish_000144",
+    "name": "Quiche lorraine",
+    "legacy": "francia--quiche-lorraine"
+  },
+  "Choucroute garnie": {
+    "id": "dish_000145",
+    "name": "Choucroute garnie",
+    "legacy": "francia--choucroute-garnie"
+  },
+  "Flammekueche": {
+    "id": "dish_000146",
+    "name": "Flammekueche",
+    "legacy": "francia--flammekueche"
+  },
+  "Tarte flambée": {
+    "id": "dish_000147",
+    "name": "Tarte flambée",
+    "legacy": "francia--tarte-flambee"
+  },
+  "Galette bretonne": {
+    "id": "dish_000148",
+    "name": "Galette bretonne",
+    "legacy": "francia--galette-bretonne"
+  },
+  "Kouign-amann": {
+    "id": "dish_000149",
+    "name": "Kouign-amann",
+    "legacy": "francia--kouign-amann"
+  },
+  "Far breton": {
+    "id": "dish_000150",
+    "name": "Far breton",
+    "legacy": "francia--far-breton"
+  },
+  "Cassoulet": {
+    "id": "dish_000151",
+    "name": "Cassoulet",
+    "legacy": "francia--cassoulet"
+  },
+  "Aligot": {
+    "id": "dish_000152",
+    "name": "Aligot",
+    "legacy": "francia--aligot"
+  },
+  "Canelé": {
+    "id": "dish_000153",
+    "name": "Canelé",
+    "legacy": "francia--canele"
+  },
+  "Piperade": {
+    "id": "dish_000154",
+    "name": "Piperade",
+    "legacy": "francia--piperade"
+  },
+  "Tartiflette": {
+    "id": "dish_000155",
+    "name": "Tartiflette",
+    "legacy": "francia--tartiflette"
+  },
+  "Gratin dauphinois": {
+    "id": "dish_000156",
+    "name": "Gratin dauphinois",
+    "legacy": "francia--gratin-dauphinois"
+  },
+  "Bœuf bourguignon": {
+    "id": "dish_000157",
+    "name": "Bœuf bourguignon",
+    "legacy": "francia--b-uf-bourguignon"
+  },
+  "Gougères": {
+    "id": "dish_000158",
+    "name": "Gougères",
+    "legacy": "francia--gougeres"
+  },
+  "Tarte Tatin": {
+    "id": "dish_000159",
+    "name": "Tarte Tatin",
+    "legacy": "francia--tarte-tatin"
+  },
+  "Rillettes du Mans": {
+    "id": "dish_000160",
+    "name": "Rillettes du Mans",
+    "legacy": "francia--rillettes-du-mans"
+  },
+  "Welsh rarebit du Nord": {
+    "id": "dish_000161",
+    "name": "Welsh rarebit du Nord",
+    "legacy": "francia--welsh-rarebit-du-nord"
+  },
+  "Ficelle picarde": {
+    "id": "dish_000162",
+    "name": "Ficelle picarde",
+    "legacy": "francia--ficelle-picarde"
+  },
+  "Brioche vendéenne": {
+    "id": "dish_000163",
+    "name": "Brioche vendéenne",
+    "legacy": "francia--brioche-vendeenne"
+  },
+  "Fiadone": {
+    "id": "dish_000164",
+    "name": "Fiadone",
+    "legacy": "francia--fiadone"
+  },
+  "Fideuà": {
+    "id": "dish_000165",
+    "name": "Fideuà",
+    "legacy": "spagna--fideua"
+  },
+  "Horchata de chufa": {
+    "id": "dish_000166",
+    "name": "Horchata de chufa",
+    "legacy": "spagna--horchata-de-chufa"
+  },
+  "Gazpacho andaluz": {
+    "id": "dish_000167",
+    "name": "Gazpacho andaluz",
+    "legacy": "spagna--gazpacho-andaluz"
+  },
+  "Salmorejo": {
+    "id": "dish_000168",
+    "name": "Salmorejo",
+    "legacy": "spagna--salmorejo"
+  },
+  "Pescaíto frito": {
+    "id": "dish_000169",
+    "name": "Pescaíto frito",
+    "legacy": "spagna--pescaito-frito"
+  },
+  "Pulpo a la gallega": {
+    "id": "dish_000170",
+    "name": "Pulpo a la gallega",
+    "legacy": "spagna--pulpo-a-la-gallega"
+  },
+  "Empanada gallega": {
+    "id": "dish_000171",
+    "name": "Empanada gallega",
+    "legacy": "spagna--empanada-gallega"
+  },
+  "Tarta de Santiago": {
+    "id": "dish_000172",
+    "name": "Tarta de Santiago",
+    "legacy": "spagna--tarta-de-santiago"
+  },
+  "Fabada asturiana": {
+    "id": "dish_000173",
+    "name": "Fabada asturiana",
+    "legacy": "spagna--fabada-asturiana"
+  },
+  "Cachopo": {
+    "id": "dish_000174",
+    "name": "Cachopo",
+    "legacy": "spagna--cachopo"
+  },
+  "Marmitako": {
+    "id": "dish_000175",
+    "name": "Marmitako",
+    "legacy": "spagna--marmitako"
+  },
+  "Bacalao al pil-pil": {
+    "id": "dish_000176",
+    "name": "Bacalao al pil-pil",
+    "legacy": "spagna--bacalao-al-pil-pil"
+  },
+  "Pintxos donostiarras": {
+    "id": "dish_000177",
+    "name": "Pintxos donostiarras",
+    "legacy": "spagna--pintxos-donostiarras"
+  },
+  "Escalivada": {
+    "id": "dish_000178",
+    "name": "Escalivada",
+    "legacy": "spagna--escalivada"
+  },
+  "Crema catalana": {
+    "id": "dish_000179",
+    "name": "Crema catalana",
+    "legacy": "spagna--crema-catalana"
+  },
+  "Calçots": {
+    "id": "dish_000180",
+    "name": "Calçots",
+    "legacy": "spagna--calcots"
+  },
+  "Cocido madrileño": {
+    "id": "dish_000181",
+    "name": "Cocido madrileño",
+    "legacy": "spagna--cocido-madrileno"
+  },
+  "Bocadillo de calamares": {
+    "id": "dish_000182",
+    "name": "Bocadillo de calamares",
+    "legacy": "spagna--bocadillo-de-calamares"
+  },
+  "Papas arrugadas": {
+    "id": "dish_000183",
+    "name": "Papas arrugadas",
+    "legacy": "spagna--papas-arrugadas"
+  },
+  "Mojo picón": {
+    "id": "dish_000184",
+    "name": "Mojo picón",
+    "legacy": "spagna--mojo-picon"
+  },
+  "Tumbet": {
+    "id": "dish_000185",
+    "name": "Tumbet",
+    "legacy": "spagna--tumbet"
+  },
+  "Ensaimada": {
+    "id": "dish_000186",
+    "name": "Ensaimada",
+    "legacy": "spagna--ensaimada"
+  },
+  "Migas extremeñas": {
+    "id": "dish_000187",
+    "name": "Migas extremeñas",
+    "legacy": "spagna--migas-extremenas"
+  },
+  "Pisto manchego": {
+    "id": "dish_000188",
+    "name": "Pisto manchego",
+    "legacy": "spagna--pisto-manchego"
+  },
+  "Cochinillo segoviano": {
+    "id": "dish_000189",
+    "name": "Cochinillo segoviano",
+    "legacy": "spagna--cochinillo-segoviano"
+  },
+  "Patatas a la riojana": {
+    "id": "dish_000190",
+    "name": "Patatas a la riojana",
+    "legacy": "spagna--patatas-a-la-riojana"
+  },
+  "Pochas navarras": {
+    "id": "dish_000191",
+    "name": "Pochas navarras",
+    "legacy": "spagna--pochas-navarras"
+  },
+  "Zarangollo": {
+    "id": "dish_000192",
+    "name": "Zarangollo",
+    "legacy": "spagna--zarangollo"
+  },
+  "Migas aragonesas": {
+    "id": "dish_000193",
+    "name": "Migas aragonesas",
+    "legacy": "spagna--migas-aragonesas"
+  },
+  "Okonomiyaki di Osaka": {
+    "id": "dish_000194",
+    "name": "Okonomiyaki di Osaka",
+    "legacy": "giappone--okonomiyaki-di-osaka"
+  },
+  "Kitsune udon": {
+    "id": "dish_000195",
+    "name": "Kitsune udon",
+    "legacy": "giappone--kitsune-udon"
+  },
+  "Monjayaki": {
+    "id": "dish_000196",
+    "name": "Monjayaki",
+    "legacy": "giappone--monjayaki"
+  },
+  "Fukagawa meshi": {
+    "id": "dish_000197",
+    "name": "Fukagawa meshi",
+    "legacy": "giappone--fukagawa-meshi"
+  },
+  "Edomae sushi": {
+    "id": "dish_000198",
+    "name": "Edomae sushi",
+    "legacy": "giappone--edomae-sushi"
+  },
+  "Miso katsu": {
+    "id": "dish_000199",
+    "name": "Miso katsu",
+    "legacy": "giappone--miso-katsu"
+  },
+  "Hitsumabushi": {
+    "id": "dish_000200",
+    "name": "Hitsumabushi",
+    "legacy": "giappone--hitsumabushi"
+  },
+  "Tebasaki": {
+    "id": "dish_000201",
+    "name": "Tebasaki",
+    "legacy": "giappone--tebasaki"
+  },
+  "Hakata ramen": {
+    "id": "dish_000202",
+    "name": "Hakata ramen",
+    "legacy": "giappone--hakata-ramen"
+  },
+  "Motsunabe": {
+    "id": "dish_000203",
+    "name": "Motsunabe",
+    "legacy": "giappone--motsunabe"
+  },
+  "Mentaiko": {
+    "id": "dish_000204",
+    "name": "Mentaiko",
+    "legacy": "giappone--mentaiko"
+  },
+  "Hiroshima okonomiyaki": {
+    "id": "dish_000205",
+    "name": "Hiroshima okonomiyaki",
+    "legacy": "giappone--hiroshima-okonomiyaki"
+  },
+  "Anago meshi": {
+    "id": "dish_000206",
+    "name": "Anago meshi",
+    "legacy": "giappone--anago-meshi"
+  },
+  "Kaki no dotenabe": {
+    "id": "dish_000207",
+    "name": "Kaki no dotenabe",
+    "legacy": "giappone--kaki-no-dotenabe"
+  },
+  "Jingisukan": {
+    "id": "dish_000208",
+    "name": "Jingisukan",
+    "legacy": "giappone--jingisukan"
+  },
+  "Soup curry": {
+    "id": "dish_000209",
+    "name": "Soup curry",
+    "legacy": "giappone--soup-curry"
+  },
+  "Ishikari nabe": {
+    "id": "dish_000210",
+    "name": "Ishikari nabe",
+    "legacy": "giappone--ishikari-nabe"
+  },
+  "Goya champuru": {
+    "id": "dish_000211",
+    "name": "Goya champuru",
+    "legacy": "giappone--goya-champuru"
+  },
+  "Okinawa soba": {
+    "id": "dish_000212",
+    "name": "Okinawa soba",
+    "legacy": "giappone--okinawa-soba"
+  },
+  "Rafute": {
+    "id": "dish_000213",
+    "name": "Rafute",
+    "legacy": "giappone--rafute"
+  },
+  "Yudofu": {
+    "id": "dish_000214",
+    "name": "Yudofu",
+    "legacy": "giappone--yudofu"
+  },
+  "Nishin soba": {
+    "id": "dish_000215",
+    "name": "Nishin soba",
+    "legacy": "giappone--nishin-soba"
+  },
+  "Kyo-tsukemono": {
+    "id": "dish_000216",
+    "name": "Kyo-tsukemono",
+    "legacy": "giappone--kyo-tsukemono"
+  },
+  "Sanuki udon": {
+    "id": "dish_000217",
+    "name": "Sanuki udon",
+    "legacy": "giappone--sanuki-udon"
+  },
+  "Katsuo no tataki": {
+    "id": "dish_000218",
+    "name": "Katsuo no tataki",
+    "legacy": "giappone--katsuo-no-tataki"
+  },
+  "Hoto noodles": {
+    "id": "dish_000219",
+    "name": "Hoto noodles",
+    "legacy": "giappone--hoto-noodles"
+  },
+  "Sasa dango": {
+    "id": "dish_000220",
+    "name": "Sasa dango",
+    "legacy": "giappone--sasa-dango"
+  },
+  "Cemita poblana": {
+    "id": "dish_000221",
+    "name": "Cemita poblana",
+    "legacy": "messico--cemita-poblana"
+  },
+  "Tlayudas": {
+    "id": "dish_000222",
+    "name": "Tlayudas",
+    "legacy": "messico--tlayudas"
+  },
+  "Mole negro": {
+    "id": "dish_000223",
+    "name": "Mole negro",
+    "legacy": "messico--mole-negro"
+  },
+  "Chapulines": {
+    "id": "dish_000224",
+    "name": "Chapulines",
+    "legacy": "messico--chapulines"
+  },
+  "Cochinita pibil": {
+    "id": "dish_000225",
+    "name": "Cochinita pibil",
+    "legacy": "messico--cochinita-pibil"
+  },
+  "Sopa de lima": {
+    "id": "dish_000226",
+    "name": "Sopa de lima",
+    "legacy": "messico--sopa-de-lima"
+  },
+  "Papadzules": {
+    "id": "dish_000227",
+    "name": "Papadzules",
+    "legacy": "messico--papadzules"
+  },
+  "Torta de tamal": {
+    "id": "dish_000228",
+    "name": "Torta de tamal",
+    "legacy": "messico--torta-de-tamal"
+  },
+  "Tlacoyos": {
+    "id": "dish_000229",
+    "name": "Tlacoyos",
+    "legacy": "messico--tlacoyos"
+  },
+  "Birria jalisciense": {
+    "id": "dish_000230",
+    "name": "Birria jalisciense",
+    "legacy": "messico--birria-jalisciense"
+  },
+  "Torta ahogada": {
+    "id": "dish_000231",
+    "name": "Torta ahogada",
+    "legacy": "messico--torta-ahogada"
+  },
+  "Carne en su jugo": {
+    "id": "dish_000232",
+    "name": "Carne en su jugo",
+    "legacy": "messico--carne-en-su-jugo"
+  },
+  "Cabrito regio": {
+    "id": "dish_000233",
+    "name": "Cabrito regio",
+    "legacy": "messico--cabrito-regio"
+  },
+  "Machaca con huevo": {
+    "id": "dish_000234",
+    "name": "Machaca con huevo",
+    "legacy": "messico--machaca-con-huevo"
+  },
+  "Discada": {
+    "id": "dish_000235",
+    "name": "Discada",
+    "legacy": "messico--discada"
+  },
+  "Burritos de Ciudad Juárez": {
+    "id": "dish_000236",
+    "name": "Burritos de Ciudad Juárez",
+    "legacy": "messico--burritos-de-ciudad-juarez"
+  },
+  "Pescado zarandeado": {
+    "id": "dish_000237",
+    "name": "Pescado zarandeado",
+    "legacy": "messico--pescado-zarandeado"
+  },
+  "Aguachile": {
+    "id": "dish_000238",
+    "name": "Aguachile",
+    "legacy": "messico--aguachile"
+  },
+  "Chilorio": {
+    "id": "dish_000239",
+    "name": "Chilorio",
+    "legacy": "messico--chilorio"
+  },
+  "Pescado a la veracruzana": {
+    "id": "dish_000240",
+    "name": "Pescado a la veracruzana",
+    "legacy": "messico--pescado-a-la-veracruzana"
+  },
+  "Zacahuil": {
+    "id": "dish_000241",
+    "name": "Zacahuil",
+    "legacy": "messico--zacahuil"
+  },
+  "Carnitas michoacanas": {
+    "id": "dish_000242",
+    "name": "Carnitas michoacanas",
+    "legacy": "messico--carnitas-michoacanas"
+  },
+  "Corundas": {
+    "id": "dish_000243",
+    "name": "Corundas",
+    "legacy": "messico--corundas"
+  },
+  "Enchiladas mineras": {
+    "id": "dish_000244",
+    "name": "Enchiladas mineras",
+    "legacy": "messico--enchiladas-mineras"
+  },
+  "Pastes": {
+    "id": "dish_000245",
+    "name": "Pastes",
+    "legacy": "messico--pastes"
+  },
+  "Pan de cazón": {
+    "id": "dish_000246",
+    "name": "Pan de cazón",
+    "legacy": "messico--pan-de-cazon"
+  },
+  "Pejelagarto asado": {
+    "id": "dish_000247",
+    "name": "Pejelagarto asado",
+    "legacy": "messico--pejelagarto-asado"
+  },
+  "Vada pav": {
+    "id": "dish_000248",
+    "name": "Vada pav",
+    "legacy": "india--vada-pav"
+  },
+  "Misal pav": {
+    "id": "dish_000249",
+    "name": "Misal pav",
+    "legacy": "india--misal-pav"
+  },
+  "Pav bhaji": {
+    "id": "dish_000250",
+    "name": "Pav bhaji",
+    "legacy": "india--pav-bhaji"
+  },
+  "Dhokla": {
+    "id": "dish_000251",
+    "name": "Dhokla",
+    "legacy": "india--dhokla"
+  },
+  "Khandvi": {
+    "id": "dish_000252",
+    "name": "Khandvi",
+    "legacy": "india--khandvi"
+  },
+  "Undhiyu": {
+    "id": "dish_000253",
+    "name": "Undhiyu",
+    "legacy": "india--undhiyu"
+  },
+  "Dal baati churma": {
+    "id": "dish_000254",
+    "name": "Dal baati churma",
+    "legacy": "india--dal-baati-churma"
+  },
+  "Ghevar": {
+    "id": "dish_000255",
+    "name": "Ghevar",
+    "legacy": "india--ghevar"
+  },
+  "Laal maas": {
+    "id": "dish_000256",
+    "name": "Laal maas",
+    "legacy": "india--laal-maas"
+  },
+  "Sarson da saag": {
+    "id": "dish_000257",
+    "name": "Sarson da saag",
+    "legacy": "india--sarson-da-saag"
+  },
+  "Makki di roti": {
+    "id": "dish_000258",
+    "name": "Makki di roti",
+    "legacy": "india--makki-di-roti"
+  },
+  "Amritsari kulcha": {
+    "id": "dish_000259",
+    "name": "Amritsari kulcha",
+    "legacy": "india--amritsari-kulcha"
+  },
+  "Hyderabadi biryani": {
+    "id": "dish_000260",
+    "name": "Hyderabadi biryani",
+    "legacy": "india--hyderabadi-biryani"
+  },
+  "Mirchi ka salan": {
+    "id": "dish_000261",
+    "name": "Mirchi ka salan",
+    "legacy": "india--mirchi-ka-salan"
+  },
+  "Double ka meetha": {
+    "id": "dish_000262",
+    "name": "Double ka meetha",
+    "legacy": "india--double-ka-meetha"
+  },
+  "Bisi bele bath": {
+    "id": "dish_000263",
+    "name": "Bisi bele bath",
+    "legacy": "india--bisi-bele-bath"
+  },
+  "Mysore pak": {
+    "id": "dish_000264",
+    "name": "Mysore pak",
+    "legacy": "india--mysore-pak"
+  },
+  "Idli": {
+    "id": "dish_000265",
+    "name": "Idli",
+    "legacy": "india--idli"
+  },
+  "Pongal": {
+    "id": "dish_000266",
+    "name": "Pongal",
+    "legacy": "india--pongal"
+  },
+  "Chettinad chicken": {
+    "id": "dish_000267",
+    "name": "Chettinad chicken",
+    "legacy": "india--chettinad-chicken"
+  },
+  "Appam": {
+    "id": "dish_000268",
+    "name": "Appam",
+    "legacy": "india--appam"
+  },
+  "Puttu": {
+    "id": "dish_000269",
+    "name": "Puttu",
+    "legacy": "india--puttu"
+  },
+  "Avial": {
+    "id": "dish_000270",
+    "name": "Avial",
+    "legacy": "india--avial"
+  },
+  "Rosogolla": {
+    "id": "dish_000271",
+    "name": "Rosogolla",
+    "legacy": "india--rosogolla"
+  },
+  "Shorshe ilish": {
+    "id": "dish_000272",
+    "name": "Shorshe ilish",
+    "legacy": "india--shorshe-ilish"
+  },
+  "Mishti doi": {
+    "id": "dish_000273",
+    "name": "Mishti doi",
+    "legacy": "india--mishti-doi"
+  },
+  "Litti chokha": {
+    "id": "dish_000274",
+    "name": "Litti chokha",
+    "legacy": "india--litti-chokha"
+  },
+  "Chhena poda": {
+    "id": "dish_000275",
+    "name": "Chhena poda",
+    "legacy": "india--chhena-poda"
+  },
+  "Momos di Sikkim": {
+    "id": "dish_000276",
+    "name": "Momos di Sikkim",
+    "legacy": "india--momos-di-sikkim"
+  },
+  "Bebinca": {
+    "id": "dish_000277",
+    "name": "Bebinca",
+    "legacy": "india--bebinca"
+  },
+  "Fish curry goana": {
+    "id": "dish_000278",
+    "name": "Fish curry goana",
+    "legacy": "india--fish-curry-goana"
+  },
+  "Tunday kebab": {
+    "id": "dish_000279",
+    "name": "Tunday kebab",
+    "legacy": "india--tunday-kebab"
+  },
+  "Rogan josh": {
+    "id": "dish_000280",
+    "name": "Rogan josh",
+    "legacy": "india--rogan-josh"
+  },
+  "Genovese napoletana": {
+    "id": "dish_000281",
+    "name": "Genovese napoletana",
+    "legacy": "italia--genovese-napoletana"
+  },
+  "Ragù napoletano": {
+    "id": "dish_000282",
+    "name": "Ragù napoletano",
+    "legacy": "italia--ragu-napoletano"
+  },
+  "Pasta alla puttanesca": {
+    "id": "dish_000283",
+    "name": "Pasta alla puttanesca",
+    "legacy": "italia--pasta-alla-puttanesca"
+  },
+  "Spaghetti alle vongole": {
+    "id": "dish_000284",
+    "name": "Spaghetti alle vongole",
+    "legacy": "italia--spaghetti-alle-vongole"
+  },
+  "Amatriciana": {
+    "id": "dish_000285",
+    "name": "Amatriciana",
+    "legacy": "italia--amatriciana"
+  },
+  "Pasta e patate con provola": {
+    "id": "dish_000286",
+    "name": "Pasta e patate con provola",
+    "legacy": "italia--pasta-e-patate-con-provola"
+  },
+  "Spaghetti aglio olio e peperoncino": {
+    "id": "dish_000287",
+    "name": "Spaghetti aglio olio e peperoncino",
+    "legacy": "italia--spaghetti-aglio-olio-e-peperoncino"
+  },
+  "Pasta e fagioli": {
+    "id": "dish_000288",
+    "name": "Pasta e fagioli",
+    "legacy": "italia--pasta-e-fagioli"
+  },
+  "Gnocchi alla sorrentina": {
+    "id": "dish_000289",
+    "name": "Gnocchi alla sorrentina",
+    "legacy": "italia--gnocchi-alla-sorrentina"
+  },
+  "Polpette al sugo": {
+    "id": "dish_000290",
+    "name": "Polpette al sugo",
+    "legacy": "italia--polpette-al-sugo"
+  },
+  "Pollo alla cacciatora": {
+    "id": "dish_000291",
+    "name": "Pollo alla cacciatora",
+    "legacy": "italia--pollo-alla-cacciatora"
+  },
+  "Saltimbocca alla romana": {
+    "id": "dish_000292",
+    "name": "Saltimbocca alla romana",
+    "legacy": "italia--saltimbocca-alla-romana"
+  },
+  "Insalata caprese": {
+    "id": "dish_000293",
+    "name": "Insalata caprese",
+    "legacy": "italia--insalata-caprese"
+  },
+  "Bistecca alla fiorentina": {
+    "id": "dish_000294",
+    "name": "Bistecca alla fiorentina",
+    "legacy": "italia--bistecca-alla-fiorentina"
+  },
+  "Pasta alla gricia": {
+    "id": "dish_000295",
+    "name": "Pasta alla gricia",
+    "legacy": "italia--pasta-alla-gricia"
+  },
+  "Coq au vin": {
+    "id": "dish_000296",
+    "name": "Coq au vin",
+    "legacy": "francia--coq-au-vin"
+  },
+  "Soupe à l’oignon": {
+    "id": "dish_000297",
+    "name": "Soupe à l’oignon",
+    "legacy": "francia--soupe-a-l-oignon"
+  },
+  "Croque-monsieur": {
+    "id": "dish_000298",
+    "name": "Croque-monsieur",
+    "legacy": "francia--croque-monsieur"
+  },
+  "Clafoutis aux cerises": {
+    "id": "dish_000299",
+    "name": "Clafoutis aux cerises",
+    "legacy": "francia--clafoutis-aux-cerises"
+  },
+  "Madeleines": {
+    "id": "dish_000300",
+    "name": "Madeleines",
+    "legacy": "francia--madeleines"
+  },
+  "Crème brûlée": {
+    "id": "dish_000301",
+    "name": "Crème brûlée",
+    "legacy": "francia--creme-brulee"
+  },
+  "Steak au poivre": {
+    "id": "dish_000302",
+    "name": "Steak au poivre",
+    "legacy": "francia--steak-au-poivre"
+  },
+  "Sole meunière": {
+    "id": "dish_000303",
+    "name": "Sole meunière",
+    "legacy": "francia--sole-meuniere"
+  },
+  "Hachis Parmentier": {
+    "id": "dish_000304",
+    "name": "Hachis Parmentier",
+    "legacy": "francia--hachis-parmentier"
+  },
+  "Pommes Anna": {
+    "id": "dish_000305",
+    "name": "Pommes Anna",
+    "legacy": "francia--pommes-anna"
+  },
+  "Patatas bravas": {
+    "id": "dish_000306",
+    "name": "Patatas bravas",
+    "legacy": "spagna--patatas-bravas"
+  },
+  "Croquetas de jamón": {
+    "id": "dish_000307",
+    "name": "Croquetas de jamón",
+    "legacy": "spagna--croquetas-de-jamon"
+  },
+  "Gambas al ajillo": {
+    "id": "dish_000308",
+    "name": "Gambas al ajillo",
+    "legacy": "spagna--gambas-al-ajillo"
+  },
+  "Huevos rotos": {
+    "id": "dish_000309",
+    "name": "Huevos rotos",
+    "legacy": "spagna--huevos-rotos"
+  },
+  "Albondigas en salsa": {
+    "id": "dish_000310",
+    "name": "Albondigas en salsa",
+    "legacy": "spagna--albondigas-en-salsa"
+  },
+  "Pimientos rellenos de arroz": {
+    "id": "dish_000311",
+    "name": "Pimientos rellenos de arroz",
+    "legacy": "spagna--pimientos-rellenos-de-arroz"
+  },
+  "Pimientos de Padrón": {
+    "id": "dish_000312",
+    "name": "Pimientos de Padrón",
+    "legacy": "spagna--pimientos-de-padron"
+  },
+  "Arroz negro": {
+    "id": "dish_000313",
+    "name": "Arroz negro",
+    "legacy": "spagna--arroz-negro"
+  },
+  "Flan de huevo": {
+    "id": "dish_000314",
+    "name": "Flan de huevo",
+    "legacy": "spagna--flan-de-huevo"
+  },
+  "Churros": {
+    "id": "dish_000315",
+    "name": "Churros",
+    "legacy": "spagna--churros"
+  },
+  "Toad in the hole": {
+    "id": "dish_000316",
+    "name": "Toad in the hole",
+    "legacy": "regno-unito--toad-in-the-hole"
+  },
+  "Bangers and mash": {
+    "id": "dish_000317",
+    "name": "Bangers and mash",
+    "legacy": "regno-unito--bangers-and-mash"
+  },
+  "Cornish pasty": {
+    "id": "dish_000318",
+    "name": "Cornish pasty",
+    "legacy": "regno-unito--cornish-pasty"
+  },
+  "Beef Wellington": {
+    "id": "dish_000319",
+    "name": "Beef Wellington",
+    "legacy": "regno-unito--beef-wellington"
+  },
+  "Eton mess": {
+    "id": "dish_000320",
+    "name": "Eton mess",
+    "legacy": "regno-unito--eton-mess"
+  },
+  "Sticky toffee pudding": {
+    "id": "dish_000321",
+    "name": "Sticky toffee pudding",
+    "legacy": "regno-unito--sticky-toffee-pudding"
+  },
+  "Victoria sponge": {
+    "id": "dish_000322",
+    "name": "Victoria sponge",
+    "legacy": "regno-unito--victoria-sponge"
+  },
+  "Scotch eggs": {
+    "id": "dish_000323",
+    "name": "Scotch eggs",
+    "legacy": "regno-unito--scotch-eggs"
+  },
+  "Spanakopita": {
+    "id": "dish_000324",
+    "name": "Spanakopita",
+    "legacy": "grecia--spanakopita"
+  },
+  "Tiropita": {
+    "id": "dish_000325",
+    "name": "Tiropita",
+    "legacy": "grecia--tiropita"
+  },
+  "Fasolada": {
+    "id": "dish_000326",
+    "name": "Fasolada",
+    "legacy": "grecia--fasolada"
+  },
+  "Gemista": {
+    "id": "dish_000327",
+    "name": "Gemista",
+    "legacy": "grecia--gemista"
+  },
+  "Youvetsi": {
+    "id": "dish_000328",
+    "name": "Youvetsi",
+    "legacy": "grecia--youvetsi"
+  },
+  "Keftedes": {
+    "id": "dish_000329",
+    "name": "Keftedes",
+    "legacy": "grecia--keftedes"
+  },
+  "Pastitsio": {
+    "id": "dish_000330",
+    "name": "Pastitsio",
+    "legacy": "grecia--pastitsio"
+  },
+  "Gyudon": {
+    "id": "dish_000331",
+    "name": "Gyudon",
+    "legacy": "giappone--gyudon"
+  },
+  "Oyakodon": {
+    "id": "dish_000332",
+    "name": "Oyakodon",
+    "legacy": "giappone--oyakodon"
+  },
+  "Katsudon": {
+    "id": "dish_000333",
+    "name": "Katsudon",
+    "legacy": "giappone--katsudon"
+  },
+  "Karaage": {
+    "id": "dish_000334",
+    "name": "Karaage",
+    "legacy": "giappone--karaage"
+  },
+  "Yakitori": {
+    "id": "dish_000335",
+    "name": "Yakitori",
+    "legacy": "giappone--yakitori"
+  },
+  "Onigiri": {
+    "id": "dish_000336",
+    "name": "Onigiri",
+    "legacy": "giappone--onigiri"
+  },
+  "Omurice": {
+    "id": "dish_000337",
+    "name": "Omurice",
+    "legacy": "giappone--omurice"
+  },
+  "Tonjiru": {
+    "id": "dish_000338",
+    "name": "Tonjiru",
+    "legacy": "giappone--tonjiru"
+  },
+  "Chawanmushi": {
+    "id": "dish_000339",
+    "name": "Chawanmushi",
+    "legacy": "giappone--chawanmushi"
+  },
+  "Kabocha no nimono": {
+    "id": "dish_000340",
+    "name": "Kabocha no nimono",
+    "legacy": "giappone--kabocha-no-nimono"
+  },
+  "Bulgogi": {
+    "id": "dish_000341",
+    "name": "Bulgogi",
+    "legacy": "corea-del-sud--bulgogi"
+  },
+  "Japchae": {
+    "id": "dish_000342",
+    "name": "Japchae",
+    "legacy": "corea-del-sud--japchae"
+  },
+  "Kimchi jjigae": {
+    "id": "dish_000343",
+    "name": "Kimchi jjigae",
+    "legacy": "corea-del-sud--kimchi-jjigae"
+  },
+  "Tteokbokki": {
+    "id": "dish_000344",
+    "name": "Tteokbokki",
+    "legacy": "corea-del-sud--tteokbokki"
+  },
+  "Haemul pajeon": {
+    "id": "dish_000345",
+    "name": "Haemul pajeon",
+    "legacy": "corea-del-sud--haemul-pajeon"
+  },
+  "Chana masala": {
+    "id": "dish_000346",
+    "name": "Chana masala",
+    "legacy": "india--chana-masala"
+  },
+  "Aloo gobi": {
+    "id": "dish_000347",
+    "name": "Aloo gobi",
+    "legacy": "india--aloo-gobi"
+  },
+  "Dal makhani": {
+    "id": "dish_000348",
+    "name": "Dal makhani",
+    "legacy": "india--dal-makhani"
+  },
+  "Malai kofta": {
+    "id": "dish_000349",
+    "name": "Malai kofta",
+    "legacy": "india--malai-kofta"
+  },
+  "Rajma": {
+    "id": "dish_000350",
+    "name": "Rajma",
+    "legacy": "india--rajma"
+  },
+  "Poha": {
+    "id": "dish_000351",
+    "name": "Poha",
+    "legacy": "india--poha"
+  },
+  "Dal tadka": {
+    "id": "dish_000352",
+    "name": "Dal tadka",
+    "legacy": "india--dal-tadka"
+  },
+  "Matar paneer": {
+    "id": "dish_000353",
+    "name": "Matar paneer",
+    "legacy": "india--matar-paneer"
+  },
+  "Chicken korma": {
+    "id": "dish_000354",
+    "name": "Chicken korma",
+    "legacy": "india--chicken-korma"
+  },
+  "Gajar ka halwa": {
+    "id": "dish_000355",
+    "name": "Gajar ka halwa",
+    "legacy": "india--gajar-ka-halwa"
+  },
+  "Chilaquiles rojos": {
+    "id": "dish_000356",
+    "name": "Chilaquiles rojos",
+    "legacy": "messico--chilaquiles-rojos"
+  },
+  "Quesadillas de champiñones": {
+    "id": "dish_000357",
+    "name": "Quesadillas de champiñones",
+    "legacy": "messico--quesadillas-de-champinones"
+  },
+  "Tostadas de tinga de pollo": {
+    "id": "dish_000358",
+    "name": "Tostadas de tinga de pollo",
+    "legacy": "messico--tostadas-de-tinga-de-pollo"
+  },
+  "Tacos de pescado estilo Baja": {
+    "id": "dish_000359",
+    "name": "Tacos de pescado estilo Baja",
+    "legacy": "messico--tacos-de-pescado-estilo-baja"
+  },
+  "Esquites": {
+    "id": "dish_000360",
+    "name": "Esquites",
+    "legacy": "messico--esquites"
+  },
+  "Sopa de tortilla": {
+    "id": "dish_000361",
+    "name": "Sopa de tortilla",
+    "legacy": "messico--sopa-de-tortilla"
+  },
+  "Huevos rancheros": {
+    "id": "dish_000362",
+    "name": "Huevos rancheros",
+    "legacy": "messico--huevos-rancheros"
+  },
+  "Pan de elote": {
+    "id": "dish_000363",
+    "name": "Pan de elote",
+    "legacy": "messico--pan-de-elote"
+  },
+  "Coxinha": {
+    "id": "dish_000364",
+    "name": "Coxinha",
+    "legacy": "brasile--coxinha"
+  },
+  "Brigadeiro": {
+    "id": "dish_000365",
+    "name": "Brigadeiro",
+    "legacy": "brasile--brigadeiro"
+  },
+  "Escondidinho de carne": {
+    "id": "dish_000366",
+    "name": "Escondidinho de carne",
+    "legacy": "brasile--escondidinho-de-carne"
+  },
+  "Vatapá": {
+    "id": "dish_000367",
+    "name": "Vatapá",
+    "legacy": "brasile--vatapa"
+  },
+  "Causa limeña de atún": {
+    "id": "dish_000368",
+    "name": "Causa limeña de atún",
+    "legacy": "peru--causa-limena-de-atun"
+  },
+  "Papas a la huancaína": {
+    "id": "dish_000369",
+    "name": "Papas a la huancaína",
+    "legacy": "peru--papas-a-la-huancaina"
+  },
+  "Arroz con pollo peruano": {
+    "id": "dish_000370",
+    "name": "Arroz con pollo peruano",
+    "legacy": "peru--arroz-con-pollo-peruano"
+  },
+  "Sinigang na baboy": {
+    "id": "dish_000371",
+    "name": "Sinigang na baboy",
+    "legacy": "filippine--sinigang-na-baboy"
+  },
+  "Pancit bihon": {
+    "id": "dish_000372",
+    "name": "Pancit bihon",
+    "legacy": "filippine--pancit-bihon"
+  },
+  "Lumpiang Shanghai": {
+    "id": "dish_000373",
+    "name": "Lumpiang Shanghai",
+    "legacy": "filippine--lumpiang-shanghai"
+  },
+  "Chicken karahi": {
+    "id": "dish_000374",
+    "name": "Chicken karahi",
+    "legacy": "pakistan--chicken-karahi"
+  },
+  "Chana chaat": {
+    "id": "dish_000375",
+    "name": "Chana chaat",
+    "legacy": "pakistan--chana-chaat"
+  },
+  "Aloo gosht": {
+    "id": "dish_000376",
+    "name": "Aloo gosht",
+    "legacy": "pakistan--aloo-gosht"
+  },
+  "Dal bhat": {
+    "id": "dish_000377",
+    "name": "Dal bhat",
+    "legacy": "nepal--dal-bhat"
+  },
+  "Aloo tama": {
+    "id": "dish_000378",
+    "name": "Aloo tama",
+    "legacy": "nepal--aloo-tama"
+  },
+  "Sel roti": {
+    "id": "dish_000379",
+    "name": "Sel roti",
+    "legacy": "nepal--sel-roti"
+  },
+  "Kiribath": {
+    "id": "dish_000380",
+    "name": "Kiribath",
+    "legacy": "sri-lanka--kiribath"
+  },
+  "Parippu": {
+    "id": "dish_000381",
+    "name": "Parippu",
+    "legacy": "sri-lanka--parippu"
+  },
+  "Kukul mas curry": {
+    "id": "dish_000382",
+    "name": "Kukul mas curry",
+    "legacy": "sri-lanka--kukul-mas-curry"
+  },
+  "Bhuna khichuri": {
+    "id": "dish_000383",
+    "name": "Bhuna khichuri",
+    "legacy": "bangladesh--bhuna-khichuri"
+  },
+  "Chingri malai curry": {
+    "id": "dish_000384",
+    "name": "Chingri malai curry",
+    "legacy": "bangladesh--chingri-malai-curry"
+  },
+  "Bangladeshi chicken roast": {
+    "id": "dish_000385",
+    "name": "Bangladeshi chicken roast",
+    "legacy": "bangladesh--bangladeshi-chicken-roast"
+  },
+  "Red red": {
+    "id": "dish_000386",
+    "name": "Red red",
+    "legacy": "ghana--red-red"
+  },
+  "Kelewele": {
+    "id": "dish_000387",
+    "name": "Kelewele",
+    "legacy": "ghana--kelewele"
+  },
+  "Nkatenkwan": {
+    "id": "dish_000388",
+    "name": "Nkatenkwan",
+    "legacy": "ghana--nkatenkwan"
+  },
+  "Yassa au poulet": {
+    "id": "dish_000389",
+    "name": "Yassa au poulet",
+    "legacy": "senegal--yassa-au-poulet"
+  },
+  "Mafé sénégalais": {
+    "id": "dish_000390",
+    "name": "Mafé sénégalais",
+    "legacy": "senegal--mafe-senegalais"
+  },
+  "Soupou kandia": {
+    "id": "dish_000391",
+    "name": "Soupou kandia",
+    "legacy": "senegal--soupou-kandia"
+  },
+  "Jamaican curry goat": {
+    "id": "dish_000392",
+    "name": "Jamaican curry goat",
+    "legacy": "giamaica--jamaican-curry-goat"
+  },
+  "Jamaican rice and peas": {
+    "id": "dish_000393",
+    "name": "Jamaican rice and peas",
+    "legacy": "giamaica--jamaican-rice-and-peas"
+  },
+  "Jamaican beef patties": {
+    "id": "dish_000394",
+    "name": "Jamaican beef patties",
+    "legacy": "giamaica--jamaican-beef-patties"
+  },
+  "Fesenjan": {
+    "id": "dish_000395",
+    "name": "Fesenjan",
+    "legacy": "iran--fesenjan"
+  },
+  "Tahchin": {
+    "id": "dish_000396",
+    "name": "Tahchin",
+    "legacy": "iran--tahchin"
+  },
+  "Pastelitos salvadoreños": {
+    "id": "dish_000397",
+    "name": "Pastelitos salvadoreños",
+    "legacy": "el-salvador--pastelitos-salvadorenos"
+  },
+  "Sopa de frijoles salvadoreña": {
+    "id": "dish_000398",
+    "name": "Sopa de frijoles salvadoreña",
+    "legacy": "el-salvador--sopa-de-frijoles-salvadorena"
+  },
+  "Ajiaco bogotano": {
+    "id": "dish_000399",
+    "name": "Ajiaco bogotano",
+    "legacy": "colombia--ajiaco-bogotano"
+  },
+  "Bandeja paisa": {
+    "id": "dish_000400",
+    "name": "Bandeja paisa",
+    "legacy": "colombia--bandeja-paisa"
+  },
+  "Cachapas": {
+    "id": "dish_000401",
+    "name": "Cachapas",
+    "legacy": "venezuela--cachapas"
+  },
+  "Hallacas": {
+    "id": "dish_000402",
+    "name": "Hallacas",
+    "legacy": "venezuela--hallacas"
+  },
+  "Tourtière": {
+    "id": "dish_000403",
+    "name": "Tourtière",
+    "legacy": "canada--tourtiere"
+  },
+  "Nanaimo bars": {
+    "id": "dish_000404",
+    "name": "Nanaimo bars",
+    "legacy": "canada--nanaimo-bars"
+  },
+  "Kaiserschmarrn": {
+    "id": "dish_000405",
+    "name": "Kaiserschmarrn",
+    "legacy": "austria--kaiserschmarrn"
+  },
+  "Apfelstrudel": {
+    "id": "dish_000406",
+    "name": "Apfelstrudel",
+    "legacy": "austria--apfelstrudel"
+  },
+  "Kartoffelpuffer": {
+    "id": "dish_000407",
+    "name": "Kartoffelpuffer",
+    "legacy": "germania--kartoffelpuffer"
+  },
+  "Rinderrouladen": {
+    "id": "dish_000408",
+    "name": "Rinderrouladen",
+    "legacy": "germania--rinderrouladen"
+  },
+  "Bigos": {
+    "id": "dish_000409",
+    "name": "Bigos",
+    "legacy": "polonia--bigos"
+  },
+  "Żurek": {
+    "id": "dish_000410",
+    "name": "Żurek",
+    "legacy": "polonia--zurek"
+  },
+  "Chicken paprikash": {
+    "id": "dish_000411",
+    "name": "Chicken paprikash",
+    "legacy": "ungheria--chicken-paprikash"
+  },
+  "Lángos": {
+    "id": "dish_000412",
+    "name": "Lángos",
+    "legacy": "ungheria--langos"
+  },
+  "Lamington": {
+    "id": "dish_000413",
+    "name": "Lamington",
+    "legacy": "australia--lamington"
+  },
+  "ANZAC biscuits": {
+    "id": "dish_000414",
+    "name": "ANZAC biscuits",
+    "legacy": "australia--anzac-biscuits"
+  },
+  "Brik à l'œuf": {
+    "id": "dish_000415",
+    "name": "Brik à l'œuf",
+    "legacy": "tunisia--brik-a-l-uf"
+  },
+  "Lablabi": {
+    "id": "dish_000416",
+    "name": "Lablabi",
+    "legacy": "tunisia--lablabi"
+  },
+  "Fattoush": {
+    "id": "dish_000417",
+    "name": "Fattoush",
+    "legacy": "libano--fattoush"
+  },
+  "Mujaddara": {
+    "id": "dish_000418",
+    "name": "Mujaddara",
+    "legacy": "libano--mujaddara"
+  },
+  "Ful medames": {
+    "id": "dish_000419",
+    "name": "Ful medames",
+    "legacy": "egitto--ful-medames"
+  },
+  "Molokhia": {
+    "id": "dish_000420",
+    "name": "Molokhia",
+    "legacy": "egitto--molokhia"
+  },
+  "Harira": {
+    "id": "dish_000421",
+    "name": "Harira",
+    "legacy": "marocco--harira"
+  },
+  "Pastilla au poulet": {
+    "id": "dish_000422",
+    "name": "Pastilla au poulet",
+    "legacy": "marocco--pastilla-au-poulet"
+  },
+  "Menemen": {
+    "id": "dish_000423",
+    "name": "Menemen",
+    "legacy": "turchia--menemen"
+  },
+  "Mantı": {
+    "id": "dish_000424",
+    "name": "Mantı",
+    "legacy": "turchia--mant"
+  },
+  "Shiro wat": {
+    "id": "dish_000425",
+    "name": "Shiro wat",
+    "legacy": "etiopia--shiro-wat"
+  },
+  "Misir wat": {
+    "id": "dish_000426",
+    "name": "Misir wat",
+    "legacy": "etiopia--misir-wat"
+  },
+  "Locro argentino": {
+    "id": "dish_000427",
+    "name": "Locro argentino",
+    "legacy": "argentina--locro-argentino"
+  },
+  "Milanesa a la napolitana": {
+    "id": "dish_000428",
+    "name": "Milanesa a la napolitana",
+    "legacy": "argentina--milanesa-a-la-napolitana"
+  },
+  "Kung pao chicken": {
+    "id": "dish_000429",
+    "name": "Kung pao chicken",
+    "legacy": "cina--kung-pao-chicken"
+  },
+  "Jiaozi": {
+    "id": "dish_000430",
+    "name": "Jiaozi",
+    "legacy": "cina--jiaozi"
+  },
+  "Khao soi": {
+    "id": "dish_000431",
+    "name": "Khao soi",
+    "legacy": "thailandia--khao-soi"
+  },
+  "Som tam": {
+    "id": "dish_000432",
+    "name": "Som tam",
+    "legacy": "thailandia--som-tam"
+  },
+  "Bún chả": {
+    "id": "dish_000433",
+    "name": "Bún chả",
+    "legacy": "vietnam--bun-cha"
+  },
+  "Bánh xèo": {
+    "id": "dish_000434",
+    "name": "Bánh xèo",
+    "legacy": "vietnam--banh-xeo"
+  },
+  "Gado-gado": {
+    "id": "dish_000435",
+    "name": "Gado-gado",
+    "legacy": "indonesia--gado-gado"
+  },
+  "Soto ayam": {
+    "id": "dish_000436",
+    "name": "Soto ayam",
+    "legacy": "indonesia--soto-ayam"
+  },
+  "Akara": {
+    "id": "dish_000437",
+    "name": "Akara",
+    "legacy": "nigeria--akara"
+  },
+  "Efo riro": {
+    "id": "dish_000438",
+    "name": "Efo riro",
+    "legacy": "nigeria--efo-riro"
+  },
+  "Malva pudding": {
+    "id": "dish_000439",
+    "name": "Malva pudding",
+    "legacy": "sudafrica--malva-pudding"
+  },
+  "Boerewors rolls": {
+    "id": "dish_000440",
+    "name": "Boerewors rolls",
+    "legacy": "sudafrica--boerewors-rolls"
+  },
+  "Mac and cheese": {
+    "id": "dish_000441",
+    "name": "Mac and cheese",
+    "legacy": "stati-uniti--mac-and-cheese"
+  },
+  "Buffalo wings": {
+    "id": "dish_000442",
+    "name": "Buffalo wings",
+    "legacy": "stati-uniti--buffalo-wings"
+  },
+  "Bacalhau à Brás": {
+    "id": "dish_000443",
+    "name": "Bacalhau à Brás",
+    "legacy": "portogallo--bacalhau-a-bras"
+  },
+  "Caldo verde": {
+    "id": "dish_000444",
+    "name": "Caldo verde",
+    "legacy": "portogallo--caldo-verde"
+  },
+  "Borshch": {
+    "id": "dish_000445",
+    "name": "Borshch",
+    "legacy": "ucraina--borshch"
+  },
+  "Holubtsi": {
+    "id": "dish_000446",
+    "name": "Holubtsi",
+    "legacy": "ucraina--holubtsi"
+  },
+  "Khachapuri adjaruli": {
+    "id": "dish_000447",
+    "name": "Khachapuri adjaruli",
+    "legacy": "georgia--khachapuri-adjaruli"
+  },
+  "Khinkali": {
+    "id": "dish_000448",
+    "name": "Khinkali",
+    "legacy": "georgia--khinkali"
+  },
+  "Ugali na sukuma wiki": {
+    "id": "dish_000449",
+    "name": "Ugali na sukuma wiki",
+    "legacy": "kenya--ugali-na-sukuma-wiki"
+  },
+  "Nyama choma with kachumbari": {
+    "id": "dish_000450",
+    "name": "Nyama choma with kachumbari",
+    "legacy": "kenya--nyama-choma-with-kachumbari"
+  },
+  "Chipsi mayai": {
+    "id": "dish_000451",
+    "name": "Chipsi mayai",
+    "legacy": "tanzania--chipsi-mayai"
+  },
+  "Pilau ya nyama": {
+    "id": "dish_000452",
+    "name": "Pilau ya nyama",
+    "legacy": "tanzania--pilau-ya-nyama"
+  },
+  "Nasi lemak": {
+    "id": "dish_000453",
+    "name": "Nasi lemak",
+    "legacy": "malesia--nasi-lemak"
+  },
+  "Char kway teow": {
+    "id": "dish_000454",
+    "name": "Char kway teow",
+    "legacy": "malesia--char-kway-teow"
+  },
+  "Plov uzbeko": {
+    "id": "dish_000455",
+    "name": "Plov uzbeko",
+    "legacy": "uzbekistan--plov-uzbeko"
+  },
+  "Somsa uzbeka": {
+    "id": "dish_000456",
+    "name": "Somsa uzbeka",
+    "legacy": "uzbekistan--somsa-uzbeka"
+  },
+  "Pastel de choclo": {
+    "id": "dish_000457",
+    "name": "Pastel de choclo",
+    "legacy": "cile--pastel-de-choclo"
+  },
+  "Cazuela de vacuno": {
+    "id": "dish_000458",
+    "name": "Cazuela de vacuno",
+    "legacy": "cile--cazuela-de-vacuno"
+  },
+  "Pavlova": {
+    "id": "dish_000459",
+    "name": "Pavlova",
+    "legacy": "nuova-zelanda--pavlova"
+  },
+  "Afghan biscuits (NZ)": {
+    "id": "dish_000460",
+    "name": "Afghan biscuits (NZ)",
+    "legacy": "nuova-zelanda--afghan-biscuits-nz"
+  },
+  "Francesinha": {
+    "id": "dish_000461",
+    "name": "Francesinha",
+    "legacy": "portogallo--francesinha"
+  },
+  "Arroz de pato": {
+    "id": "dish_000462",
+    "name": "Arroz de pato",
+    "legacy": "portogallo--arroz-de-pato"
+  },
+  "Pastéis de nata": {
+    "id": "dish_000463",
+    "name": "Pastéis de nata",
+    "legacy": "portogallo--pasteis-de-nata"
+  },
+  "Varenyky z kartopleiu": {
+    "id": "dish_000464",
+    "name": "Varenyky z kartopleiu",
+    "legacy": "ucraina--varenyky-z-kartopleiu"
+  },
+  "Deruny": {
+    "id": "dish_000465",
+    "name": "Deruny",
+    "legacy": "ucraina--deruny"
+  },
+  "Kotleta po-kyivsky": {
+    "id": "dish_000466",
+    "name": "Kotleta po-kyivsky",
+    "legacy": "ucraina--kotleta-po-kyivsky"
+  },
+  "Lobio": {
+    "id": "dish_000467",
+    "name": "Lobio",
+    "legacy": "georgia--lobio"
+  },
+  "Chakapuli": {
+    "id": "dish_000468",
+    "name": "Chakapuli",
+    "legacy": "georgia--chakapuli"
+  },
+  "Pkhali di spinaci": {
+    "id": "dish_000469",
+    "name": "Pkhali di spinaci",
+    "legacy": "georgia--pkhali-di-spinaci"
+  },
+  "Githeri": {
+    "id": "dish_000470",
+    "name": "Githeri",
+    "legacy": "kenya--githeri"
+  },
+  "Irio": {
+    "id": "dish_000471",
+    "name": "Irio",
+    "legacy": "kenya--irio"
+  },
+  "Mandazi": {
+    "id": "dish_000472",
+    "name": "Mandazi",
+    "legacy": "kenya--mandazi"
+  },
+  "Mishkaki": {
+    "id": "dish_000473",
+    "name": "Mishkaki",
+    "legacy": "tanzania--mishkaki"
+  },
+  "Ndizi na nyama": {
+    "id": "dish_000474",
+    "name": "Ndizi na nyama",
+    "legacy": "tanzania--ndizi-na-nyama"
+  },
+  "Wali wa nazi": {
+    "id": "dish_000475",
+    "name": "Wali wa nazi",
+    "legacy": "tanzania--wali-wa-nazi"
+  },
+  "Asam laksa": {
+    "id": "dish_000476",
+    "name": "Asam laksa",
+    "legacy": "malesia--asam-laksa"
+  },
+  "Roti canai": {
+    "id": "dish_000477",
+    "name": "Roti canai",
+    "legacy": "malesia--roti-canai"
+  },
+  "Ayam percik": {
+    "id": "dish_000478",
+    "name": "Ayam percik",
+    "legacy": "malesia--ayam-percik"
+  },
+  "Lag'mon uzbeko": {
+    "id": "dish_000479",
+    "name": "Lag'mon uzbeko",
+    "legacy": "uzbekistan--lag-mon-uzbeko"
+  },
+  "Manti uzbeki": {
+    "id": "dish_000480",
+    "name": "Manti uzbeki",
+    "legacy": "uzbekistan--manti-uzbeki"
+  },
+  "Shurpa uzbeka": {
+    "id": "dish_000481",
+    "name": "Shurpa uzbeka",
+    "legacy": "uzbekistan--shurpa-uzbeka"
+  },
+  "Empanadas de pino": {
+    "id": "dish_000482",
+    "name": "Empanadas de pino",
+    "legacy": "cile--empanadas-de-pino"
+  },
+  "Porotos granados": {
+    "id": "dish_000483",
+    "name": "Porotos granados",
+    "legacy": "cile--porotos-granados"
+  },
+  "Completo chileno": {
+    "id": "dish_000484",
+    "name": "Completo chileno",
+    "legacy": "cile--completo-chileno"
+  },
+  "Hokey pokey ice cream": {
+    "id": "dish_000485",
+    "name": "Hokey pokey ice cream",
+    "legacy": "nuova-zelanda--hokey-pokey-ice-cream"
+  },
+  "Southland cheese rolls": {
+    "id": "dish_000486",
+    "name": "Southland cheese rolls",
+    "legacy": "nuova-zelanda--southland-cheese-rolls"
+  },
+  "Mince and cheese pie (NZ)": {
+    "id": "dish_000487",
+    "name": "Mince and cheese pie (NZ)",
+    "legacy": "nuova-zelanda--mince-and-cheese-pie-nz"
+  },
+  "Fricassé tunisien": {
+    "id": "dish_000488",
+    "name": "Fricassé tunisien",
+    "legacy": "tunisia--fricasse-tunisien"
+  },
+  "Makroudh": {
+    "id": "dish_000489",
+    "name": "Makroudh",
+    "legacy": "tunisia--makroudh"
+  },
+  "Āsh reshteh": {
+    "id": "dish_000490",
+    "name": "Āsh reshteh",
+    "legacy": "iran--ash-reshteh"
+  },
+  "Mirza ghasemi": {
+    "id": "dish_000491",
+    "name": "Mirza ghasemi",
+    "legacy": "iran--mirza-ghasemi"
+  },
+  "Yuca frita con chicharrón": {
+    "id": "dish_000492",
+    "name": "Yuca frita con chicharrón",
+    "legacy": "el-salvador--yuca-frita-con-chicharron"
+  },
+  "Quesadilla salvadoreña": {
+    "id": "dish_000493",
+    "name": "Quesadilla salvadoreña",
+    "legacy": "el-salvador--quesadilla-salvadorena"
+  },
+  "Pandebono": {
+    "id": "dish_000494",
+    "name": "Pandebono",
+    "legacy": "colombia--pandebono"
+  },
+  "Sancocho de gallina": {
+    "id": "dish_000495",
+    "name": "Sancocho de gallina",
+    "legacy": "colombia--sancocho-de-gallina"
+  },
+  "Asado negro": {
+    "id": "dish_000496",
+    "name": "Asado negro",
+    "legacy": "venezuela--asado-negro"
+  },
+  "Tequeños": {
+    "id": "dish_000497",
+    "name": "Tequeños",
+    "legacy": "venezuela--tequenos"
+  },
+  "Butter tarts": {
+    "id": "dish_000498",
+    "name": "Butter tarts",
+    "legacy": "canada--butter-tarts"
+  },
+  "Montreal smoked meat sandwich": {
+    "id": "dish_000499",
+    "name": "Montreal smoked meat sandwich",
+    "legacy": "canada--montreal-smoked-meat-sandwich"
+  },
+  "Tafelspitz": {
+    "id": "dish_000500",
+    "name": "Tafelspitz",
+    "legacy": "austria--tafelspitz"
+  },
+  "Käsespätzle": {
+    "id": "dish_000501",
+    "name": "Käsespätzle",
+    "legacy": "austria--kasespatzle"
+  },
+  "Currywurst": {
+    "id": "dish_000502",
+    "name": "Currywurst",
+    "legacy": "germania--currywurst"
+  },
+  "Königsberger Klopse": {
+    "id": "dish_000503",
+    "name": "Königsberger Klopse",
+    "legacy": "germania--konigsberger-klopse"
+  },
+  "Kopytka": {
+    "id": "dish_000504",
+    "name": "Kopytka",
+    "legacy": "polonia--kopytka"
+  },
+  "Sernik": {
+    "id": "dish_000505",
+    "name": "Sernik",
+    "legacy": "polonia--sernik"
+  },
+  "Rakott krumpli": {
+    "id": "dish_000506",
+    "name": "Rakott krumpli",
+    "legacy": "ungheria--rakott-krumpli"
+  },
+  "Hortobágyi palacsinta": {
+    "id": "dish_000507",
+    "name": "Hortobágyi palacsinta",
+    "legacy": "ungheria--hortobagyi-palacsinta"
+  },
+  "Australian sausage rolls": {
+    "id": "dish_000508",
+    "name": "Australian sausage rolls",
+    "legacy": "australia--australian-sausage-rolls"
+  },
+  "Pumpkin scones": {
+    "id": "dish_000509",
+    "name": "Pumpkin scones",
+    "legacy": "australia--pumpkin-scones"
+  },
+  "Kare-kare": {
+    "id": "dish_000510",
+    "name": "Kare-kare",
+    "legacy": "filippine--kare-kare"
+  },
+  "Chapli kebab": {
+    "id": "dish_000511",
+    "name": "Chapli kebab",
+    "legacy": "pakistan--chapli-kebab"
+  },
+  "Chhoila": {
+    "id": "dish_000512",
+    "name": "Chhoila",
+    "legacy": "nepal--chhoila"
+  },
+  "Egg hoppers": {
+    "id": "dish_000513",
+    "name": "Egg hoppers",
+    "legacy": "sri-lanka--egg-hoppers"
+  },
+  "Shorshe begun": {
+    "id": "dish_000514",
+    "name": "Shorshe begun",
+    "legacy": "bangladesh--shorshe-begun"
+  },
+  "Kibbeh bil sanieh": {
+    "id": "dish_000515",
+    "name": "Kibbeh bil sanieh",
+    "legacy": "libano--kibbeh-bil-sanieh"
+  },
+  "Hawawshi": {
+    "id": "dish_000516",
+    "name": "Hawawshi",
+    "legacy": "egitto--hawawshi"
+  },
+  "Rfissa": {
+    "id": "dish_000517",
+    "name": "Rfissa",
+    "legacy": "marocco--rfissa"
+  },
+  "İmam bayıldı": {
+    "id": "dish_000518",
+    "name": "İmam bayıldı",
+    "legacy": "turchia--imam-bay-ld"
+  },
+  "Atkilt wat": {
+    "id": "dish_000519",
+    "name": "Atkilt wat",
+    "legacy": "etiopia--atkilt-wat"
+  },
+  "Kenkey with fried fish": {
+    "id": "dish_000520",
+    "name": "Kenkey with fried fish",
+    "legacy": "ghana--kenkey-with-fried-fish"
+  },
+  "Fataya sénégalais": {
+    "id": "dish_000521",
+    "name": "Fataya sénégalais",
+    "legacy": "senegal--fataya-senegalais"
+  },
+  "Humita en chala": {
+    "id": "dish_000522",
+    "name": "Humita en chala",
+    "legacy": "argentina--humita-en-chala"
+  },
+  "Escovitch fish": {
+    "id": "dish_000523",
+    "name": "Escovitch fish",
+    "legacy": "giamaica--escovitch-fish"
+  },
+  "Dublin coddle": {
+    "id": "dish_000524",
+    "name": "Dublin coddle",
+    "legacy": "irlanda--dublin-coddle"
+  },
+  "Colcannon": {
+    "id": "dish_000525",
+    "name": "Colcannon",
+    "legacy": "irlanda--colcannon"
+  },
+  "Boxty": {
+    "id": "dish_000526",
+    "name": "Boxty",
+    "legacy": "irlanda--boxty"
+  },
+  "Sarmale românești": {
+    "id": "dish_000527",
+    "name": "Sarmale românești",
+    "legacy": "romania--sarmale-romanesti"
+  },
+  "Mici": {
+    "id": "dish_000528",
+    "name": "Mici",
+    "legacy": "romania--mici"
+  },
+  "Papanași": {
+    "id": "dish_000529",
+    "name": "Papanași",
+    "legacy": "romania--papanasi"
+  },
+  "Svíčková na smetaně": {
+    "id": "dish_000530",
+    "name": "Svíčková na smetaně",
+    "legacy": "cechia--svickova-na-smetane"
+  },
+  "Kulajda": {
+    "id": "dish_000531",
+    "name": "Kulajda",
+    "legacy": "cechia--kulajda"
+  },
+  "Bramboračka": {
+    "id": "dish_000532",
+    "name": "Bramboračka",
+    "legacy": "cechia--bramboracka"
+  },
+  "Amok trei": {
+    "id": "dish_000533",
+    "name": "Amok trei",
+    "legacy": "cambogia--amok-trei"
+  },
+  "Bai sach chrouk": {
+    "id": "dish_000534",
+    "name": "Bai sach chrouk",
+    "legacy": "cambogia--bai-sach-chrouk"
+  },
+  "Kuy teav": {
+    "id": "dish_000535",
+    "name": "Kuy teav",
+    "legacy": "cambogia--kuy-teav"
+  },
+  "Laap gai": {
+    "id": "dish_000536",
+    "name": "Laap gai",
+    "legacy": "laos--laap-gai"
+  },
+  "Khao piak sen": {
+    "id": "dish_000537",
+    "name": "Khao piak sen",
+    "legacy": "laos--khao-piak-sen"
+  },
+  "Mok pa": {
+    "id": "dish_000538",
+    "name": "Mok pa",
+    "legacy": "laos--mok-pa"
+  },
+  "Ndolé": {
+    "id": "dish_000539",
+    "name": "Ndolé",
+    "legacy": "camerun--ndole"
+  },
+  "Poulet DG": {
+    "id": "dish_000540",
+    "name": "Poulet DG",
+    "legacy": "camerun--poulet-dg"
+  },
+  "Koki": {
+    "id": "dish_000541",
+    "name": "Koki",
+    "legacy": "camerun--koki"
+  },
+  "Attiéké au poisson braisé": {
+    "id": "dish_000542",
+    "name": "Attiéké au poisson braisé",
+    "legacy": "costa-d-avorio--attieke-au-poisson-braise"
+  },
+  "Kédjénou": {
+    "id": "dish_000543",
+    "name": "Kédjénou",
+    "legacy": "costa-d-avorio--kedjenou"
+  },
+  "Alloco aux œufs": {
+    "id": "dish_000544",
+    "name": "Alloco aux œufs",
+    "legacy": "costa-d-avorio--alloco-aux-ufs"
+  },
+  "Ropa vieja": {
+    "id": "dish_000545",
+    "name": "Ropa vieja",
+    "legacy": "cuba--ropa-vieja"
+  },
+  "Moros y cristianos": {
+    "id": "dish_000546",
+    "name": "Moros y cristianos",
+    "legacy": "cuba--moros-y-cristianos"
+  },
+  "Picadillo a la habanera": {
+    "id": "dish_000547",
+    "name": "Picadillo a la habanera",
+    "legacy": "cuba--picadillo-a-la-habanera"
+  },
+  "Sopa de maní": {
+    "id": "dish_000548",
+    "name": "Sopa de maní",
+    "legacy": "bolivia--sopa-de-mani"
+  },
+  "Pique macho": {
+    "id": "dish_000549",
+    "name": "Pique macho",
+    "legacy": "bolivia--pique-macho"
+  },
+  "Silpancho": {
+    "id": "dish_000550",
+    "name": "Silpancho",
+    "legacy": "bolivia--silpancho"
+  },
+  "Irish stew": {
+    "id": "dish_000551",
+    "name": "Irish stew",
+    "legacy": "irlanda--irish-stew"
+  },
+  "Irish brown soda bread": {
+    "id": "dish_000552",
+    "name": "Irish brown soda bread",
+    "legacy": "irlanda--irish-brown-soda-bread"
+  },
+  "Irish seafood chowder": {
+    "id": "dish_000553",
+    "name": "Irish seafood chowder",
+    "legacy": "irlanda--irish-seafood-chowder"
+  },
+  "Ciorbă de perișoare": {
+    "id": "dish_000554",
+    "name": "Ciorbă de perișoare",
+    "legacy": "romania--ciorba-de-perisoare"
+  },
+  "Fasole bătută": {
+    "id": "dish_000555",
+    "name": "Fasole bătută",
+    "legacy": "romania--fasole-batuta"
+  },
+  "Cozonac cu nucă": {
+    "id": "dish_000556",
+    "name": "Cozonac cu nucă",
+    "legacy": "romania--cozonac-cu-nuca"
+  },
+  "Vepřo knedlo zelo": {
+    "id": "dish_000557",
+    "name": "Vepřo knedlo zelo",
+    "legacy": "cechia--vepro-knedlo-zelo"
+  },
+  "Smažený sýr": {
+    "id": "dish_000558",
+    "name": "Smažený sýr",
+    "legacy": "cechia--smazeny-syr"
+  },
+  "Ovocné knedlíky": {
+    "id": "dish_000559",
+    "name": "Ovocné knedlíky",
+    "legacy": "cechia--ovocne-knedliky"
+  },
+  "Lok lak": {
+    "id": "dish_000560",
+    "name": "Lok lak",
+    "legacy": "cambogia--lok-lak"
+  },
+  "Samlor korko": {
+    "id": "dish_000561",
+    "name": "Samlor korko",
+    "legacy": "cambogia--samlor-korko"
+  },
+  "Num banh chok": {
+    "id": "dish_000562",
+    "name": "Num banh chok",
+    "legacy": "cambogia--num-banh-chok"
+  },
+  "Khao jee pâté": {
+    "id": "dish_000563",
+    "name": "Khao jee pâté",
+    "legacy": "laos--khao-jee-pate"
+  },
+  "Or lam": {
+    "id": "dish_000564",
+    "name": "Or lam",
+    "legacy": "laos--or-lam"
+  },
+  "Khao tom (Laos)": {
+    "id": "dish_000565",
+    "name": "Khao tom (Laos)",
+    "legacy": "laos--khao-tom-laos"
+  },
+  "Mbongo tchobi": {
+    "id": "dish_000566",
+    "name": "Mbongo tchobi",
+    "legacy": "camerun--mbongo-tchobi"
+  },
+  "Kondré": {
+    "id": "dish_000567",
+    "name": "Kondré",
+    "legacy": "camerun--kondre"
+  },
+  "Beignets haricots": {
+    "id": "dish_000568",
+    "name": "Beignets haricots",
+    "legacy": "camerun--beignets-haricots"
+  },
+  "Foutou banane sauce graine": {
+    "id": "dish_000569",
+    "name": "Foutou banane sauce graine",
+    "legacy": "costa-d-avorio--foutou-banane-sauce-graine"
+  },
+  "Riz gras ivoirien": {
+    "id": "dish_000570",
+    "name": "Riz gras ivoirien",
+    "legacy": "costa-d-avorio--riz-gras-ivoirien"
+  },
+  "Choukouya de mouton": {
+    "id": "dish_000571",
+    "name": "Choukouya de mouton",
+    "legacy": "costa-d-avorio--choukouya-de-mouton"
+  },
+  "Vaca frita": {
+    "id": "dish_000572",
+    "name": "Vaca frita",
+    "legacy": "cuba--vaca-frita"
+  },
+  "Yuca con mojo": {
+    "id": "dish_000573",
+    "name": "Yuca con mojo",
+    "legacy": "cuba--yuca-con-mojo"
+  },
+  "Arroz con pollo cubano": {
+    "id": "dish_000574",
+    "name": "Arroz con pollo cubano",
+    "legacy": "cuba--arroz-con-pollo-cubano"
+  },
+  "Salteñas": {
+    "id": "dish_000575",
+    "name": "Salteñas",
+    "legacy": "bolivia--saltenas"
+  },
+  "Fricasé paceño": {
+    "id": "dish_000576",
+    "name": "Fricasé paceño",
+    "legacy": "bolivia--fricase-paceno"
+  },
+  "Sajta de pollo": {
+    "id": "dish_000577",
+    "name": "Sajta de pollo",
+    "legacy": "bolivia--sajta-de-pollo"
+  },
+  "Char siu": {
+    "id": "dish_000578",
+    "name": "Char siu",
+    "legacy": "cina--char-siu"
+  },
+  "Pad kra pao": {
+    "id": "dish_000579",
+    "name": "Pad kra pao",
+    "legacy": "thailandia--pad-kra-pao"
+  },
+  "Bánh cuốn": {
+    "id": "dish_000580",
+    "name": "Bánh cuốn",
+    "legacy": "vietnam--banh-cuon"
+  },
+  "Tempeh orek": {
+    "id": "dish_000581",
+    "name": "Tempeh orek",
+    "legacy": "indonesia--tempeh-orek"
+  },
+  "Tinolang manok": {
+    "id": "dish_000582",
+    "name": "Tinolang manok",
+    "legacy": "filippine--tinolang-manok"
+  },
+  "Haleem": {
+    "id": "dish_000583",
+    "name": "Haleem",
+    "legacy": "pakistan--haleem"
+  },
+  "Thukpa nepalese": {
+    "id": "dish_000584",
+    "name": "Thukpa nepalese",
+    "legacy": "nepal--thukpa-nepalese"
+  },
+  "Watalappam": {
+    "id": "dish_000585",
+    "name": "Watalappam",
+    "legacy": "sri-lanka--watalappam"
+  },
+  "Daler bora": {
+    "id": "dish_000586",
+    "name": "Daler bora",
+    "legacy": "bangladesh--daler-bora"
+  },
+  "Sayadieh": {
+    "id": "dish_000587",
+    "name": "Sayadieh",
+    "legacy": "libano--sayadieh"
+  },
+  "Basbousa": {
+    "id": "dish_000588",
+    "name": "Basbousa",
+    "legacy": "egitto--basbousa"
+  },
+  "Couscous au poisson": {
+    "id": "dish_000589",
+    "name": "Couscous au poisson",
+    "legacy": "tunisia--couscous-au-poisson"
+  },
+  "Bissara": {
+    "id": "dish_000590",
+    "name": "Bissara",
+    "legacy": "marocco--bissara"
+  },
+  "Mercimek çorbası": {
+    "id": "dish_000591",
+    "name": "Mercimek çorbası",
+    "legacy": "turchia--mercimek-corbas"
+  },
+  "Zereshk polo ba morgh": {
+    "id": "dish_000592",
+    "name": "Zereshk polo ba morgh",
+    "legacy": "iran--zereshk-polo-ba-morgh"
+  },
+  "Tibs": {
+    "id": "dish_000593",
+    "name": "Tibs",
+    "legacy": "etiopia--tibs"
+  },
+  "Moi moi": {
+    "id": "dish_000594",
+    "name": "Moi moi",
+    "legacy": "nigeria--moi-moi"
+  },
+  "Kontomire stew (versione agli spinaci)": {
+    "id": "dish_000595",
+    "name": "Kontomire stew (versione agli spinaci)",
+    "legacy": "ghana--kontomire-stew-versione-agli-spinaci"
+  },
+  "Thiakry": {
+    "id": "dish_000596",
+    "name": "Thiakry",
+    "legacy": "senegal--thiakry"
+  },
+  "Vetkoek con carne macinata": {
+    "id": "dish_000597",
+    "name": "Vetkoek con carne macinata",
+    "legacy": "sudafrica--vetkoek-con-carne-macinata"
+  },
+  "Panes con pollo": {
+    "id": "dish_000598",
+    "name": "Panes con pollo",
+    "legacy": "el-salvador--panes-con-pollo"
+  },
+  "Choripán": {
+    "id": "dish_000599",
+    "name": "Choripán",
+    "legacy": "argentina--choripan"
+  },
+  "Patacones con hogao": {
+    "id": "dish_000600",
+    "name": "Patacones con hogao",
+    "legacy": "colombia--patacones-con-hogao"
+  },
+  "Golfeados": {
+    "id": "dish_000601",
+    "name": "Golfeados",
+    "legacy": "venezuela--golfeados"
+  },
+  "Key lime pie": {
+    "id": "dish_000602",
+    "name": "Key lime pie",
+    "legacy": "stati-uniti--key-lime-pie"
+  },
+  "Soupe aux pois québécoise": {
+    "id": "dish_000603",
+    "name": "Soupe aux pois québécoise",
+    "legacy": "canada--soupe-aux-pois-quebecoise"
+  },
+  "Sachertorte": {
+    "id": "dish_000604",
+    "name": "Sachertorte",
+    "legacy": "austria--sachertorte"
+  },
+  "Sauerbraten": {
+    "id": "dish_000605",
+    "name": "Sauerbraten",
+    "legacy": "germania--sauerbraten"
+  },
+  "Kotlet mielony": {
+    "id": "dish_000606",
+    "name": "Kotlet mielony",
+    "legacy": "polonia--kotlet-mielony"
+  },
+  "Túrógombóc": {
+    "id": "dish_000607",
+    "name": "Túrógombóc",
+    "legacy": "ungheria--turogomboc"
+  },
+  "Brown stew chicken": {
+    "id": "dish_000608",
+    "name": "Brown stew chicken",
+    "legacy": "giamaica--brown-stew-chicken"
+  },
+  "Australian damper": {
+    "id": "dish_000609",
+    "name": "Australian damper",
+    "legacy": "australia--australian-damper"
+  },
+  "Açorda alentejana": {
+    "id": "dish_000610",
+    "name": "Açorda alentejana",
+    "legacy": "portogallo--acorda-alentejana"
+  },
+  "Banosh": {
+    "id": "dish_000611",
+    "name": "Banosh",
+    "legacy": "ucraina--banosh"
+  },
+  "Chakhokhbili": {
+    "id": "dish_000612",
+    "name": "Chakhokhbili",
+    "legacy": "georgia--chakhokhbili"
+  },
+  "Maharagwe ya nazi": {
+    "id": "dish_000613",
+    "name": "Maharagwe ya nazi",
+    "legacy": "kenya--maharagwe-ya-nazi"
+  },
+  "Mchuzi wa samaki": {
+    "id": "dish_000614",
+    "name": "Mchuzi wa samaki",
+    "legacy": "tanzania--mchuzi-wa-samaki"
+  },
+  "Curry mee": {
+    "id": "dish_000615",
+    "name": "Curry mee",
+    "legacy": "malesia--curry-mee"
+  },
+  "Norin uzbeko": {
+    "id": "dish_000616",
+    "name": "Norin uzbeko",
+    "legacy": "uzbekistan--norin-uzbeko"
+  },
+  "Sopaipillas pasadas": {
+    "id": "dish_000617",
+    "name": "Sopaipillas pasadas",
+    "legacy": "cile--sopaipillas-pasadas"
+  },
+  "Lolly cake": {
+    "id": "dish_000618",
+    "name": "Lolly cake",
+    "legacy": "nuova-zelanda--lolly-cake"
+  },
+  "Rechta": {
+    "id": "dish_000619",
+    "name": "Rechta",
+    "legacy": "algeria--rechta"
+  },
+  "Garantita": {
+    "id": "dish_000620",
+    "name": "Garantita",
+    "legacy": "algeria--garantita"
+  },
+  "Ugandan rolex": {
+    "id": "dish_000621",
+    "name": "Ugandan rolex",
+    "legacy": "uganda--ugandan-rolex"
+  },
+  "Luwombo ya nkoko": {
+    "id": "dish_000622",
+    "name": "Luwombo ya nkoko",
+    "legacy": "uganda--luwombo-ya-nkoko"
+  },
+  "Ibihaza": {
+    "id": "dish_000623",
+    "name": "Ibihaza",
+    "legacy": "ruanda--ibihaza"
+  },
+  "Agatogo": {
+    "id": "dish_000624",
+    "name": "Agatogo",
+    "legacy": "ruanda--agatogo"
+  },
+  "Kabuli palaw": {
+    "id": "dish_000625",
+    "name": "Kabuli palaw",
+    "legacy": "afghanistan--kabuli-palaw"
+  },
+  "Bolani kachaloo": {
+    "id": "dish_000626",
+    "name": "Bolani kachaloo",
+    "legacy": "afghanistan--bolani-kachaloo"
+  },
+  "Harissa armena": {
+    "id": "dish_000627",
+    "name": "Harissa armena",
+    "legacy": "armenia--harissa-armena"
+  },
+  "Ghapama": {
+    "id": "dish_000628",
+    "name": "Ghapama",
+    "legacy": "armenia--ghapama"
+  },
+  "Beshbarmak": {
+    "id": "dish_000629",
+    "name": "Beshbarmak",
+    "legacy": "kazakistan--beshbarmak"
+  },
+  "Baursak": {
+    "id": "dish_000630",
+    "name": "Baursak",
+    "legacy": "kazakistan--baursak"
+  },
+  "Locro de papa": {
+    "id": "dish_000631",
+    "name": "Locro de papa",
+    "legacy": "ecuador--locro-de-papa"
+  },
+  "Encebollado": {
+    "id": "dish_000632",
+    "name": "Encebollado",
+    "legacy": "ecuador--encebollado"
+  },
+  "Mangú con los tres golpes": {
+    "id": "dish_000633",
+    "name": "Mangú con los tres golpes",
+    "legacy": "repubblica-dominicana--mangu-con-los-tres-golpes"
+  },
+  "Sancocho dominicano": {
+    "id": "dish_000634",
+    "name": "Sancocho dominicano",
+    "legacy": "repubblica-dominicana--sancocho-dominicano"
+  },
+  "Pepián de pollo": {
+    "id": "dish_000635",
+    "name": "Pepián de pollo",
+    "legacy": "guatemala--pepian-de-pollo"
+  },
+  "Kak'ik": {
+    "id": "dish_000636",
+    "name": "Kak'ik",
+    "legacy": "guatemala--kak-ik"
+  },
+  "Lohikeitto": {
+    "id": "dish_000637",
+    "name": "Lohikeitto",
+    "legacy": "finlandia--lohikeitto"
+  },
+  "Karjalanpiirakka (home-style)": {
+    "id": "dish_000638",
+    "name": "Karjalanpiirakka (home-style)",
+    "legacy": "finlandia--karjalanpiirakka-home-style"
+  },
+  "Köttbullar": {
+    "id": "dish_000639",
+    "name": "Köttbullar",
+    "legacy": "svezia--kottbullar"
+  },
+  "Kroppkakor": {
+    "id": "dish_000640",
+    "name": "Kroppkakor",
+    "legacy": "svezia--kroppkakor"
+  },
+  "Moamba de galinha": {
+    "id": "dish_000641",
+    "name": "Moamba de galinha",
+    "legacy": "angola--moamba-de-galinha"
+  },
+  "Seswaa": {
+    "id": "dish_000642",
+    "name": "Seswaa",
+    "legacy": "botswana--seswaa"
+  },
+  "Babenda": {
+    "id": "dish_000643",
+    "name": "Babenda",
+    "legacy": "burkina-faso--babenda"
+  },
+  "Mukeke poêlé à l'ail": {
+    "id": "dish_000644",
+    "name": "Mukeke poêlé à l'ail",
+    "legacy": "burundi--mukeke-poele-a-l-ail"
+  },
+  "Daraba": {
+    "id": "dish_000645",
+    "name": "Daraba",
+    "legacy": "ciad--daraba"
+  },
+  "Langouste à la vanille": {
+    "id": "dish_000646",
+    "name": "Langouste à la vanille",
+    "legacy": "comore--langouste-a-la-vanille"
+  },
+  "Zigni": {
+    "id": "dish_000647",
+    "name": "Zigni",
+    "legacy": "eritrea--zigni"
+  },
+  "Poulet à l'odika": {
+    "id": "dish_000648",
+    "name": "Poulet à l'odika",
+    "legacy": "gabon--poulet-a-l-odika"
+  },
+  "Ebbeh": {
+    "id": "dish_000649",
+    "name": "Ebbeh",
+    "legacy": "gambia--ebbeh"
+  },
+  "Skoudehkaris": {
+    "id": "dish_000650",
+    "name": "Skoudehkaris",
+    "legacy": "gibuti--skoudehkaris"
+  },
+  "Caldo de cíti": {
+    "id": "dish_000651",
+    "name": "Caldo de cíti",
+    "legacy": "guinea-bissau--caldo-de-citi"
+  },
+  "Pepesup de pescado": {
+    "id": "dish_000652",
+    "name": "Pepesup de pescado",
+    "legacy": "guinea-equatoriale--pepesup-de-pescado"
+  },
+  "Mokopu oa potele": {
+    "id": "dish_000653",
+    "name": "Mokopu oa potele",
+    "legacy": "lesotho--mokopu-oa-potele"
+  },
+  "Bazin": {
+    "id": "dish_000654",
+    "name": "Bazin",
+    "legacy": "libia--bazin"
+  },
+  "Romazava": {
+    "id": "dish_000655",
+    "name": "Romazava",
+    "legacy": "madagascar--romazava"
+  },
+  "Chambo stew": {
+    "id": "dish_000656",
+    "name": "Chambo stew",
+    "legacy": "malawi--chambo-stew"
+  },
+  "Bonava": {
+    "id": "dish_000657",
+    "name": "Bonava",
+    "legacy": "mauritania--bonava"
+  },
+  "Dholl puri": {
+    "id": "dish_000658",
+    "name": "Dholl puri",
+    "legacy": "mauritius--dholl-puri"
+  },
+  "Matapa": {
+    "id": "dish_000659",
+    "name": "Matapa",
+    "legacy": "mozambico--matapa"
+  },
+  "Dambou": {
+    "id": "dish_000660",
+    "name": "Dambou",
+    "legacy": "niger--dambou"
+  },
+  "Kanda": {
+    "id": "dish_000661",
+    "name": "Kanda",
+    "legacy": "repubblica-centrafricana--kanda"
+  },
+  "Saka-saka (pondu)": {
+    "id": "dish_000662",
+    "name": "Saka-saka (pondu)",
+    "legacy": "repubblica-del-congo--saka-saka-pondu"
+  },
+  "Calulu de peixe": {
+    "id": "dish_000663",
+    "name": "Calulu de peixe",
+    "legacy": "sao-tome-e-principe--calulu-de-peixe"
+  },
+  "Ladob bannann": {
+    "id": "dish_000664",
+    "name": "Ladob bannann",
+    "legacy": "seychelles--ladob-bannann"
+  },
+  "Crain crain stew": {
+    "id": "dish_000665",
+    "name": "Crain crain stew",
+    "legacy": "sierra-leone--crain-crain-stew"
+  },
+  "Salatat dakwa": {
+    "id": "dish_000666",
+    "name": "Salatat dakwa",
+    "legacy": "sudan--salatat-dakwa"
+  },
+  "Mulla kombo": {
+    "id": "dish_000667",
+    "name": "Mulla kombo",
+    "legacy": "sud-sudan--mulla-kombo"
+  },
+  "Gboma dessi": {
+    "id": "dish_000668",
+    "name": "Gboma dessi",
+    "legacy": "togo--gboma-dessi"
+  },
+  "Mutakura": {
+    "id": "dish_000669",
+    "name": "Mutakura",
+    "legacy": "zimbabwe--mutakura"
+  },
+  "Kabsa": {
+    "id": "dish_000670",
+    "name": "Kabsa",
+    "legacy": "arabia-saudita--kabsa"
+  },
+  "Muhammar": {
+    "id": "dish_000671",
+    "name": "Muhammar",
+    "legacy": "bahrein--muhammar"
+  },
+  "Ema datshi": {
+    "id": "dish_000672",
+    "name": "Ema datshi",
+    "legacy": "bhutan--ema-datshi"
+  },
+  "Ambuyat con cacah": {
+    "id": "dish_000673",
+    "name": "Ambuyat con cacah",
+    "legacy": "brunei--ambuyat-con-cacah"
+  },
+  "Pyongyang raengmyon": {
+    "id": "dish_000674",
+    "name": "Pyongyang raengmyon",
+    "legacy": "corea-del-nord--pyongyang-raengmyon"
+  },
+  "Luqaimat": {
+    "id": "dish_000675",
+    "name": "Luqaimat",
+    "legacy": "emirati-arabi-uniti--luqaimat"
+  },
+  "Masgouf": {
+    "id": "dish_000676",
+    "name": "Masgouf",
+    "legacy": "iraq--masgouf"
+  },
+  "Sabich": {
+    "id": "dish_000677",
+    "name": "Sabich",
+    "legacy": "israele--sabich"
+  },
+  "Oromo": {
+    "id": "dish_000678",
+    "name": "Oromo",
+    "legacy": "kirghizistan--oromo"
+  },
+  "Mas huni": {
+    "id": "dish_000679",
+    "name": "Mas huni",
+    "legacy": "maldive--mas-huni"
+  },
+  "Buuz": {
+    "id": "dish_000680",
+    "name": "Buuz",
+    "legacy": "mongolia--buuz"
+  },
+  "Mohinga": {
+    "id": "dish_000681",
+    "name": "Mohinga",
+    "legacy": "myanmar-birmania--mohinga"
+  },
+  "Musakhan": {
+    "id": "dish_000682",
+    "name": "Musakhan",
+    "legacy": "palestina--musakhan"
+  },
+  "Balaleet": {
+    "id": "dish_000683",
+    "name": "Balaleet",
+    "legacy": "qatar--balaleet"
+  },
+  "Muhammara": {
+    "id": "dish_000684",
+    "name": "Muhammara",
+    "legacy": "siria--muhammara"
+  },
+  "Qurutob": {
+    "id": "dish_000685",
+    "name": "Qurutob",
+    "legacy": "tagikistan--qurutob"
+  },
+  "Ikan saboko": {
+    "id": "dish_000686",
+    "name": "Ikan saboko",
+    "legacy": "timor-est--ikan-saboko"
+  },
+  "Saltah": {
+    "id": "dish_000687",
+    "name": "Saltah",
+    "legacy": "yemen--saltah"
+  },
+  "Tavë kosi": {
+    "id": "dish_000688",
+    "name": "Tavë kosi",
+    "legacy": "albania--tave-kosi"
+  },
+  "Carbonnade flamande": {
+    "id": "dish_000689",
+    "name": "Carbonnade flamande",
+    "legacy": "belgio--carbonnade-flamande"
+  },
+  "Machanka": {
+    "id": "dish_000690",
+    "name": "Machanka",
+    "legacy": "bielorussia--machanka"
+  },
+  "Begova čorba": {
+    "id": "dish_000691",
+    "name": "Begova čorba",
+    "legacy": "bosnia-ed-erzegovina--begova-corba"
+  },
+  "Trinxat amb rosta": {
+    "id": "dish_000692",
+    "name": "Trinxat amb rosta",
+    "legacy": "andorra--trinxat-amb-rosta"
+  },
+  "Pašticada": {
+    "id": "dish_000693",
+    "name": "Pašticada",
+    "legacy": "croazia--pasticada"
+  },
+  "Stjerneskud": {
+    "id": "dish_000694",
+    "name": "Stjerneskud",
+    "legacy": "danimarca--stjerneskud"
+  },
+  "Kjötsúpa": {
+    "id": "dish_000695",
+    "name": "Kjötsúpa",
+    "legacy": "islanda--kjotsupa"
+  },
+  "Pelēkie zirņi ar speķi": {
+    "id": "dish_000696",
+    "name": "Pelēkie zirņi ar speķi",
+    "legacy": "lettonia--pelekie-zirni-ar-speki"
+  },
+  "Ribel": {
+    "id": "dish_000697",
+    "name": "Ribel",
+    "legacy": "liechtenstein--ribel"
+  },
+  "Judd mat gaardebounen": {
+    "id": "dish_000698",
+    "name": "Judd mat gaardebounen",
+    "legacy": "lussemburgo--judd-mat-gaardebounen"
+  },
+  "Tavče gravče": {
+    "id": "dish_000699",
+    "name": "Tavče gravče",
+    "legacy": "macedonia-del-nord--tavce-gravce"
+  },
+  "Plăcintă cu brânză": {
+    "id": "dish_000700",
+    "name": "Plăcintă cu brânză",
+    "legacy": "moldavia--placinta-cu-branza"
+  },
+  "Barbagiuàn": {
+    "id": "dish_000701",
+    "name": "Barbagiuàn",
+    "legacy": "monaco--barbagiuan"
+  },
+  "Smočani kačamak": {
+    "id": "dish_000702",
+    "name": "Smočani kačamak",
+    "legacy": "montenegro--smocani-kacamak"
+  },
+  "Boerenkoolstamppot": {
+    "id": "dish_000703",
+    "name": "Boerenkoolstamppot",
+    "legacy": "paesi-bassi--boerenkoolstamppot"
+  },
+  "Rassolnik": {
+    "id": "dish_000704",
+    "name": "Rassolnik",
+    "legacy": "russia--rassolnik"
+  },
+  "Leskovačka mućkalica": {
+    "id": "dish_000705",
+    "name": "Leskovačka mućkalica",
+    "legacy": "serbia--leskovacka-muckalica"
+  },
+  "Bryndzové halušky": {
+    "id": "dish_000706",
+    "name": "Bryndzové halušky",
+    "legacy": "slovacchia--bryndzove-halusky"
+  },
+  "Zürcher Geschnetzeltes": {
+    "id": "dish_000707",
+    "name": "Zürcher Geschnetzeltes",
+    "legacy": "svizzera--zurcher-geschnetzeltes"
+  },
+  "Fungee and pepperpot": {
+    "id": "dish_000708",
+    "name": "Fungee and pepperpot",
+    "legacy": "antigua-e-barbuda--fungee-and-pepperpot"
+  },
+  "Cou-cou and flying fish": {
+    "id": "dish_000709",
+    "name": "Cou-cou and flying fish",
+    "legacy": "barbados--cou-cou-and-flying-fish"
+  },
+  "Rice and beans with stewed chicken (Belize)": {
+    "id": "dish_000710",
+    "name": "Rice and beans with stewed chicken (Belize)",
+    "legacy": "belize--rice-and-beans-with-stewed-chicken-belize"
+  },
+  "Gallo pinto": {
+    "id": "dish_000711",
+    "name": "Gallo pinto",
+    "legacy": "costa-rica--gallo-pinto"
+  },
+  "Oil down": {
+    "id": "dish_000712",
+    "name": "Oil down",
+    "legacy": "grenada--oil-down"
+  },
+  "Guyanese pepperpot": {
+    "id": "dish_000713",
+    "name": "Guyanese pepperpot",
+    "legacy": "guyana--guyanese-pepperpot"
+  },
+  "Soup joumou": {
+    "id": "dish_000714",
+    "name": "Soup joumou",
+    "legacy": "haiti--soup-joumou"
+  },
+  "Indio viejo": {
+    "id": "dish_000715",
+    "name": "Indio viejo",
+    "legacy": "nicaragua--indio-viejo"
+  },
+  "Carimañolas": {
+    "id": "dish_000716",
+    "name": "Carimañolas",
+    "legacy": "panama--carimanolas"
+  },
+  "Sopa paraguaya": {
+    "id": "dish_000717",
+    "name": "Sopa paraguaya",
+    "legacy": "paraguay--sopa-paraguaya"
+  },
+  "Green fig and saltfish": {
+    "id": "dish_000718",
+    "name": "Green fig and saltfish",
+    "legacy": "saint-lucia--green-fig-and-saltfish"
+  },
+  "Roasted breadfruit and fried jackfish": {
+    "id": "dish_000719",
+    "name": "Roasted breadfruit and fried jackfish",
+    "legacy": "saint-vincent-e-grenadine--roasted-breadfruit-and-fried-jackfish"
+  },
+  "Pom": {
+    "id": "dish_000720",
+    "name": "Pom",
+    "legacy": "suriname--pom"
+  },
+  "Chivito": {
+    "id": "dish_000721",
+    "name": "Chivito",
+    "legacy": "uruguay--chivito"
+  },
+  "Kokoda": {
+    "id": "dish_000722",
+    "name": "Kokoda",
+    "legacy": "figi--kokoda"
+  },
+  "Te bua toro ni baukin": {
+    "id": "dish_000723",
+    "name": "Te bua toro ni baukin",
+    "legacy": "kiribati--te-bua-toro-ni-baukin"
+  },
+  "Creamed banana (Solomon Islands)": {
+    "id": "dish_000724",
+    "name": "Creamed banana (Solomon Islands)",
+    "legacy": "isole-salomone--creamed-banana-solomon-islands"
+  },
+  "Sup usr": {
+    "id": "dish_000725",
+    "name": "Sup usr",
+    "legacy": "micronesia--sup-usr"
+  },
+  "Demok": {
+    "id": "dish_000726",
+    "name": "Demok",
+    "legacy": "palau--demok"
+  },
+  "Mumu": {
+    "id": "dish_000727",
+    "name": "Mumu",
+    "legacy": "papua-nuova-guinea--mumu"
+  },
+  "Pani popo": {
+    "id": "dish_000728",
+    "name": "Pani popo",
+    "legacy": "samoa--pani-popo"
+  },
+  "Fekei pulaka": {
+    "id": "dish_000729",
+    "name": "Fekei pulaka",
+    "legacy": "tuvalu--fekei-pulaka"
+  },
+  "Simboro": {
+    "id": "dish_000730",
+    "name": "Simboro",
+    "legacy": "vanuatu--simboro"
+  }
+}
