@@ -87,3 +87,16 @@ for(let i=0;i<features.length;i++){
 }
 console.log({comparisons,matches:matches.length});
 if(process.argv.includes('--report'))fs.writeFileSync('audit/ingredient-overlap.json',JSON.stringify(matches,null,2)+'\n');
+// Report each category separately. Only the complete-world column requires all six answers.
+const fields=['country','region','century','cal','fat','protein','carbs'];
+const state=d=>d.worldReady?'complete':fields.some(k=>d.questions[k])?'partial':'pending';
+const table=all.map(d=>{
+ const review=dishReviews[d.id]||{};
+ return [d.id,d.name,d.origin,d.region||'',...fields.map(k=>Number(d.questions[k])),state(d),Number(d.regionReady),review.origin?.source||'',review.region?.source||'',review.centuries?.source||review.year?.source||'',review.cal?.source||'',(review.additionalSources||[]).join(' ')];
+});
+if(process.argv.includes('--report')){
+ fs.writeFileSync('audit/questions.csv','\uFEFFid;name;countryName;regionName;'+fields.join(';')+';worldStatus;fullRegional;countrySource;regionSource;centurySource;nutritionSource;additionalSources\n'+table.map(row=>row.map(quote).join(';')).join('\n')+'\n');
+}
+for(const [label,group] of [['original',all.slice(0,280)],['expansion',all.slice(280)],['total',all]]){
+ console.log(label,Object.fromEntries([...fields.map(k=>[k,group.filter(d=>d.questions[k]).length]),...['complete','partial','pending'].map(k=>[k,group.filter(d=>state(d)===k).length])]));
+}

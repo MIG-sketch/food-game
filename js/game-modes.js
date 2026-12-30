@@ -48,7 +48,11 @@ function start() {
   }
 
   scores = Object.fromEntries(players.map(name => [name, 0]));
-  const pool = eligibleDishes(challenge === "world" ? null : challengeCountry);
+  const country = challenge === "world" ? null : challengeCountry;
+  const poolMode = $("completeRounds").checked;
+  const pool = poolMode
+    ? eligibleDishes(country)
+    : questionPool(country ? "region" : "country", country);
   if (pool.length < 5) {
     const notice = {
       it:"Servono almeno cinque piatti verificati per questa modalità.",
@@ -60,6 +64,8 @@ function start() {
     setText("notice", notice[language] || notice.en);
     return;
   }
+  setText("notice", "");
+  setupOriginOptions();
   order = chooseRoundSet(pool,challenge === "world" ? null : challengeCountry);
 
   history = [];

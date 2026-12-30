@@ -22,7 +22,7 @@ if(process.argv.includes('--test')){
   console.log('Test OK');process.exit(0);
 }
 for(const mode of [null,'Italia','Francia','Spagna','Giappone','Messico','India']){
-  const n=eligibleDishes(mode).length;
+  const n=process.argv.includes("--adaptive") ? vm.runInContext("questionPool",env)(mode ? "region":"country",mode).length : eligibleDishes(mode).length;
   console.log(mode||'World',n, '/',sharedDishes.length);
   if(n<5)process.exitCode=1;
 }

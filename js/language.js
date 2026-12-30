@@ -27,52 +27,7 @@ function updateLanguage() {
   updateMapLabels();
 
   if (phase === "playing") {
-    // Preserve all current slider and century values.
-    const current = {};
-
-    for (const [key] of specs) {
-      if ($(key)) current[key] = $(key).value;
-    }
-
-    const oldCentury = $("century")?.value;
-
-    // Rebuild only the answer controls.
-    let html = `
-      <small>USDA FNDDS · 100 g</small>
-      <label>
-        ${escapeHTML(t("century"))}:
-        <select id="century">${centuryOptions(oldCentury || centuryBounds().defaultCentury)}</select>
-      </label>
-    `;
-
-    for (const [key, labelKey, max] of specs) {
-      const value = current[key] ?? Math.floor(max / 2);
-
-      html += `
-        <label>
-          ${escapeHTML(t(labelKey))}:
-          <output id="out_${key}">${value}</output>
-          <br>
-          <input type="range"
-            id="${key}"
-            min="0"
-            max="${max}"
-            step="1"
-            value="${value}">
-        </label>
-      `;
-    }
-
-    $("sliders").innerHTML = html;
-
-    $("century").value = oldCentury || String(centuryBounds().defaultCentury);
-
-    for (const [key] of specs) {
-      $(key).addEventListener("input", event => {
-        setText(`out_${key}`, event.target.value);
-      });
-    }
-
+    renderControls(order[round]);
     setText(
       "status",
       `Round ${round + 1}/${order.length} · ${t("turn")} ${players[turn]}`

@@ -37,7 +37,7 @@ async function fetchOtherRegionData(kind) {
   if (!iso) throw new Error("Unknown country: " + kind);
   // Public ADM1 datasets. These exact URLs have been checked for existence.
   const directSources = {
-    france: "https://raw.githubusercontent.com/codeforgermany/click_that_hood/main/public/data/france-regions.geojson",
+    france: "https://raw.githubusercontent.com/gregoiredavid/france-geojson/master/regions-version-simplifiee.geojson",
     spain: "https://raw.githubusercontent.com/codeforgermany/click_that_hood/main/public/data/spain-communities.geojson",
     japan: "https://raw.githubusercontent.com/codeforgermany/click_that_hood/main/public/data/japan.geojson",
     mexico: "https://raw.githubusercontent.com/codeforgermany/click_that_hood/main/public/data/mexico.geojson",
@@ -97,14 +97,21 @@ const normalizeRegion = name => {
     "madrid":"Comunidad de Madrid", "navarre":"Navarra", "aragon":"Aragón",
     "hokkaido":"Hokkaido", "osaka":"Osaka", "tokyo":"Tokyo", "kyoto":"Kyoto"
   };
-  const candidate = translated[fold(cleaned)] || cleaned;
+  const names = {
+    ...translated, valencia:"Comunitat Valenciana", baleares:"Illes Balears",
+    murcia:"Región de Murcia", castellaleon:"Castilla y León", castillaleon:"Castilla y León",
+    distritofederal:"Ciudad de México", michoacandeocampo:"Michoacán",
+    veracruzdeignaciodelallave:"Veracruz"
+  };
+  const match=Object.keys(names).find(key=>fold(key)===fold(cleaned));
+  const candidate = match ? names[match] : cleaned;
   return all.find(r => fold(r)===fold(candidate)) || candidate;
 };
 async function loadActiveMap() {
   if (!countryMap) return;
   const requestId = ++mapRequestId;
   const kind = challenge;
-  if (activeMapKind === kind && countryLayer) {
+  if (activeMapKind === kind && countryLayer && countryLayer.getLayers().some(layer=>layer.getTooltip().getContent()===(kind==="world"?order[round]?.origin:order[round]?.region))) {
     mapFailed = false;
     mapReady = true;
     show("originFallback", false);
@@ -133,12 +140,15 @@ async function loadActiveMap() {
         const props = feature.properties || {};
         const iso = props["ISO3166-1-Alpha-2"];
         const name = kind !== "world"
-          ? normalizeRegion(props.reg_name || props.den_reg || props.shapeName || props.name_english || props.name || props.NAME_1 || "")
+          ? normalizeRegion(props.nom || props.reg_name || props.den_reg || props.shapeName || props.name_english || props.name || props.NAME_1 || "")
           : (mapCountries.get(iso) || props.ADMIN || props.name || props.NAME || props.NAME_EN || "");
         layer.bindTooltip(name, {sticky:true});
         layer.on("click", () => selectCountry(name, layer));
       }
     }).addTo(countryMap);
+    const answers = new Set(countryLayer.getLayers().map(layer=>layer.getTooltip().getContent()));
+    const missing = kind === "world" ? !answers.has(order[round]?.origin) : !answers.has(order[round]?.region);
+    if (missing) throw new Error("Missing geometry for current answer");
     activeMapKind = kind;
     mapReady = true;
     mapFailed = false;

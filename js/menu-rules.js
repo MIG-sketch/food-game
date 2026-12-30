@@ -88,6 +88,16 @@
         const element = document.getElementById(id);
         if (element) element.textContent = i >= 3 && i <= 8 ? rules[lang][i].replace(/^\S+\s+/u, "") : rules[lang][i];
       });
+      const [label, detail] = {
+        it:["Solo turni completi (225 pt)", "5 piatti, 60 secondi per turno. Sono proposte solo le domande verificate. Il massimo dipende dalle domande disponibili."],
+        en:["Full rounds only (225 pts)", "5 dishes, 60 seconds per turn. Only verified questions appear. The maximum depends on the available questions."],
+        fr:["Manches complètes uniquement (225 pts)", "5 plats, 60 secondes par tour. Seules les questions vérifiées apparaissent. Le maximum dépend des questions disponibles."],
+        es:["Solo rondas completas (225 pt)", "5 platos, 60 segundos por turno. Solo se muestran preguntas verificadas. El máximo depende de las preguntas disponibles."],
+        de:["Nur vollständige Runden (225 Punkte)", "5 Gerichte, 60 Sekunden pro Zug. Nur geprüfte Fragen werden gestellt. Die Höchstpunktzahl hängt von den verfügbaren Fragen ab."]
+      }[lang];
+      setText("completeLabel", label);
+      setText("rulesIntro", detail);
+      setText("rulesMaximum", label);
       vintageIds.forEach((id, i) => {
         const element = document.getElementById(id);
         if (element) element.textContent = vintage[lang][i];

@@ -4,6 +4,23 @@
    GAME SCREEN
    =================================================== */
 
+function renderControls(food) {
+  const active = roundSpecs(food);
+  const oldCentury = $("century")?.value;
+  const values = Object.fromEntries(active.map(([k,,max])=>[k,$(k)?.value ?? Math.floor(max/2)]));
+  let html = active.length ? "<small>USDA FNDDS · 100 g</small>" : "";
+  if (food.questions.century) {
+    html += '<label>'+escapeHTML(t("century"))+': <select id="century">'+centuryOptions(oldCentury || undefined)+'</select></label>';
+  }
+  for(const [key,label,max] of active){
+    html += '<label>'+escapeHTML(t(label))+': <output id="out_'+key+'">'+values[key]+'</output><br>'+
+      '<input type="range" id="'+key+'" min="0" max="'+max+'" step="1" value="'+values[key]+'"></label>';
+  }
+  $("sliders").innerHTML=html;
+  show("sliders",!!html);
+  for(const [key] of active) $(key).oninput=event=>setText("out_"+key,event.target.value);
+}
+
 function render() {
   phase = "playing";
   submitted = false;
@@ -22,50 +39,15 @@ function render() {
   updateBanner();
   showDishPhoto(food);
 
-  let html = `
-    <small>USDA FNDDS · 100 g</small>
-    <label>
-      ${escapeHTML(t("century"))}:
-      <select id="century">
-        ${centuryOptions()}
-      </select>
-    </label>
-  `;
-
-  for (const [key, labelKey, max] of specs) {
-    const initial = Math.floor(max / 2);
-
-    html += `
-      <label>
-        ${escapeHTML(t(labelKey))}:
-        <output id="out_${key}">${initial}</output>
-        <br>
-        <input
-          type="range"
-          id="${key}"
-          min="0"
-          max="${max}"
-          step="1"
-          value="${initial}"
-        >
-      </label>
-    `;
-  }
-
-  $("sliders").innerHTML = html;
-
-  for (const [key] of specs) {
-    $(key).addEventListener("input", event => {
-      setText(`out_${key}`, event.target.value);
-    });
-  }
+  $("sliders").replaceChildren();
+  renderControls(food);
 
   $("results").innerHTML = "";
 
   show("handoff", false);
   show("submit", true);
   show("next", false);
-  show("sliders", true);
+
   show("food", true);
   show("dish", true);
   show("timer", true);
@@ -87,10 +69,10 @@ function submitGuess(timedOut = false) {
 
   const answer = {
     origin: selectedCountry,
-    century: Number($("century").value)
+    century: $("century") ? Number($("century").value) : null
   };
 
-  for (const [key] of specs) {
+  for (const [key] of roundSpecs(order[round])) {
     answer[key] = Number($(key).value);
   }
 
