@@ -63,7 +63,49 @@ const dishReviews = {
     "additionalSources": [
       "https://www.britannica.com/topic/carbonara"
     ],
-    "note": "Forma moderna romana del Novecento. Le ipotesi divergono su anno e autore."
+    "note": "Forma moderna romana del Novecento. Le ipotesi divergono su anno e autore.",
+    "reference": "ANSES Ciqual 2020 · 25135 · Pâtes à la carbonara (spaghetti, tagliatelles…)",
+    "nutritionNote": "Valori di riferimento per 100 g, categoria Ciqual. Energia UE, proteine N × 6,25. Trattino nella tabella = dato mancante, mai zero. Non sono misure sulla ricetta domestica.",
+    "cal": {
+      "value": 161.0,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25135",
+      "column": "Energie, Règlement UE N° 1169/2011 (kcal/100 g)"
+    },
+    "protein": {
+      "value": 5.91,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25135",
+      "column": "Protéines, N x 6.25 (g/100 g)"
+    },
+    "fat": {
+      "value": 8.7,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25135",
+      "column": "Lipides (g/100 g)"
+    },
+    "carbs": {
+      "value": 14.2,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25135",
+      "column": "Glucides (g/100 g)"
+    }
   },
   "dish_000003": {
     "origin": {
@@ -130,6 +172,25 @@ const dishReviews = {
     },
     "nutritionNote": "Riferimento USDA per 100 g della categoria indicata, non analisi della ricetta. Le stime non sono utilizzabili nel gioco."
   },
+  "dish_000004": {
+    "previous": {
+      "origin": "Italia",
+      "region": "Emilia-Romagna",
+      "year": "1900",
+      "cal": "180",
+      "protein": "10",
+      "fat": "9",
+      "carbs": "16"
+    },
+    "origin": {
+      "value": "Italia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Lasagna",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
+  },
   "dish_000006": {
     "previous": {
       "origin": "Italia",
@@ -159,6 +220,67 @@ const dishReviews = {
     ],
     "note": "Genova in Liguria. Prima pubblicazione e creazione non coincidono necessariamente."
   },
+  "dish_000008": {
+    "previous": {
+      "origin": "Italia",
+      "region": null,
+      "year": "1700",
+      "cal": "150",
+      "protein": "4",
+      "fat": "2",
+      "carbs": "29"
+    },
+    "origin": {
+      "value": "Italia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Gnocchi",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale.",
+    "reference": "ANSES Ciqual 2020 · 25510 · Gnocchi à la pomme de terre, cuit",
+    "nutritionNote": "Valori di riferimento per 100 g, categoria Ciqual. Energia UE, proteine N × 6,25. Trattino nella tabella = dato mancante, mai zero. Non sono misure sulla ricetta domestica.",
+    "cal": {
+      "value": 177.0,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25510",
+      "column": "Energie, Règlement UE N° 1169/2011 (kcal/100 g)"
+    },
+    "protein": {
+      "value": 5.01,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25510",
+      "column": "Protéines, N x 6.25 (g/100 g)"
+    },
+    "fat": {
+      "value": 2.05,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25510",
+      "column": "Lipides (g/100 g)"
+    },
+    "carbs": {
+      "value": 33.6,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25510",
+      "column": "Glucides (g/100 g)"
+    }
+  },
   "dish_000009": {
     "previous": {
       "origin": "Italia",
@@ -184,6 +306,78 @@ const dishReviews = {
       "mapChecked": true
     },
     "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
+  },
+  "dish_000010": {
+    "previous": {
+      "origin": "Italia",
+      "region": null,
+      "year": "1800",
+      "cal": "160",
+      "protein": "7",
+      "fat": "11",
+      "carbs": "9"
+    },
+    "origin": {
+      "value": "Italia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Parmigiana",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
+  },
+  "dish_000011": {
+    "previous": {
+      "origin": "Giappone",
+      "region": null,
+      "year": "1820",
+      "cal": "150",
+      "protein": "7",
+      "fat": "2",
+      "carbs": "26"
+    },
+    "origin": {
+      "value": "Giappone",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Nigiri",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Tokyo",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Nigiri",
+      "mapChecked": true
+    },
+    "centuries": {
+      "value": [
+        19
+      ],
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Nigiri"
+    },
+    "note": "Nigiri moderno di Edo (Tokyo), XIX secolo. Non applicabile al sushi in generale."
+  },
+  "dish_000014": {
+    "previous": {
+      "origin": "Giappone",
+      "region": null,
+      "year": "1930",
+      "cal": "180",
+      "protein": "7",
+      "fat": "10",
+      "carbs": "15"
+    },
+    "origin": {
+      "value": "Giappone",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Okonomiyaki",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
   },
   "dish_000015": {
     "previous": {
@@ -882,6 +1076,33 @@ const dishReviews = {
     },
     "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
   },
+  "dish_000048": {
+    "previous": {
+      "origin": "Turchia",
+      "region": null,
+      "year": "1867",
+      "cal": "230",
+      "protein": "13",
+      "fat": "13",
+      "carbs": "15"
+    },
+    "origin": {
+      "value": "Turchia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/%C4%B0skender_kebap",
+      "mapChecked": true
+    },
+    "centuries": {
+      "value": [
+        19
+      ],
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/%C4%B0skender_kebap"
+    },
+    "note": "Bursa nel tardo Ottocento. La mappa usa lo Stato attuale."
+  },
   "dish_000049": {
     "reference": "USDA FNDDS · Baklava",
     "cal": {
@@ -961,6 +1182,25 @@ const dishReviews = {
       "source": "https://en.wikipedia.org/wiki/Wat_%28food%29"
     },
     "note": "Associazioni plurime o discordanti. Conservata la cucina del ricettario senza attribuzione esclusiva."
+  },
+  "dish_000055": {
+    "previous": {
+      "origin": "Nigeria",
+      "region": null,
+      "year": "1900",
+      "cal": "270",
+      "protein": "25",
+      "fat": "17",
+      "carbs": "4"
+    },
+    "origin": {
+      "value": "Nigeria",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Suya",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
   },
   "dish_000056": {
     "previous": {
@@ -1242,6 +1482,44 @@ const dishReviews = {
     },
     "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
   },
+  "dish_000067": {
+    "previous": {
+      "origin": "Messico",
+      "region": null,
+      "year": "1600",
+      "cal": "100",
+      "protein": "7",
+      "fat": "4",
+      "carbs": "9"
+    },
+    "origin": {
+      "value": "Messico",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Pozole",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
+  },
+  "dish_000068": {
+    "previous": {
+      "origin": "Messico",
+      "region": "Puebla",
+      "year": "1700",
+      "cal": "230",
+      "protein": "7",
+      "fat": "16",
+      "carbs": "17"
+    },
+    "origin": {
+      "value": "Messico",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Mole_%28sauce%29",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
+  },
   "dish_000070": {
     "previous": {
       "origin": "El Salvador",
@@ -1321,6 +1599,25 @@ const dishReviews = {
       "mapChecked": true
     },
     "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
+  },
+  "dish_000073": {
+    "previous": {
+      "origin": "Perù",
+      "region": null,
+      "year": "1900",
+      "cal": "190",
+      "protein": "12",
+      "fat": "12",
+      "carbs": "9"
+    },
+    "origin": {
+      "value": "Perù",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Aj%C3%AD_de_gallina",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
   },
   "dish_000074": {
     "previous": {
@@ -1466,6 +1763,25 @@ const dishReviews = {
       "reviewer": "Codex"
     },
     "note": "Versione moderna valenciana di metà Ottocento, distinta dalla storia del riso."
+  },
+  "dish_000082": {
+    "previous": {
+      "origin": "Spagna",
+      "region": null,
+      "year": "1800",
+      "cal": "180",
+      "protein": "7",
+      "fat": "12",
+      "carbs": "11"
+    },
+    "origin": {
+      "value": "Spagna",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Spanish_omelette",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
   },
   "dish_000083": {
     "reference": "USDA FNDDS · Gazpacho",
@@ -1628,6 +1944,94 @@ const dishReviews = {
       "https://www.britannica.com/topic/ratatouille"
     ],
     "note": "Nizza in Provenza. Le date del nome e delle prime pubblicazioni non stabiliscono il secolo."
+  },
+  "dish_000087": {
+    "previous": {
+      "origin": "Grecia",
+      "region": null,
+      "year": "1920",
+      "cal": "170",
+      "protein": "10",
+      "fat": "11",
+      "carbs": "8"
+    },
+    "origin": {
+      "value": "Grecia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Moussaka",
+      "mapChecked": true
+    },
+    "centuries": {
+      "value": [
+        20
+      ],
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Moussaka"
+    },
+    "note": "Solo la versione greca moderna a strati con besciamella presente nel ricettario, attribuita agli anni Venti del Novecento.",
+    "reference": "ANSES Ciqual 2020 · 25123 · Moussaka",
+    "nutritionNote": "Valori di riferimento per 100 g, categoria Ciqual. Energia UE, proteine N × 6,25. Trattino nella tabella = dato mancante, mai zero. Non sono misure sulla ricetta domestica.",
+    "cal": {
+      "value": 147.0,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25123",
+      "column": "Energie, Règlement UE N° 1169/2011 (kcal/100 g)"
+    },
+    "protein": {
+      "value": 5.82,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25123",
+      "column": "Protéines, N x 6.25 (g/100 g)"
+    },
+    "fat": {
+      "value": 10.8,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25123",
+      "column": "Lipides (g/100 g)"
+    },
+    "carbs": {
+      "value": 5.16,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25123",
+      "column": "Glucides (g/100 g)"
+    }
+  },
+  "dish_000088": {
+    "previous": {
+      "origin": "Grecia",
+      "region": null,
+      "year": "1900",
+      "cal": "210",
+      "protein": "20",
+      "fat": "12",
+      "carbs": "4"
+    },
+    "origin": {
+      "value": "Grecia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Souvlaki",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
   },
   "dish_000089": {
     "previous": {
@@ -1828,7 +2232,15 @@ const dishReviews = {
       "fat": "27",
       "carbs": "2"
     },
-    "nutritionNote": "Riferimento USDA per 100 g della categoria indicata, non analisi della ricetta. Le stime non sono utilizzabili nel gioco."
+    "nutritionNote": "Riferimento USDA per 100 g della categoria indicata, non analisi della ricetta. Le stime non sono utilizzabili nel gioco.",
+    "origin": {
+      "value": "Germania",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Bratwurst",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
   },
   "dish_000097": {
     "reference": "USDA FNDDS · Pierogi",
@@ -1989,7 +2401,101 @@ const dishReviews = {
       "reviewer": "Codex",
       "mapChecked": true
     },
-    "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
+    "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo.",
+    "reference": "ANSES Ciqual 2020 · 25164 · Osso buco",
+    "nutritionNote": "Valori di riferimento per 100 g, categoria Ciqual. Energia UE, proteine N × 6,25. Trattino nella tabella = dato mancante, mai zero. Non sono misure sulla ricetta domestica.",
+    "cal": {
+      "value": 96.7,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25164",
+      "column": "Energie, Règlement UE N° 1169/2011 (kcal/100 g)"
+    },
+    "protein": {
+      "value": 11.2,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25164",
+      "column": "Protéines, N x 6.25 (g/100 g)"
+    },
+    "fat": {
+      "value": 4.08,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25164",
+      "column": "Lipides (g/100 g)"
+    },
+    "carbs": {
+      "value": 3.5,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25164",
+      "column": "Glucides (g/100 g)"
+    }
+  },
+  "dish_000113": {
+    "previous": {
+      "origin": "Italia",
+      "region": "Friuli-Venezia Giulia",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Italia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Frico",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Friuli-Venezia Giulia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Frico",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
+  },
+  "dish_000115": {
+    "previous": {
+      "origin": "Italia",
+      "region": "Emilia-Romagna",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Italia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Tortellini",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Emilia-Romagna",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Tortellini",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
   },
   "dish_000117": {
     "previous": {
@@ -2017,6 +2523,110 @@ const dishReviews = {
     },
     "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
   },
+  "dish_000118": {
+    "previous": {
+      "origin": "Italia",
+      "region": "Toscana",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Italia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Pappa_al_pomodoro",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Toscana",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Pappa_al_pomodoro",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
+  },
+  "dish_000121": {
+    "previous": {
+      "origin": "Italia",
+      "region": "Marche",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Italia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Olive_all%27ascolana",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Marche",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Olive_all%27ascolana",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
+  },
+  "dish_000122": {
+    "previous": {
+      "origin": "Italia",
+      "region": "Marche",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Italia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Vincisgrassi",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Marche",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Vincisgrassi",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
+  },
+  "dish_000123": {
+    "previous": {
+      "origin": "Italia",
+      "region": "Lazio",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Italia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Suppl%C3%AC",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Lazio",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Suppl%C3%AC",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
+  },
   "dish_000124": {
     "previous": {
       "origin": "Italia",
@@ -2042,6 +2652,107 @@ const dishReviews = {
       "mapChecked": true
     },
     "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
+  },
+  "dish_000125": {
+    "previous": {
+      "origin": "Italia",
+      "region": "Abruzzo",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Italia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Arrosticini",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Abruzzo",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Arrosticini",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
+  },
+  "dish_000126": {
+    "previous": {
+      "origin": "Italia",
+      "region": "Abruzzo",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Italia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Spaghetti_alla_chitarra",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Abruzzo",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Spaghetti_alla_chitarra",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
+  },
+  "dish_000134": {
+    "previous": {
+      "origin": "Italia",
+      "region": "Basilicata",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Italia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Lagane_e_ceci",
+      "mapChecked": true
+    },
+    "note": "Calabria e Basilicata. Associazione regionale non univoca.",
+    "region": {
+      "status": "disputed",
+      "source": "https://en.wikipedia.org/wiki/Lagane_e_ceci"
+    }
+  },
+  "dish_000135": {
+    "previous": {
+      "origin": "Italia",
+      "region": "Calabria",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Italia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Fileja",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Calabria",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Fileja",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
   },
   "dish_000137": {
     "previous": {
@@ -2094,6 +2805,58 @@ const dishReviews = {
       "mapChecked": true
     },
     "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
+  },
+  "dish_000139": {
+    "previous": {
+      "origin": "Italia",
+      "region": "Sardegna",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Italia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Culurgiones",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Sardegna",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Culurgiones",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
+  },
+  "dish_000140": {
+    "previous": {
+      "origin": "Italia",
+      "region": "Sardegna",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Italia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Seada",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Sardegna",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Seada",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
   },
   "dish_000141": {
     "reference": "USDA FNDDS · Bouillabaisse",
@@ -2344,7 +3107,43 @@ const dishReviews = {
       "reviewer": "Codex",
       "mapChecked": true
     },
-    "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
+    "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo.",
+    "reference": "ANSES Ciqual 2020 · 23022 · Canelé",
+    "nutritionNote": "Valori di riferimento per 100 g, categoria Ciqual. Energia UE, proteine N × 6,25. Trattino nella tabella = dato mancante, mai zero. Non sono misure sulla ricetta domestica.",
+    "cal": {
+      "status": "missing",
+      "value": null
+    },
+    "protein": {
+      "value": 5.2,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "23022",
+      "column": "Protéines, N x 6.25 (g/100 g)"
+    },
+    "fat": {
+      "value": 3.7,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "23022",
+      "column": "Lipides (g/100 g)"
+    },
+    "carbs": {
+      "value": 59.4,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "23022",
+      "column": "Glucides (g/100 g)"
+    }
   },
   "dish_000155": {
     "previous": {
@@ -2372,6 +3171,61 @@ const dishReviews = {
     },
     "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
   },
+  "dish_000156": {
+    "previous": {
+      "origin": "Francia",
+      "region": "Auvergne-Rhône-Alpes",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Francia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Gratin_dauphinois",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale.",
+    "reference": "ANSES Ciqual 2020 · 25056 · Gratin dauphinois",
+    "nutritionNote": "Valori di riferimento per 100 g, categoria Ciqual. Energia UE, proteine N × 6,25. Trattino nella tabella = dato mancante, mai zero. Non sono misure sulla ricetta domestica.",
+    "cal": {
+      "status": "missing",
+      "value": null
+    },
+    "protein": {
+      "value": 3.38,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25056",
+      "column": "Protéines, N x 6.25 (g/100 g)"
+    },
+    "fat": {
+      "value": 4.2,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25056",
+      "column": "Lipides (g/100 g)"
+    },
+    "carbs": {
+      "value": 14.5,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25056",
+      "column": "Glucides (g/100 g)"
+    }
+  },
   "dish_000157": {
     "previous": {
       "origin": "Francia",
@@ -2386,7 +3240,124 @@ const dishReviews = {
       "status": "disputed",
       "source": "https://en.wikipedia.org/wiki/Beef_bourguignon"
     },
-    "note": "Il nome richiama la Borgogna, la fonte indica Parigi. Regione sospesa in attesa di ulteriore documentazione."
+    "note": "Il nome richiama la Borgogna, la fonte indica Parigi. Regione sospesa in attesa di ulteriore documentazione.",
+    "origin": {
+      "value": "Francia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Beef_bourguignon",
+      "mapChecked": true
+    },
+    "reference": "ANSES Ciqual 2020 · 25033 · Boeuf bourguignon",
+    "nutritionNote": "Valori di riferimento per 100 g, categoria Ciqual. Energia UE, proteine N × 6,25. Trattino nella tabella = dato mancante, mai zero. Non sono misure sulla ricetta domestica.",
+    "cal": {
+      "value": 84.6,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25033",
+      "column": "Energie, Règlement UE N° 1169/2011 (kcal/100 g)"
+    },
+    "protein": {
+      "value": 8.93,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25033",
+      "column": "Protéines, N x 6.25 (g/100 g)"
+    },
+    "fat": {
+      "value": 3.3,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25033",
+      "column": "Lipides (g/100 g)"
+    },
+    "carbs": {
+      "value": 4.17,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25033",
+      "column": "Glucides (g/100 g)"
+    }
+  },
+  "dish_000158": {
+    "previous": {
+      "origin": "Francia",
+      "region": "Bourgogne-Franche-Comté",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Francia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Goug%C3%A8re",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Bourgogne-Franche-Comté",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Goug%C3%A8re",
+      "mapChecked": true
+    },
+    "note": "Tonnèrre in Borgogna, oggi Bourgogne-Franche-Comté.",
+    "reference": "ANSES Ciqual 2020 · 25437 · Gougère",
+    "nutritionNote": "Valori di riferimento per 100 g, categoria Ciqual. Energia UE, proteine N × 6,25. Trattino nella tabella = dato mancante, mai zero. Non sono misure sulla ricetta domestica.",
+    "cal": {
+      "value": 399.0,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25437",
+      "column": "Energie, Règlement UE N° 1169/2011 (kcal/100 g)"
+    },
+    "protein": {
+      "value": 16.2,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25437",
+      "column": "Protéines, N x 6.25 (g/100 g)"
+    },
+    "fat": {
+      "value": 26.6,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25437",
+      "column": "Lipides (g/100 g)"
+    },
+    "carbs": {
+      "value": 22.7,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25437",
+      "column": "Glucides (g/100 g)"
+    }
   },
   "dish_000159": {
     "previous": {
@@ -2412,7 +3383,111 @@ const dishReviews = {
       "reviewer": "Codex",
       "mapChecked": true
     },
-    "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
+    "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo.",
+    "reference": "ANSES Ciqual 2020 · 23496 · Tarte Tatin aux pommes",
+    "nutritionNote": "Valori di riferimento per 100 g, categoria Ciqual. Energia UE, proteine N × 6,25. Trattino nella tabella = dato mancante, mai zero. Non sono misure sulla ricetta domestica.",
+    "cal": {
+      "status": "missing",
+      "value": null
+    },
+    "protein": {
+      "value": 2.31,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "23496",
+      "column": "Protéines, N x 6.25 (g/100 g)"
+    },
+    "fat": {
+      "value": 9.3,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "23496",
+      "column": "Lipides (g/100 g)"
+    },
+    "carbs": {
+      "value": 37.1,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "23496",
+      "column": "Glucides (g/100 g)"
+    }
+  },
+  "dish_000160": {
+    "previous": {
+      "origin": "Francia",
+      "region": "Pays de la Loire",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Francia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Rillettes",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Pays de la Loire",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Rillettes",
+      "mapChecked": true
+    },
+    "note": "Variante specifica di Le Mans, nella Sarthe. Nessuna estensione a tutte le rillettes.",
+    "reference": "ANSES Ciqual 2020 · 8015 · Rillettes du Mans",
+    "nutritionNote": "Valori di riferimento per 100 g, categoria Ciqual. Energia UE, proteine N × 6,25. Trattino nella tabella = dato mancante, mai zero. Non sono misure sulla ricetta domestica.",
+    "cal": {
+      "value": 420.0,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "8015",
+      "column": "Energie, Règlement UE N° 1169/2011 (kcal/100 g)"
+    },
+    "protein": {
+      "value": 15.6,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "8015",
+      "column": "Protéines, N x 6.25 (g/100 g)"
+    },
+    "fat": {
+      "value": 37.6,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "8015",
+      "column": "Lipides (g/100 g)"
+    },
+    "carbs": {
+      "value": 4.7,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "8015",
+      "column": "Glucides (g/100 g)"
+    }
   },
   "dish_000165": {
     "previous": {
@@ -2555,6 +3630,32 @@ const dishReviews = {
     },
     "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
   },
+  "dish_000176": {
+    "previous": {
+      "origin": "Spagna",
+      "region": "País Vasco",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Spagna",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Bacalao_al_pil_pil",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "País Vasco",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Bacalao_al_pil_pil",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
+  },
   "dish_000179": {
     "previous": {
       "origin": "Spagna",
@@ -2607,6 +3708,32 @@ const dishReviews = {
     },
     "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
   },
+  "dish_000182": {
+    "previous": {
+      "origin": "Spagna",
+      "region": "Comunidad de Madrid",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Spagna",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Squid_sandwich",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Comunidad de Madrid",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Squid_sandwich",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
+  },
   "dish_000183": {
     "previous": {
       "origin": "Spagna",
@@ -2632,6 +3759,32 @@ const dishReviews = {
       "mapChecked": true
     },
     "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
+  },
+  "dish_000185": {
+    "previous": {
+      "origin": "Spagna",
+      "region": "Illes Balears",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Spagna",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Tombet",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Illes Balears",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Tombet",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
   },
   "dish_000186": {
     "previous": {
@@ -2659,6 +3812,55 @@ const dishReviews = {
     },
     "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
   },
+  "dish_000188": {
+    "previous": {
+      "origin": "Spagna",
+      "region": "Castilla-La Mancha",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Spagna",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Pisto",
+      "mapChecked": true
+    },
+    "note": "La fonte comprende Murcia, Castilla-La Mancha ed Estremadura.",
+    "region": {
+      "status": "disputed",
+      "source": "https://en.wikipedia.org/wiki/Pisto"
+    }
+  },
+  "dish_000192": {
+    "previous": {
+      "origin": "Spagna",
+      "region": "Región de Murcia",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Spagna",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Zarangollo",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Región de Murcia",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Zarangollo",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
+  },
   "dish_000202": {
     "previous": {
       "origin": "Giappone",
@@ -2684,6 +3886,32 @@ const dishReviews = {
       "mapChecked": true
     },
     "note": "Hakata e Kurume sono in Fukuoka. Non trasferire al sottotipo la data del tonkotsu."
+  },
+  "dish_000203": {
+    "previous": {
+      "origin": "Giappone",
+      "region": "Fukuoka",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Giappone",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Motsunabe",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Fukuoka",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Motsunabe",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
   },
   "dish_000211": {
     "previous": {
@@ -2736,6 +3964,32 @@ const dishReviews = {
       "mapChecked": true
     },
     "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
+  },
+  "dish_000213": {
+    "previous": {
+      "origin": "Giappone",
+      "region": "Okinawa",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Giappone",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Rafute",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Okinawa",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Rafute",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
   },
   "dish_000217": {
     "previous": {
@@ -2844,6 +4098,25 @@ const dishReviews = {
     ],
     "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
   },
+  "dish_000223": {
+    "previous": {
+      "origin": "Messico",
+      "region": "Oaxaca",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Messico",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Mole_%28sauce%29",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
+  },
   "dish_000225": {
     "previous": {
       "origin": "Messico",
@@ -2862,6 +4135,63 @@ const dishReviews = {
       "mapChecked": true
     },
     "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
+  },
+  "dish_000226": {
+    "previous": {
+      "origin": "Messico",
+      "region": "Yucatán",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Messico",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Sopa_de_lima",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Yucatán",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Sopa_de_lima",
+      "mapChecked": true
+    },
+    "centuries": {
+      "value": [
+        20
+      ],
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Sopa_de_lima"
+    },
+    "note": "Versione moderna yucateca ricondotta al 1946. Non si presume una data esatta."
+  },
+  "dish_000228": {
+    "previous": {
+      "origin": "Messico",
+      "region": "Ciudad de México",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Messico",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Guajolota",
+      "mapChecked": true
+    },
+    "note": "Distinguere tradizione di Città del Messico e rivendicazione di Puebla.",
+    "region": {
+      "status": "disputed",
+      "source": "https://en.wikipedia.org/wiki/Guajolota"
+    }
   },
   "dish_000230": {
     "previous": {
@@ -2932,7 +4262,14 @@ const dishReviews = {
     "note": "Sinaloa secondo TasteAtlas, Nayarit secondo la voce enciclopedica. Nessun verdetto regionale univoco.",
     "additionalSources": [
       "https://www.tasteatlas.com/aguachile"
-    ]
+    ],
+    "origin": {
+      "value": "Messico",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Aguachile",
+      "mapChecked": true
+    }
   },
   "dish_000239": {
     "previous": {
@@ -2986,6 +4323,32 @@ const dishReviews = {
     },
     "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
   },
+  "dish_000246": {
+    "previous": {
+      "origin": "Messico",
+      "region": "Campeche",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "Messico",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Pan_de_caz%C3%B3n",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Campeche",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Pan_de_caz%C3%B3n",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
+  },
   "dish_000248": {
     "previous": {
       "origin": "India",
@@ -3022,6 +4385,32 @@ const dishReviews = {
       "https://www.bbc.com/travel/article/20180401-vada-pav-the-indian-burger-mcdonalds-cant-master"
     ],
     "note": "Mumbai nel Maharashtra, anni Sessanta."
+  },
+  "dish_000249": {
+    "previous": {
+      "origin": "India",
+      "region": "Maharashtra",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "India",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Misal_pav",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Maharashtra",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Misal_pav",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
   },
   "dish_000250": {
     "previous": {
@@ -3101,6 +4490,58 @@ const dishReviews = {
     },
     "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
   },
+  "dish_000255": {
+    "previous": {
+      "origin": "India",
+      "region": "Rajasthan",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "India",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Ghevar",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Rajasthan",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Ghevar",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
+  },
+  "dish_000256": {
+    "previous": {
+      "origin": "India",
+      "region": "Rajasthan",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "India",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Laal_maas",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Rajasthan",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Laal_maas",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
+  },
   "dish_000260": {
     "previous": {
       "origin": "India",
@@ -3126,6 +4567,32 @@ const dishReviews = {
       "mapChecked": true
     },
     "note": "Riscontro geografico per la preparazione indicata nella fonte. Nessuna deduzione automatica del secolo."
+  },
+  "dish_000262": {
+    "previous": {
+      "origin": "India",
+      "region": "Telangana",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "India",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Double_ka_meetha",
+      "mapChecked": true
+    },
+    "region": {
+      "value": "Telangana",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Double_ka_meetha",
+      "mapChecked": true
+    },
+    "note": "Riscontro della tradizione specifica e del luogo nella fonte secondaria. Per le regioni si usa la suddivisione attuale."
   },
   "dish_000263": {
     "previous": {
@@ -3231,6 +4698,52 @@ const dishReviews = {
       "carbs": null
     },
     "nutritionNote": "Riferimento USDA per 100 g della categoria indicata, non analisi della ricetta. Le stime non sono utilizzabili nel gioco."
+  },
+  "dish_000270": {
+    "previous": {
+      "origin": "India",
+      "region": "Kerala",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "India",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Avial",
+      "mapChecked": true
+    },
+    "note": "La fonte riporta sia Tamil Nadu sia Kerala.",
+    "region": {
+      "status": "disputed",
+      "source": "https://en.wikipedia.org/wiki/Avial"
+    }
+  },
+  "dish_000271": {
+    "previous": {
+      "origin": "India",
+      "region": "West Bengal",
+      "year": null,
+      "cal": null,
+      "protein": null,
+      "fat": null,
+      "carbs": null
+    },
+    "origin": {
+      "value": "India",
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://en.wikipedia.org/wiki/Rasgulla",
+      "mapChecked": true
+    },
+    "note": "Attribuzione contesa tra Odisha e Bengala Occidentale.",
+    "region": {
+      "status": "disputed",
+      "source": "https://en.wikipedia.org/wiki/Rasgulla"
+    }
   },
   "dish_000275": {
     "previous": {
@@ -3364,7 +4877,37 @@ const dishReviews = {
       "reviewer": "Codex",
       "mapChecked": true
     },
-    "note": "Origine della versione specifica riscontrata nella fonte enciclopedica. Nessuna estensione del dato alla famiglia di piatti."
+    "note": "Origine della versione specifica riscontrata nella fonte enciclopedica. Nessuna estensione del dato alla famiglia di piatti.",
+    "reference": "ANSES Ciqual 2020 · 25400 · Croque-monsieur, fait maison",
+    "nutritionNote": "Valori di riferimento per 100 g, categoria Ciqual. Energia UE, proteine N × 6,25. Trattino nella tabella = dato mancante, mai zero. Non sono misure sulla ricetta domestica.",
+    "cal": {
+      "status": "missing",
+      "value": null
+    },
+    "protein": {
+      "value": 14.3,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25400",
+      "column": "Protéines, N x 6.25 (g/100 g)"
+    },
+    "fat": {
+      "value": 18.4,
+      "status": "verified",
+      "reviewer": "Codex",
+      "source": "https://www.data.gouv.fr/datasets/table-de-composition-nutritionnelle-des-aliments-ciqual-2020",
+      "basis": "100g",
+      "method": "ANSES Ciqual 2020",
+      "foodCode": "25400",
+      "column": "Lipides (g/100 g)"
+    },
+    "carbs": {
+      "status": "missing",
+      "value": null
+    }
   },
   "dish_000301": {
     "reference": "USDA FNDDS · Creme brulee",

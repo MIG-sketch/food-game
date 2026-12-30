@@ -1,6 +1,6 @@
 const assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs');
 const env=vm.createContext({console});
-for(const f of ['js/selector','js/helpers','data/dishes/world','data/dishes/italy','data/dishes/france','data/dishes/spain','data/dishes/japan','data/dishes/mexico','data/dishes/india','data/dishes/catalog','data/dishes/records','data/dishes/reviews','data/dishes/verified','js/scoring']){
+for(const f of ['js/selector','js/helpers','data/dishes/catalog','data/dishes/records','data/dishes/reviews','data/dishes/verified','js/scoring']){
   vm.runInContext(fs.readFileSync(f+'.js','utf8'),env);
 }
 const get=s=>vm.runInContext(s,env);

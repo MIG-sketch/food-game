@@ -28,7 +28,9 @@ function verifiedDish(row, review = {}) {
     century: !result.placeholderYear
   };
   // Do not turn a known contradiction into a set of valid partial answers.
-  const contradiction = p+f+c > 101 || (complete && !consistent);
+  const knownEnergy = 4*p+9*f+4*c;
+  const contradiction = p+f+c > 101 || (complete && !consistent) ||
+    (cal !== null && knownEnergy-cal > Math.max(20,cal*.2));
   for (const [key] of specs) questions[key] = result[key] !== null && !contradiction;
   if (row.canonicalId) for (const k in questions) questions[k] = false;
   result.questions = Object.freeze(questions);

@@ -98,14 +98,20 @@
     options(el("region"),items.map(r=>[r,r]),rbT("allRegions"),preserve);
     el("region").disabled=items.length===0;
   }
+  const searchIndexes=new Map();
   function filteredFoods() {
     const query=clean(el("search").value);
+    const words=query.split(/\s+/);
+    if(query && !searchIndexes.has(language)){
+      searchIndexes.set(language,new Map(catalog.map(f=>[f.id,clean([f.name,f.key,f.origin,localCountryName(f.origin),f.region,desc(f)].join(" "))])));
+    }
+    const search=searchIndexes.get(language);
     const country=el("country").value, region=el("region").value;
     return catalog.filter(f=>{
       if(country && country!==f.origin || region && region!==f.region) return false;
       if(el("readyOnly").checked && !recipe(f) || el("favoritesOnly").checked && !favorites.has(f.id)) return false;
-      const text=clean([f.name,f.origin,localCountryName(f.origin),f.region,desc(f)].join(" "));
-      return !query || query.split(/\s+/).every(word=>text.includes(word));
+
+      return !query || words.every(word=>search.get(f.id).includes(word));
     }).sort((a,b)=>Number(!!recipe(b))-Number(!!recipe(a))||a.name.localeCompare(b.name,language,{sensitivity:"base"}));
   }
   function renderCatalog() {
@@ -120,8 +126,8 @@
   }
   function fmt(number) { return new Intl.NumberFormat(language,{maximumFractionDigits:2}).format(number); }
   function nutrition(food) {
-    if (food.placeholderNutrition || !["cal","protein","fat","carbs"].every(k=>Number.isFinite(food[k]))) return `<p class="warning">${esc(rbT("noNutrition"))}</p>`;
-    return `<div class="nutrients">${[["cal","calories","kcal"],["protein","protein","g"],["fat","fat","g"],["carbs","carbs","g"]].map(([key,label,unit])=>`<div class="nutrient"><strong>${fmt(food[key])} ${unit}</strong><span>${esc(t(label).replace(/\s*\([^)]*\)/,""))}</span></div>`).join("")}</div><p class="muted">${esc(rbT("approximate")+" · "+(food.reference||""))}</p>${food.provisional?`<p class="warning">${esc(rbT("provisional"))}</p>`:""}`;
+    if (!roundSpecs(food).length) return `<p class="warning">${esc(rbT("noNutrition"))}</p>`;
+    return `<div class="nutrients">${[["cal","calories","kcal"],["protein","protein","g"],["fat","fat","g"],["carbs","carbs","g"]].filter(([key])=>food.questions[key]).map(([key,label,unit])=>`<div class="nutrient"><strong>${fmt(food[key])} ${unit}</strong><span>${esc(t(label).replace(/\s*\([^)]*\)/,""))}</span></div>`).join("")}</div><p class="muted">${esc(rbT("approximate")+" · "+(food.reference||""))}</p>${food.provisional?`<p class="warning">${esc(rbT("provisional"))}</p>`:""}`;
   }
   function renderDetail() {
     const food=state.selected;

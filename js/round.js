@@ -8,7 +8,7 @@ function renderControls(food) {
   const active = roundSpecs(food);
   const oldCentury = $("century")?.value;
   const values = Object.fromEntries(active.map(([k,,max])=>[k,$(k)?.value ?? Math.floor(max/2)]));
-  let html = active.length ? "<small>USDA FNDDS · 100 g</small>" : "";
+  let html = active.length ? "<small>"+escapeHTML((food.reference||"").split(" · ")[0])+" · 100 g</small>" : "";
   if (food.questions.century) {
     html += '<label>'+escapeHTML(t("century"))+': <select id="century">'+centuryOptions(oldCentury || undefined)+'</select></label>';
   }

@@ -4,10 +4,11 @@ const env=vm.createContext({console});
 const run=p=>vm.runInContext(read(p),env,{filename:p});
 run('js/helpers.js');
 for(const n of ['world','italy','france','spain','japan','mexico','india']) run('data/dishes/'+n+'.js');
-vm.runInContext(read('data/dishes/catalog.js').split('// Available centuries')[0],env);
+run('scripts/legacy.js');
 const batches=fs.readdirSync('recipes').filter(n=>/^recipe-data-batch-\d+\.js$/.test(n)).sort();
 for(const n of ['recipe-data.js','recipe-data-expanded.js',...batches]) run('recipes/'+n);
 const rows=vm.runInContext('[...foods,...(typeof rbAdditionalCatalog==="undefined"?[]:rbAdditionalCatalog)]',env);
+let nextId=Math.max(0,...Object.values(JSON.parse(read('data/dishes/registry.json'))).map(d=>Number(d.id.slice(5))))+1;
 const {areas,codes}=JSON.parse(read('data/dishes/geography.json'));
 const sources=new Map(), external=new Set(), sourceIds=new Set(), labels={};
 for(const [idx,batch] of batches.entries()){
@@ -68,7 +69,7 @@ for(const row of rows){
   assert.ok(Object.hasOwn(recipes,name),name);
   if(!Object.hasOwn(registry,name)){
     assert.ok(process.argv.includes('--append'),'Unknown key: '+name);
-    registry[name]={id:'dish_'+String(Object.keys(registry).length+1).padStart(6,'0'),name,legacy:row.legacyRecipeId || slug(origin)+'--'+slug(name)};
+    registry[name]={id:'dish_'+String(nextId++).padStart(6,'0'),name,legacy:row.legacyRecipeId || slug(origin)+'--'+slug(name)};
   }
   const item=registry[name];
   assert.ok(item.name.trim() && typeof item.legacy==='string' && item.legacy);

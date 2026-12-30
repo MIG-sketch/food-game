@@ -17,6 +17,7 @@ jobs:
           node-version: '22'
       - run: node scripts/catalog.cjs
       - run: node scripts/audit.cjs --report
+      - run: node scripts/test-import.cjs
       - run: git diff --exit-code
   game:
     runs-on: ubuntu-latest

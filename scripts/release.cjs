@@ -1,6 +1,6 @@
 const vm=require('node:vm'), fs=require('node:fs'), assert=require('node:assert/strict');
 const env=vm.createContext({console});
-for(const p of ['js/helpers','data/dishes/world','data/dishes/italy','data/dishes/france','data/dishes/spain','data/dishes/japan','data/dishes/mexico','data/dishes/india','data/dishes/catalog','data/dishes/records','data/dishes/reviews','data/dishes/verified'])vm.runInContext(fs.readFileSync(p+'.js','utf8'),env);
+for(const p of ['js/helpers','data/dishes/catalog','data/dishes/records','data/dishes/reviews','data/dishes/verified'])vm.runInContext(fs.readFileSync(p+'.js','utf8'),env);
 const {sharedDishes,eligibleDishes,dishReviews,verifiedDish}=vm.runInContext('({sharedDishes,eligibleDishes,dishReviews,verifiedDish})',env);
 const ids=new Set(sharedDishes.map(d=>d.id));
 assert.equal(ids.size,sharedDishes.length);

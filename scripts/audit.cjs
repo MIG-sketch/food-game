@@ -3,6 +3,8 @@ const env=vm.createContext({console});
 const read=f=>fs.readFileSync(f,'utf8');
 const load=f=>vm.runInContext(read(f),env,{filename:f});
 const get=s=>vm.runInContext(s,env);
+for(const f of ['world','italy','france','spain','japan','mexico','india'])load('data/dishes/'+f+'.js');
+load('scripts/legacy.js');
 for(const m of read('recipes/index.html').matchAll(/<script src="([^"?]+)/g)){
  const p=require('node:path').normalize('recipes/'+m[1]);
  if(p==='js/photo-archive.js')break;
@@ -48,7 +50,7 @@ for(const d of all){
  if(!groups.has(bucket))groups.set(bucket,[]);
  groups.get(bucket).push([d,keys]);
  const state=key=>review[key]?.status || (old&&!old.provisional?'pending':'missing');
- rows.push([d.id,d.canonicalId||d.id,d.name,d.iso,d.region||'',review.origin?.status||'pending',review.region?.status||(d.region?'pending':'missing'),state('centuries'),review.centuries?.value?.join('/')||'',state('cal'),...['cal','protein','fat','carbs'].map(k=>review[k]?.value??''),review.reference||'',review.cal?.source||'',review.origin?.source||'',d.externalId||'',r.ingredients.length,r.steps.length,r.ingredients.filter(i=>i[1]===null).length,[...tags].join('|'),photo?.license||'',photo?.source||'',d.worldReady,review.note||'',review.cuisine?.status||'pending',review.cuisine?.source||'',r.difficulty,r.base]);
+ rows.push([d.id,d.canonicalId||d.id,d.name,d.iso,d.region||'',review.origin?.status||'pending',review.region?.status||(d.region?'pending':'missing'),state('centuries'),review.centuries?.value?.join('/')||'',new Set(['cal','protein','fat','carbs'].map(state)).size>1?'partial':state('cal'),...['cal','protein','fat','carbs'].map(k=>review[k]?.value??''),review.reference||'',(review.cal?.source||review.protein?.source||review.fat?.source||review.carbs?.source||''),review.origin?.source||'',d.externalId||'',r.ingredients.length,r.steps.length,r.ingredients.filter(i=>i[1]===null).length,[...tags].join('|'),photo?.license||'',photo?.source||'',d.worldReady,review.note||'',review.cuisine?.status||'pending',review.cuisine?.source||'',r.difficulty,r.base]);
 }
 const plan=JSON.parse(read('recipes/geographic-plan-005.json')).countries;
 assert.equal(new Set(plan.map(p=>p.iso)).size,195);
@@ -92,7 +94,7 @@ const fields=['country','region','century','cal','fat','protein','carbs'];
 const state=d=>d.worldReady?'complete':fields.some(k=>d.questions[k])?'partial':'pending';
 const table=all.map(d=>{
  const review=dishReviews[d.id]||{};
- return [d.id,d.name,d.origin,d.region||'',...fields.map(k=>Number(d.questions[k])),state(d),Number(d.regionReady),review.origin?.source||'',review.region?.source||'',review.centuries?.source||review.year?.source||'',review.cal?.source||'',(review.additionalSources||[]).join(' ')];
+ return [d.id,d.name,d.origin,d.region||'',...fields.map(k=>Number(d.questions[k])),state(d),Number(d.regionReady),review.origin?.source||'',review.region?.source||'',review.centuries?.source||review.year?.source||'',(review.cal?.source||review.protein?.source||review.fat?.source||review.carbs?.source||''),(review.additionalSources||[]).join(' ')];
 });
 if(process.argv.includes('--report')){
  fs.writeFileSync('audit/questions.csv','\uFEFFid;name;countryName;regionName;'+fields.join(';')+';worldStatus;fullRegional;countrySource;regionSource;centurySource;nutritionSource;additionalSources\n'+table.map(row=>row.map(quote).join(';')).join('\n')+'\n');

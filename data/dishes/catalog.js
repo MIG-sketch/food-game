@@ -1,30 +1,19 @@
 "use strict";
-
-const regionalStarterFoods = [
-  ...franceRegionalFoods,
-  ...spainRegionalFoods,
-  ...japanRegionalFoods,
-  ...mexicoRegionalFoods,
-  ...indiaRegionalFoods,
-];
-
-const foods = [
-  ...originalFoods.map(food => ({...food, region: italianOriginalRegions[food.name] || null})),
-  ...italianRegionalFoods,
-  ...regionalStarterFoods
-];
-console.assert(originalFoods.length === 100, "Expected 100 original dishes");
-
-
-// Available centuries are derived from the original dish database.
-// Keep intermediate centuries as plausible answers.
+// Preserve the former XIV–XX choice range and include partial verified answers.
+let cachedBounds;
 function centuryBounds() {
-const availableCenturies = [20,...originalFoods.map(d=>century(d.year)),...sharedDishes.filter(d=>d.worldReady || d.regionReady).flatMap(d=>d.centuries)];
-const firstCentury = Math.min(...availableCenturies);
-const lastCentury = Math.max(...availableCenturies);
-const defaultCentury = Math.min(lastCentury, Math.max(firstCentury, 20));
-
-return {firstCentury,lastCentury,defaultCentury};
+  if (!cachedBounds) {
+    let firstCentury=14, lastCentury=20;
+    for (const dish of sharedDishes) {
+      if (!dish.questions.century) continue;
+      for (const n of dish.centuries) {
+        firstCentury=Math.min(firstCentury,n);
+        lastCentury=Math.max(lastCentury,n);
+      }
+    }
+    cachedBounds=Object.freeze({firstCentury,lastCentury,defaultCentury:20});
+  }
+  return cachedBounds;
 }
 function centuryOptions(selected) {
   const {firstCentury,lastCentury,defaultCentury} = centuryBounds();
